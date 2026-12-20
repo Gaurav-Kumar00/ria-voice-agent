@@ -1,0 +1,495 @@
+{
+ "call_id": "h3-interrupter-20134234-0",
+ "version": "h3",
+ "duration_s": 127.446,
+ "models": [
+  "gemini-live-1"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.077255,
+ "cost_per_min_usd": 0.036371,
+ "cost_breakdown_usd": {
+  "text_in": 0.019452,
+  "text_cached": 0.000292,
+  "text_out": 0.011493,
+  "audio_in": 0.01986,
+  "audio_cached": 0.000417,
+  "audio_out": 0.02574
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 884,
+   "end_ms": 1544
+  },
+  {
+   "role": "agent",
+   "text": "Hey Imran, Ria here from Thomas Cook. Maine dekha aapne website pe Europe ka ek trip banaya hai, abhi baat karne ka sahi time hai kya?",
+   "start_ms": 2583,
+   "end_ms": 10207,
+   "response_ms": 1039
+  },
+  {
+   "role": "caller",
+   "text": "Haan bolo, jaldi bolo.",
+   "start_ms": 11403,
+   "end_ms": 13287
+  },
+  {
+   "role": "agent",
+   "text": "Aapke jaise trip ka kharcha flights ke saath lagbhag chaar lakh unsath hazaar se shuru hota hai. Main kab phone karoon jab aap aaram se baat kar sakein?",
+   "start_ms": 13794,
+   "end_ms": 22414,
+   "response_ms": 507
+  },
+  {
+   "role": "caller",
+   "text": "Price theek hai par visa kitne din mein lagega?",
+   "start_ms": 23523,
+   "end_ms": 26607
+  },
+  {
+   "role": "agent",
+   "text": "Visa appointments aage jaake jaldi fill hoti hain, isliye do-teen mahine pehle planning shuru karni padegi. Waise yeh trip aap log kitne log ke liye plan kar rahe hain?",
+   "start_ms": 27108,
+   "end_ms": 36108,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Hum do log hain, main aur meri biwi. Hum log 15 se 24 May tak hi ja sakte hain.",
+   "start_ms": 37163,
+   "end_ms": 42862
+  },
+  {
+   "role": "agent",
+   "text": "Sahi hai, couple ke liye mid-May ka time bohot achha hota hai. Is time ke liye main aapko Paris And Swiss recommend kar sakti hoon, jo aapke dates pe set ho jayega. Let me check details quick.",
+   "start_ms": 43362,
+   "end_ms": 54569,
+   "response_ms": 500
+  },
+  {
+   "role": "agent",
+   "text": "Isme aapko 15 May ko Air France ki direct flight se Paris aur aage Switzerland ka option milega, jiska total lagbhag chhe lakh das hazaar padega—aapke budget se thoda upar hai. Isme aapko Eiffel Tower, Seine cruise, aur dono mountains ka access milta hai. Bas isme visa aur khana included nahi hai, aur trains aapko khud handle karni padengi.",
+   "start_ms": 54962,
+   "end_ms": 76202
+  },
+  {
+   "role": "caller",
+   "text": "Budget toh 5 lakh ka hai aur upar se khana aur visa alag se? Halal ya veg food options milenge kya?",
+   "start_ms": 78604,
+   "end_ms": 85178
+  },
+  {
+   "role": "agent",
+   "text": "Bahar toh veg aur halal aaram se mil jayega, par aapke budget ke liye 'Europe for All' trip zyada sahi rahega. Usme aapko Indian dinners included milte hain aur total budget bhi chaar lakh unsath hazaar ke andar aayega. Kya main uske baare mein bataun?",
+   "start_ms": 85679,
+   "end_ms": 99559,
+   "response_ms": 501
+  },
+  {
+   "role": "agent",
+   "text": "Isme aapko daily breakfast aur saath mein saaton din Indian dinners mil jayenge, jisme veg aur Jain options bhi hote hain.",
+   "start_ms": 100082,
+   "end_ms": 106837
+  },
+  {
+   "role": "caller",
+   "text": "Haan, toh isi ki details bhej do. Main aaj raat tak decide karke batata hoon.",
+   "start_ms": 108692,
+   "end_ms": 113124
+  },
+  {
+   "role": "agent",
+   "text": "Zaroor, main abhi aapko details bhej deti hoon. Aap aaram se dekh lijiye, phir raat ko kis time baat karein?",
+   "start_ms": 113724,
+   "end_ms": 120284,
+   "response_ms": 600
+  },
+  {
+   "role": "caller",
+   "text": "8 baje baat karte hain. Details bhejo.",
+   "start_ms": 122083,
+   "end_ms": 125045
+  },
+  {
+   "role": "agent",
+   "text": "Details maine bhej di hain, main tab aapse baat karti hoon. -",
+   "start_ms": 125545,
+   "end_ms": 127445,
+   "response_ms": 500
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 114301,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t_ms": 126300,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "8:00 PM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "get_package",
+   "args": {
+    "package": "paris_and_swiss"
+   },
+   "result": {
+    "ok": true,
+    "name": "Paris And Swiss",
+    "nights": 6,
+    "route": "2N Paris, 4N central/southern Switzerland, on your own, not with a tour group",
+    "included": "hotels, daily breakfast, private arrival transfer, Paris-Switzerland TGV, 4-day Swiss Pass, travel insurance up to age 60",
+    "sights": "Paris city tour with Eiffel Tower 2nd floor (priority access) and 1 hour Seine cruise, in a shared coach; Mt Titlis and Jungfraujoch on your own by Swiss Pass; one free day",
+    "not_included": "international flights (optional add-on), visa, lunches and dinners, city taxes, tips of about USD 10 per person per day; Louvre, Versailles",
+    "hotels": "Standard e.g. Opera Lafayette Paris, ibis Styles Bern; Value e.g. Novotel Tour Eiffel, Eden Spiez (Value price needs an expert)",
+    "rating": "4 from 1.2k reviews",
+    "pace": "self-guided: you take trains on your own, no tour manager",
+    "terms": "Pay now 10% of the land price plus the full airfare if flights are added; the rest 21 days before departure. The booking deposit is non-refundable; inside 21 days cancellation is 100%.",
+    "note": "Any start date. The website calendar is open only till March 2027, so an expert reconfirms May rates and hotels.",
+    "land_only_total_for_2_with_gst": "Rs 4,27,207",
+    "with_flights_15_may_total_for_2": {
+     "smart_value": "Rs 6,10,427: Air France nonstop Mumbai-Paris 04:40-11:05, back Zurich-Mumbai on Etihad with 1 stop in Abu Dhabi (22 May)",
+     "nonstop": "Rs 6,83,709: Air France nonstop out, SWISS/Air India nonstop back (22 May)"
+    }
+   }
+  },
+  {
+   "name": "get_package",
+   "args": {
+    "package": "europe_for_all"
+   },
+   "result": {
+    "ok": true,
+    "name": "Europe for All - Summer 2027",
+    "nights": 7,
+    "route": "1N Amsterdam, 1N Brussels, 2N Paris, 3N Zurich area",
+    "included": "return economy flights from Mumbai, hotels, Schengen visa, medical insurance (extra above age 60), AC coach, tour manager (needs 15-20 guests), tips, daily breakfast and 7 Indian dinners (veg/Jain/non-veg), no lunches",
+    "sights": "Madurodam (Keukenhof tulips till 9 May), cheese farm, Brussels Grand Place, Eiffel Tower 2nd level, Paris city tour, Seine cruise, Mt Titlis, Lucerne",
+    "not_included": "Jungfraujoch + Interlaken is an optional extra on day 6 (price not published, needs 20 people); Louvre, Versailles, Disneyland",
+    "hotels": "simple hotels outside the centres, e.g. ibis Styles Paris CDG airport, B&B Hotel Oftringen",
+    "rating": "4.2 from 1.4k reviews",
+    "pace": "5 countries in 8 days with long coach days (Paris-Zurich 600 km)",
+    "terms": "Pay now Rs 1,03,000 per person (Rs 1,00,000 deposit + Rs 3,000 Trip Protection), 50% sixty days before departure, the rest thirty days before. Cancelling 46+ days before costs 25% of the tour with Trip Protection (50% without), and more later. Deposit is not refundable in full.",
+    "departures_from_mumbai_total_for_2_with_gst": {
+     "2027-05-09": "Rs 4,69,562",
+     "2027-05-04": "Rs 4,80,062",
+     "2027-05-12": "Rs 4,59,062",
+     "2027-05-16": "Rs 4,59,062",
+     "2027-05-19": "Rs 4,59,062",
+     "2027-05-23": "Rs 4,59,062",
+     "2027-05-30": "Rs 4,59,062",
+     "2027-06-06": "Rs 4,59,062",
+     "2027-06-09": "Rs 4,59,062",
+     "2027-06-27": "Rs 4,59,062",
+     "2027-06-13": "Rs 4,68,686",
+     "2027-06-16": "Rs 4,68,686",
+     "2027-06-20": "Rs 4,68,686"
+    }
+   }
+  },
+  {
+   "name": "send_whatsapp_details",
+   "args": {
+    "package": "europe_for_all"
+   },
+   "result": {
+    "ok": true,
+    "sent": true
+   }
+  },
+  {
+   "name": "request_callback",
+   "args": {
+    "when": "8:00 PM",
+    "with_human_expert": false
+   },
+   "result": {
+    "ok": true,
+    "booked": true
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 10205,
+   "usageMetadata": {
+    "promptTokenCount": 3460,
+    "responseTokenCount": 192,
+    "totalTokenCount": 3937,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3460
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 192
+     }
+    ],
+    "thoughtsTokenCount": 285
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 22410,
+   "usageMetadata": {
+    "promptTokenCount": 3767,
+    "responseTokenCount": 217,
+    "totalTokenCount": 4346,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3531
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 236
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 217
+     }
+    ],
+    "thoughtsTokenCount": 362
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 36060,
+   "usageMetadata": {
+    "promptTokenCount": 4145,
+    "responseTokenCount": 227,
+    "totalTokenCount": 4466,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3619
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 526
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 227
+     }
+    ],
+    "thoughtsTokenCount": 94
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 54568,
+   "usageMetadata": {
+    "promptTokenCount": 4613,
+    "responseTokenCount": 296,
+    "totalTokenCount": 5307,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3722
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 891
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1708
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 408
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 280
+     }
+    ],
+    "thoughtsTokenCount": 398
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 76186,
+   "usageMetadata": {
+    "promptTokenCount": 5466,
+    "responseTokenCount": 531,
+    "totalTokenCount": 6548,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4295
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1171
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1663
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 453
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 531
+     }
+    ],
+    "thoughtsTokenCount": 551
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 99547,
+   "usageMetadata": {
+    "promptTokenCount": 6324,
+    "responseTokenCount": 370,
+    "totalTokenCount": 7175,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4461
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1863
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1493
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 623
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 354
+     }
+    ],
+    "thoughtsTokenCount": 481
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 106733,
+   "usageMetadata": {
+    "promptTokenCount": 7507,
+    "responseTokenCount": 173,
+    "totalTokenCount": 7894,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5290
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2217
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1491
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 625
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 173
+     }
+    ],
+    "thoughtsTokenCount": 214
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 120208,
+   "usageMetadata": {
+    "promptTokenCount": 7854,
+    "responseTokenCount": 189,
+    "totalTokenCount": 8162,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5356
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2498
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1443
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 673
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 171
+     }
+    ],
+    "thoughtsTokenCount": 119
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,58 @@
+{
+ "call_id": "h4-busy_browser-20200506-0",
+ "scenario": "busy_browser",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 110.6,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 110.6,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21T19:00:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 3.3,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 17.8,
+   "text": "Haan, par abhi main cab me hoon aur traffic mein hoon, bas aise hi dekh raha tha."
+  },
+  {
+   "t": 36.2,
+   "text": "Hum log do log jaa rahe hain, main aur meri girlfriend, mid-May me jane ka plan hai."
+  },
+  {
+   "t": 65.0,
+   "text": "Group tour nahi chahiye yaar, hum thoda private aur romantic trip plan kar rahe hain, khaas kar ke Switzerland ke pahado ke liye. Hotel city se door hoga toh maza nahi aayega."
+  },
+  {
+   "t": 109.6,
+   "text": "6.1 lakh toh budget se zyada ho raha hai yaar. Abhi main busy hoon, toh aap details WhatsApp pe bhej dijiye, main kal shaam ko 7 baje ke baad baat karta hoon."
+  },
+  {
+   "t": 134.1,
+   "text": "Theek hai, thank you. Bye."
+  },
+  {
+   "t": 135.3,
+   "text": "<no speech>{pause}"
+  },
+  {
+   "t": 137.3,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

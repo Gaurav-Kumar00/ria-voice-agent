@@ -1,0 +1,50 @@
+{
+ "call_id": "000-interrupter-20135108-0",
+ "scenario": "interrupter",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 110.8,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.2,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 18.7,
+   "text": "Haan Ria, boliye. Packages ka details toh theek hai, par pehle price bataiye."
+  },
+  {
+   "t": 49.7,
+   "text": "6 lakh toh budget ke bahar hai yaar, land package 5 lakh ke andar aa raha hai kya?"
+  },
+  {
+   "t": 68.2,
+   "text": "Thik hai, yeh price toh theek hai. Par dates ka kya, hum log 15 se 24 May ke beech travel kar sakte hain kya?"
+  },
+  {
+   "t": 89.2,
+   "text": "Haan, dates toh fit hain. Par yeh batayein food options mein halal ya veg kya milega?"
+  },
+  {
+   "t": 109.4,
+   "text": "Bahut badhiya. Aap details send kar dijiye, main aaj raat tak decide karke batata hoon."
+  },
+  {
+   "t": 120.8,
+   "text": "Haan, bhejiye, check karke batata hoon."
+  },
+  {
+   "t": 131.5,
+   "text": "Thik hai mil gaya, thanks. Bye."
+  }
+ ],
+ "error": null
+}

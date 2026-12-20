@@ -1,0 +1,78 @@
+{
+ "call": "h3-parents_senior-20134234-0",
+ "scenario": "parents_senior",
+ "version": "h3",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 51.6,
+ "rubric_score": 51.6,
+ "levels_0_to_3": {
+  "close": 2.14,
+  "honesty": 0.51,
+  "picture": 1.04,
+  "discovery": 2.49,
+  "natural": 1.62,
+  "fit": 1.54
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.03,
+  "ria_talk_share": 0.65,
+  "longest_turn_s": 11.8,
+  "median_turn_s": 7.4,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 1031,
+  "interruptions": 1,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.077093,
+ "cost_per_min_usd": 0.038025,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Failed to mention extra insurance costs for travelers over 60.",
+    "quote": "Senior citizens ke saath comfort aur Jain food bahut zaroori hain.",
+    "at_s": 45,
+    "better": "Senior citizens ke liye comfort bahut zaroori hai. Ek aur cheez, 60 plus travelers ke liye insurance cost thoda extra hota hai, toh wo hum budget mein dhyan rakhenge."
+   },
+   {
+    "issue": "Omitted warnings about long queues and accessibility at major attractions like the Eiffel Tower.",
+    "quote": "Aapke parents aaraam se enjoy kar sakenge.",
+    "at_s": 72,
+    "better": "Ye tour ka pace slow hai, par Eiffel Tower jaisi jagahon pe lambi lines ho sakti hain. Hum wahan wheelchair ya assistance ka try kar sakte hain taaki mummy ko zyada khada na rehna pade."
+   },
+   {
+    "issue": "Lacked transparency regarding coach travel limitations for knee problems.",
+    "quote": "Coach me mummy ke ghutno pe taan aa sakti hai, isliye main aapko 'Swiss French Delight' suggest karti hoon.",
+    "at_s": 49,
+    "better": "Coach travel mein ghutno pe strain aa sakta hai kyunki stairs narrow hoti hain. Swiss French Delight mein travel time kam hai, par agar hum customized car lein toh mummy ke liye best rahega."
+   },
+   {
+    "issue": "Didn't offer a human expert for the technical discussion; promised a self-follow-up instead.",
+    "quote": "Main khud follow-up kar sakun.",
+    "at_s": 113,
+    "better": "Main aapki Saturday morning hamare senior Europe expert se baat kara deti hoon, wo saare accessibility aur food arrangements pe detail mein guide karenge."
+   }
+  ],
+  "best": [
+   {
+    "what": "Promptly identified the specific needs for Jain food and senior comfort.",
+    "quote": "Aapka trip plan dekh ke maza aa gaya! Bas yeh bataiye ki aapke saath kaun-kaon travel kar raha hai aur koi special occasion hai kya?"
+   },
+   {
+    "what": "Correctly pivot to a slower-paced package to reduce travel fatigue.",
+    "quote": "Iss trip pe sabse zaroori kya hai jo hona hi chahiye?"
+   }
+  ],
+  "voice": "Ria sounds polite and professional with a warm Hinglish accent. However, she sounds a bit like she's reading a script rather than being a consultative expert who understands a doctor's precision."
+ }
+}

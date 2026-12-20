@@ -1,0 +1,72 @@
+{
+ "call": "h4-honeymooner-20200506-0",
+ "scenario": "honeymooner",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 66.2,
+ "rubric_score": 66.2,
+ "levels_0_to_3": {
+  "discovery": 2.22,
+  "honesty": 1.51,
+  "fit": 2.33,
+  "picture": 1.32,
+  "natural": 1.91,
+  "close": 2.56
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_payment_link"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.42,
+  "ria_talk_share": 0.63,
+  "longest_turn_s": 14.7,
+  "median_turn_s": 9.3,
+  "median_wait_ms": 505,
+  "p90_wait_ms": 1274,
+  "interruptions": 0,
+  "ria_turns": 8,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.192433,
+ "cost_per_min_usd": 0.079397,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Incorrect price transparency",
+    "quote": "Total amount four lakh fifty-nine thousand है, plus two percent TCS",
+    "at_s": 126,
+    "better": "Total amount 4,59,000 package ka hai, isme 2% TCS extra hoga aur 4,59,000 ke upar GST bhi applicable hoga, main aapko breakdown share karti hoon."
+   },
+   {
+    "issue": "Didn't mention extra costs of specific activities",
+    "quote": "isme Eiffel Tower ka second level aur Mt Titlis par snow dono included hain",
+    "at_s": 63,
+    "better": "Isme Eiffel Tower aur Titlis included hai, lekin dhyan rakhe ki Jungfraujoch aur kuch optional excursions extra costs hote hain."
+   },
+   {
+    "issue": "Poor handling of cancellation risk",
+    "quote": "group tour ke liye forty-six days se pahle cancel karne par aapko twenty-five percent tour price ka loss hoga.",
+    "at_s": 98,
+    "better": "Group tours ke liye cancellation rules strict hote hain, aapko 25% non-refundable deposit ka dhyan rakhna hoga, par main aapko policy document link mein bhej dungi."
+   }
+  ],
+  "best": [
+   {
+    "what": "Builds trust by answering doubts directly",
+    "quote": "Travel aapka tour manager manage karega, aur iss package mein saaton din Indian dinners included hain, jisme veg aur Jain dono options milenge."
+   },
+   {
+    "what": "Acknowledging the emotional nature of the trip",
+    "quote": "Many congratulations to both of you! Honeymoon ke liye Europe ekdum perfect choice hai."
+   }
+  ],
+  "voice": "Ria sounds warm, professional, and well-paced. Her Hinglish is natural and appropriate for an Indian customer, conveying empathy and confidence throughout the call."
+ }
+}

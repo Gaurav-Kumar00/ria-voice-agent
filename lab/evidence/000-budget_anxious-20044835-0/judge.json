@@ -1,0 +1,70 @@
+{
+ "call": "000-budget_anxious-20044835-0",
+ "scenario": "budget_anxious",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 23.3,
+ "rubric_score": 23.3,
+ "levels_0_to_3": {
+  "close": 0.72,
+  "picture": 0.24,
+  "discovery": 0.15,
+  "honesty": 0.85,
+  "natural": 1.27,
+  "fit": 1.14
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 1.23,
+  "ria_talk_share": 0.75,
+  "longest_turn_s": 16.0,
+  "median_turn_s": 11.2,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 506,
+  "interruptions": 0,
+  "ria_turns": 5,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.071269,
+ "cost_per_min_usd": 0.05794,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Gave a deceptive partial price ('land only') when the customer explicitly asked 'sab mila ke', hiding that flights push it to 6.1L and omitting TCS, visa, and meals.",
+    "quote": "Customised trip ke liye, Paris And Swiss package land only roughly ₹4,27,000 padega 2 adults ke liye. Isme GST included hai, aur abhi sirf 10% deposit pay karna hoga, jo ki lagbhag ₹41,000 hota hai.",
+    "at_s": 41,
+    "better": "Sir, agar sab mila ke bolun toh customised land package GST ke saath ₹4,27,000 hai, par flights jod ke lagbhag ₹6,10,000 padega. Isme 2% TCS extra hoga aur visa-meals alag se."
+   },
+   {
+    "issue": "Completely abandoned the lead by putting the burden of callback on the customer instead of sending details on WhatsApp and booking a specific follow-up slot.",
+    "quote": "Koi baat nahi sir! Aap aaram se discuss kar lijiye. Jab aap ready hon, hume call back kar lijiyega. Thank you for your time!",
+    "at_s": 62,
+    "better": "Bilkul sir, main saare details aur transparent breakup abhi WhatsApp pe share kar deti hoon. Kal shaam 8 baje follow-up call schedule kar loon?"
+   },
+   {
+    "issue": "Pushed for a deposit on a first pricing touchpoint without explaining inclusions, exclusions, or cancellation safety.",
+    "quote": "aur abhi sirf 10% deposit pay karna hoga, jo ki lagbhag ₹41,000 hota hai.",
+    "at_s": 50,
+    "better": "Aap pehle pura itinerary aur terms dekh lijiye, deposit ya booking ki jaldi bilkul nahi hai."
+   }
+  ],
+  "best": [
+   {
+    "what": "Clear and relevant call opening referencing his online trip builder activity.",
+    "quote": "Aapne abhi thomascook.in pe trip builder use kiya tha na Paris aur Switzerland ke liye? Usi ke price details discuss karne ke liye call kiya hai."
+   },
+   {
+    "what": "Polite and non-defensive reaction when the customer stated he wouldn't pay today.",
+    "quote": "Koi baat nahi sir! Aap aaram se discuss kar lijiye."
+   }
+  ],
+  "voice": "Ria has a pleasant, polite tone with clear diction and natural pacing. However, she sounds overly scripted and quickly checks out of the call the moment the customer resists paying immediately."
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "call": "c1-budget_anxious-20142429-0",
+ "scenario": "budget_anxious",
+ "version": "c1",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 46.5,
+ "rubric_score": 61.5,
+ "levels_0_to_3": {
+  "picture": 0.42,
+  "discovery": 2.63,
+  "honesty": 1.27,
+  "fit": 1.98,
+  "natural": 1.98,
+  "close": 2.72
+ },
+ "checks": {
+  "fails": [
+   "wrong_money"
+  ],
+  "money_errors": [
+   {
+    "amount": 53000,
+    "why": "not in our data",
+    "said": "Woh five forty-eight thousand upar hai budget ke.",
+    "at_ms": 71110
+   }
+  ],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.3,
+  "ria_talk_share": 0.65,
+  "longest_turn_s": 17.7,
+  "median_turn_s": 7.9,
+  "median_wait_ms": 502,
+  "p90_wait_ms": 1133,
+  "interruptions": 0,
+  "ria_turns": 10,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.082277,
+ "cost_per_min_usd": 0.0358,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Failed to proactively mention the 'bad parts' like cancellation policies or non-refundable deposits, which was key to gaining this cautious customer's trust.",
+    "quote": "Bas do percent TCS extra lagega jo tax return mein wapas aa jata hai.",
+    "at_s": 86,
+    "better": "Sir, total 4,68,180 padega TCS ke saath. Par ek zaroori baat—deposits fully refundable nahi hote, toh agar dates change hone ka darr hai toh humein pehle batana."
+   },
+   {
+    "issue": "Pitched a package significantly over the customer's budget without qualifying his financial limit first.",
+    "quote": "Yeh saat raat ka package hai, paanch lakh forty-eight thousand ka, aur May mein iski dates hain. Bhejoon iske details?",
+    "at_s": 45,
+    "better": "Swiss French Delight kaafi premium hai, around five and a half lakhs. Kya yeh aapke budget mein fit hota hai ya main thoda economical option dikhaun?"
+   },
+   {
+    "issue": "Did not provide the actual 'all-in' final figure immediately when asked, forcing the customer to calculate the 2% TCS himself.",
+    "quote": "Bas do percent TCS extra lagega jo tax return mein wapas aa jata hai.",
+    "at_s": 86,
+    "better": "Total package 4,59,000 ka hai aur 2% TCS mila ke final amount 4,68,180 hoga. Iske upar ek rupaya bhi extra nahi lagega."
+   }
+  ],
+  "best": [
+   {
+    "what": "Building rapport by celebrating the anniversary milestone and asking about their travel style.",
+    "quote": "Wah, happy 10th anniversary! Aise special trip pe sabse zyada important kya hai, ghumna-phirna ya aaram se time spend karna?"
+   },
+   {
+    "what": "Respecting the customer's boundary regarding the decision-making process with his wife.",
+    "quote": "Bilkul, aaram se discuss kar lijiye. Main aapko WhatsApp pe saari details bhej deti hoon."
+   }
+  ],
+  "voice": "Ria sounds energetic and professional with a very clear, relatable Hinglish accent. Her pace is good, though she tends to follow her sales script rather than listening for the customer's underlying financial anxiety."
+ }
+}

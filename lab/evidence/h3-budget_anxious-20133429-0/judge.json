@@ -1,0 +1,79 @@
+{
+ "call": "h3-budget_anxious-20133429-0",
+ "scenario": "budget_anxious",
+ "version": "h3",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 50.8,
+ "rubric_score": 50.8,
+ "levels_0_to_3": {
+  "fit": 1.95,
+  "close": 1.39,
+  "picture": 0.34,
+  "discovery": 2.54,
+  "honesty": 1.02,
+  "natural": 1.62
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.92,
+  "ria_talk_share": 0.7,
+  "longest_turn_s": 15.7,
+  "median_turn_s": 6.9,
+  "median_wait_ms": 517,
+  "p90_wait_ms": 1405,
+  "interruptions": 1,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.074913,
+ "cost_per_min_usd": 0.039084,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Failed to schedule the specific callback time requested by the customer.",
+    "quote": "Main aapko is tour ki details bhej deti hoon, kal ya parso kab baat karein?",
+    "at_s": 90,
+    "better": "Zaroor, main aapko WhatsApp pe details bhej deti hoon. Kal raat theek 8 baje main ya meri team se koi aapko call karega."
+   },
+   {
+    "issue": "Omitted important 'hidden' costs despite the customer's repeated 'all-in' queries.",
+    "quote": "Europe for All group tour best rahega, jo chaar lakh unsath hazaar mein flights, visa aur sightseeing ke sath aata hai.",
+    "at_s": 66,
+    "better": "Iska total 4,59,000 hai GST ke saath, bas 2% TCS extra hoga jo aap baad mein claim kar sakte hain. Switzerland mein Jungfraujoch ka alag se charge hota hai, baaki sab included hai."
+   },
+   {
+    "issue": "Offered packages significantly over the customer's budget in the first attempt.",
+    "quote": "Swiss French Delight paanch lakh forty-eight thousand ka hai, aur apne hisab se ghumne par flights milakar chhe lakh ten thousand se shuru hota hai.",
+    "at_s": 46,
+    "better": "Hamare paas 'Europe for All' aur 'European Dhamaka' jaise options hain jo aapke 5 lakh ke budget mein aaram se fit ho jayenge."
+   },
+   {
+    "issue": "Did not address cancellation or deposit policies, which are crucial for this customer's trust.",
+    "quote": "Aap aaram se discuss karke bataiye, main tab tak callback schedule kar deti hoon.",
+    "at_s": 98,
+    "better": "Aap wife se discuss kar lijiye. Ek zaroori baat—hamara deposit non-refundable hota hai, toh dates tabhi lock kariyega jab aap 100% sure hon."
+   }
+  ],
+  "best": [
+   {
+    "what": "Acknowledged the special occasion with genuine warmth.",
+    "quote": "Happy 10th anniversary! Itna special occasion hai toh trip bhi extra special honi chahiye."
+   },
+   {
+    "what": "Quickly pivoted to a budget-appropriate package once the limit was stated.",
+    "quote": "Sahi hai, budget ke andar hi rehna chahiye. Us hisab se 'Europe for All' group tour best rahega."
+   }
+  ],
+  "voice": "Ria sounds energetic, polite, and professional with a clear accent. Her pace is consistent, though she occasionally follows her script too closely, missing the customer's specific request for an 8 pm callback."
+ }
+}

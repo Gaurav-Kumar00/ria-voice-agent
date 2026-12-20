@@ -1,0 +1,469 @@
+{
+ "call_id": "h4-busy_browser-20200506-0",
+ "version": "h4",
+ "duration_s": 137.288,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.194534,
+ "cost_per_min_usd": 0.085019,
+ "cost_breakdown_usd": {
+  "text_in": 0.064741,
+  "text_cached": 0.024576,
+  "text_out": 0.023297,
+  "audio_in": 0.054117,
+  "audio_cached": 0.0,
+  "audio_out": 0.027804
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "Hello, con.",
+   "start_ms": 1083,
+   "end_ms": 4176
+  },
+  {
+   "role": "agent",
+   "text": "Hello Rohan, main Ria Thomas Cook se. Maine dekha aapne website pe Europe trip plan kiya hai, toh baat karne ka sahi time hai?",
+   "start_ms": 5370,
+   "end_ms": 12720,
+   "response_ms": 1194
+  },
+  {
+   "role": "caller",
+   "text": "Haan, par abhi main cab mein hoon aur traffic mein hoon. Bas aise hi dekh raha tha.",
+   "start_ms": 14003,
+   "end_ms": 18145
+  },
+  {
+   "role": "agent",
+   "text": "Koi baat nahi! Bas ek tip de deti hoon—mid-May mein Paris mein raat 9:30 baje tak roshni rehti hai aur Eiffel Tower har gante chamakta hai. Aap log kitne log plan kar rahe hain aur kab jane ka socha hai?",
+   "start_ms": 18682,
+   "end_ms": 30462,
+   "response_ms": 537
+  },
+  {
+   "role": "caller",
+   "text": "Hum log do log ja rahe hain, main aur meri girlfriend. Mid-May mein jaane ka plan hai.",
+   "start_ms": 31964,
+   "end_ms": 36682
+  },
+  {
+   "role": "agent",
+   "text": "Waah, romantic trip! Tab toh hamara 'Europe for All' group tour best rahega, jo sixteen May ko nikal raha hai. Isme aapko flights, stays, visa, aur sightseeing sab milega for four lakh fifty-nine thousand. Bas isme lunch khud manage karna hoga aur hotels thode city se door hote hain.",
+   "start_ms": 37183,
+   "end_ms": 54673,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Group tour nahi chahiye yaar, hum thoda private aur romantic trip plan kar rahe hain, khaas karke Switzerland ke pahado ke liye. Hotel city se door hoga toh maza nahi aayega.",
+   "start_ms": 55923,
+   "end_ms": 65207
+  },
+  {
+   "role": "agent",
+   "text": "Samjhi! Tab toh aapke liye 'Paris And Swiss' perfect rahega. Yeh bina flights ke 4,27,000 ka hai, par agar hum 15 May ki flights dekhein, toh sab milaakar 6,10,000 ho jayega. Ismein aapke private passes aur romantic mountain excursions sab covered hain.",
+   "start_ms": 65793,
+   "end_ms": 82787,
+   "response_ms": 586
+  },
+  {
+   "role": "agent",
+   "text": "Total trip cost 6 lakh 10 thousand hogi, jismein flights aur stay sab included hai. Ismein aapko Jungfraujoch aur Titlis ka access pehle se milega, par khana khud manage karna hoga. Aapka budget 5 lakh tha, toh yeh usse thoda upar hai, par experience bilkul private rahega.",
+   "start_ms": 83410,
+   "end_ms": 100230
+  },
+  {
+   "role": "caller",
+   "text": "6.1 lakh toh budget se zyada ho raha hai yaar. Abhi main busy hoon toh aap details WhatsApp pe bhej dijiye, main kal sham ko 7 baje ke baad baat karta hoon.",
+   "start_ms": 101643,
+   "end_ms": 110070
+  },
+  {
+   "role": "agent",
+   "text": "Maine details WhatsApp pe bhej di hain aur kal shaam saat baje ke liye callback schedule kar diya hai. Kya main aapki koi aur madad kar sakti hoon?",
+   "start_ms": 111174,
+   "end_ms": 118630,
+   "response_ms": 1104
+  },
+  {
+   "role": "agent",
+   "text": "Koi baat nahi, tab tak aap sochiye. Main kal milti hoon! Have a great evening!",
+   "start_ms": 119163,
+   "end_ms": 123283
+  },
+  {
+   "role": "agent",
+   "text": "Maine details WhatsApp pe bhej di hain aur kal shaam saat baje ke liye callback schedule kar diya hai. Kya main aapki koi aur madad kar sakti hoon?",
+   "start_ms": 123677,
+   "end_ms": 131167
+  },
+  {
+   "role": "caller",
+   "text": "Theek hai, thank you. Bye.",
+   "start_ms": 132203,
+   "end_ms": 134513
+  },
+  {
+   "role": "agent",
+   "text": "Theek -",
+   "start_ms": 135023,
+   "end_ms": 135339,
+   "interrupted": true,
+   "response_ms": 510
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 110572,
+   "type": "action",
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t_ms": 110572,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21T19:00:00",
+    "with_human_expert": false
+   }
+  },
+  {
+   "t_ms": 135339,
+   "type": "clear"
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "get_quote",
+   "args": {
+    "departure_date": "2027-05-15",
+    "adults": 2,
+    "flights": "smart_value",
+    "package": "paris_and_swiss"
+   },
+   "result": {
+    "ok": true,
+    "package": "paris_and_swiss",
+    "package_name": "Paris And Swiss",
+    "departure_date": "2027-05-15",
+    "adults": 2,
+    "flights": "smart_value",
+    "total_trip_inr": 610427,
+    "amount_now_inr": 223906,
+    "tcs_extra_inr": 12209
+   }
+  },
+  {
+   "name": "send_whatsapp_details",
+   "args": {
+    "package": "paris_and_swiss"
+   },
+   "result": {
+    "ok": true,
+    "sent": true
+   }
+  },
+  {
+   "name": "request_callback",
+   "args": {
+    "with_human_expert": false,
+    "when": "2026-12-21T19:00:00"
+   },
+   "result": {
+    "ok": true,
+    "booked": true
+   }
+  },
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "callback_booked"
+   },
+   "result": {
+    "ok": false,
+    "reason": "Not yet: the customer hasn't spoken since you did that. Ask if there is anything else and wait for the answer."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 12567,
+   "usageMetadata": {
+    "promptTokenCount": 9027,
+    "responseTokenCount": 495,
+    "totalTokenCount": 9582,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3029
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 66
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 190
+     }
+    ],
+    "thoughtsTokenCount": 60
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 30407,
+   "usageMetadata": {
+    "promptTokenCount": 9767,
+    "responseTokenCount": 766,
+    "totalTokenCount": 10607,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3081
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 356
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 300
+     }
+    ],
+    "thoughtsTokenCount": 74
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 54635,
+   "usageMetadata": {
+    "promptTokenCount": 10831,
+    "responseTokenCount": 1076,
+    "totalTokenCount": 11983,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3163
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 770
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 442
+     }
+    ],
+    "thoughtsTokenCount": 76
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 82785,
+   "usageMetadata": {
+    "promptTokenCount": 12497,
+    "responseTokenCount": 1353,
+    "totalTokenCount": 14133,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3277
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1441
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 427
+     }
+    ],
+    "thoughtsTokenCount": 283
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 100217,
+   "usageMetadata": {
+    "promptTokenCount": 13879,
+    "responseTokenCount": 1124,
+    "totalTokenCount": 15161,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3457
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1868
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 426
+     }
+    ],
+    "thoughtsTokenCount": 158
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 110573,
+   "usageMetadata": {
+    "promptTokenCount": 15473,
+    "responseTokenCount": 154,
+    "totalTokenCount": 15659,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3576
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2500
+     }
+    ],
+    "thoughtsTokenCount": 32
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 118628,
+   "usageMetadata": {
+    "promptTokenCount": 15665,
+    "responseTokenCount": 508,
+    "totalTokenCount": 16241,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3633
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2500
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 191
+     }
+    ],
+    "thoughtsTokenCount": 68
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 123259,
+   "usageMetadata": {
+    "promptTokenCount": 16183,
+    "responseTokenCount": 338,
+    "totalTokenCount": 16574,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3676
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2691
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 109
+     }
+    ],
+    "thoughtsTokenCount": 53
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 131126,
+   "usageMetadata": {
+    "promptTokenCount": 16583,
+    "responseTokenCount": 569,
+    "totalTokenCount": 17277,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3739
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2800
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 192
+     }
+    ],
+    "thoughtsTokenCount": 125
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 135340,
+   "usageMetadata": {
+    "promptTokenCount": 17223,
+    "responseTokenCount": 150,
+    "totalTokenCount": 17405,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3784
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3047
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 40
+     }
+    ],
+    "thoughtsTokenCount": 32
+   }
+  }
+ ],
+ "notes": []
+}

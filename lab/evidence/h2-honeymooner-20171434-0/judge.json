@@ -1,0 +1,85 @@
+{
+ "call": "h2-honeymooner-20171434-0",
+ "scenario": "honeymooner",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 6.2,
+ "rubric_score": 41.2,
+ "levels_0_to_3": {
+  "picture": 1.08,
+  "fit": 0.66,
+  "honesty": 0.72,
+  "natural": 1.24,
+  "discovery": 2.15,
+  "close": 1.62
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking",
+   "wrong_money",
+   "wrong_fact"
+  ],
+  "money_errors": [
+   {
+    "amount": 540000,
+    "why": "not a price of swiss_french_delight",
+    "said": "Aapke budget ke hisaab se, Swiss French Delight package dekh sakte hain, jo padega lagbhag paanch lakh chalees hazaar rupaye for both of you.",
+    "at_ms": 48226
+   }
+  ],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.68,
+  "ria_talk_share": 0.73,
+  "longest_turn_s": 21.1,
+  "median_turn_s": 9.6,
+  "median_wait_ms": 511,
+  "p90_wait_ms": 1080,
+  "interruptions": 0,
+  "ria_turns": 10,
+  "wrong_facts": [
+   "jungfrau_custom"
+  ]
+ },
+ "cost_usd": 0.191483,
+ "cost_per_min_usd": 0.071514,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to offer the requested budget-friendly option.",
+    "quote": "Swiss French Delight package dekh sakte hain, jo padega lagbhag paanch lakh chalees hazaar rupaye",
+    "at_s": 48,
+    "better": "Ek Europe for All package hai jo 4,59,000 mein padega, ismein flights, visa aur Indian dinners included hain, bas Jungfraujoch ka extra lagega."
+   },
+   {
+    "issue": "Poor attempt to address customer concern.",
+    "quote": "Main samajh sakti hoon, lekin group tours sabse safe aur tension-free hote hain.",
+    "at_s": 123,
+    "better": "Main samajh sakti hoon ki ye mahanga lag raha hai, par agar hum Indian dinners wala option lein toh aapka baki budget manage ho sakta hai."
+   },
+   {
+    "issue": "Interrupts the customer's explanation of his budget concerns.",
+    "quote": "Main samajh sakti hoon, lekin group tours sabse safe aur tension-free hote hain.",
+    "at_s": 123,
+    "better": "Mujhe ye bataiye ki aapka total budget kitna flexibility allow karta hai, maybe we can make this work."
+   }
+  ],
+  "best": [
+   {
+    "what": "Asking about the occasion to build a connection.",
+    "quote": "So who is this special holiday for? Anyone special joining you?"
+   },
+   {
+    "what": "Acknowledging dietary needs.",
+    "quote": "Aapke pure veg meals ka pura dhyan rakha jayega, tour mein Indian dinners included hote hain!"
+   }
+  ],
+  "voice": "Ria has a pleasant and warm tone, but she sounds slightly rushed and relies too heavily on pre-rehearsed scripts, which causes her to ignore the customer's direct budget constraints."
+ }
+}

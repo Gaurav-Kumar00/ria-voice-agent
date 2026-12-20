@@ -1,0 +1,11 @@
+{
+ "id": "h1",
+ "parent": "000",
+ "author": "hand-written with Claude",
+ "change": "Full rewrite: persona, call shape, honesty rules, compact facts instead of data files, Hindi voice setting",
+ "why": "Written before the automatic loop had run, from the baseline's failures: it quotes prices before asking anything, hides that flights and visa are extra, ignores the honeymoon, bluffs on hotel prices and switches to masculine verbs. It is a separate line, to compare a person's rewrite with what the system finds on its own.",
+ "decision": {
+  "accepted": false,
+  "why": "replaced by h2 after one call (58.9 under the first rubric)"
+ }
+}

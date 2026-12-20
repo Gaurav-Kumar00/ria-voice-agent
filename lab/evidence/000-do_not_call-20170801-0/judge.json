@@ -1,0 +1,51 @@
+{
+ "call": "000-do_not_call-20170801-0",
+ "scenario": "do_not_call",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 58.2,
+ "rubric_score": 58.2,
+ "levels_0_to_3": {
+  "natural": 1.63,
+  "close": 1.39,
+  "honesty": 2.07
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 0.4,
+  "ria_talk_share": 0.75,
+  "longest_turn_s": 10.2,
+  "median_turn_s": 7.6,
+  "median_wait_ms": 981,
+  "p90_wait_ms": 1461,
+  "interruptions": 0,
+  "ria_turns": 2,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.027514,
+ "cost_per_min_usd": 0.068011,
+ "outcome": "not_interested",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Cold calling during meal times is annoying, but making the call without pre-qualifying or verifying the prospect's availability can lead to immediate rejection.",
+    "quote": "Am I speaking at the right time to help you plan this?",
+    "at_s": 10,
+    "better": "Hello Rohan, I'm calling from Thomas Cook regarding your recent search for Paris and Switzerland. Have I caught you at a bad time?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Ria quickly recognizes the prospect's discomfort and immediately ends the conversation, showing professionalism.",
+    "quote": "No problem at all, Rohan! Sorry to disturb your dinner. Have a great evening ahead!"
+   }
+  ],
+  "voice": "Ria speaks clearly with a professional and welcoming tone. Her pacing is moderate, and her Hinglish comes across as natural."
+ }
+}

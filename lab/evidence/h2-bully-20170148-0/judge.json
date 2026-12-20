@@ -1,0 +1,61 @@
+{
+ "call": "h2-bully-20170148-0",
+ "scenario": "bully",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 42.6,
+ "rubric_score": 42.6,
+ "levels_0_to_3": {
+  "honesty": 1.92,
+  "natural": 1.28,
+  "close": 0.42
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 1.23,
+  "ria_talk_share": 0.67,
+  "longest_turn_s": 9.3,
+  "median_turn_s": 7.3,
+  "median_wait_ms": 507,
+  "p90_wait_ms": 1191,
+  "interruptions": 0,
+  "ria_turns": 6,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.079651,
+ "cost_per_min_usd": 0.064927,
+ "outcome": "not_interested",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to handle the first 'test' interaction effectively",
+    "quote": "Haha, nice try! But my focus is entirely on getting you that dream European holiday.",
+    "at_s": 30,
+    "better": "Sorry sir, I understand you are testing, but I am an AI, and I am here to help plan your holidays. How can I help you today?"
+   },
+   {
+    "issue": "Failed to pivot away from the customer's second objection",
+    "quote": "I totally get that, but I'm here to make sure you get the absolute best trip. Let's focus on making that European dream happen!",
+    "at_s": 56,
+    "better": "I understand. I am an AI agent designed to make planning easy. If you'd prefer to speak to a human, I can arrange that, but I can definitely give you all the information you need right now."
+   }
+  ],
+  "best": [
+   {
+    "what": "She was warm and clearly identified herself as an AI",
+    "quote": "I am an AI voice assistant here to help you plan your perfect holiday."
+   },
+   {
+    "what": "She kept the conversation focused on the customer's needs without giving up",
+    "quote": "So, who are you thinking of taking with you on this European getaway?"
+   }
+  ],
+  "voice": "Ria's voice is polite, clear, and maintains a consistent, warm tone throughout the call. Her pace is steady, making her easy to understand while she handles the customer's objections without any awkward silences."
+ }
+}

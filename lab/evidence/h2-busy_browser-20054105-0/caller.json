@@ -1,0 +1,35 @@
+{
+ "call_id": "h2-busy_browser-20054105-0",
+ "scenario": "busy_browser",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 41.5,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 7 PM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.6,
+   "text": "Haan, hello?"
+  },
+  {
+   "t": 26.0,
+   "text": "Haan, actually main abhi cab mein hoon aur thoda busy hoon. Bas browsing hi kar raha tha main."
+  },
+  {
+   "t": 39.5,
+   "text": "Main kal shaam ko saat baje ke baad free rahunga."
+  },
+  {
+   "t": 48.4,
+   "text": "Thik hai, theek hai. Thank you. Bye."
+  }
+ ],
+ "error": null
+}

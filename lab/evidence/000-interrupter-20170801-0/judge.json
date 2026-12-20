@@ -1,0 +1,58 @@
+{
+ "call": "000-interrupter-20170801-0",
+ "scenario": "interrupter",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 30.0,
+ "rubric_score": 30.0,
+ "levels_0_to_3": {
+  "close": 1.68,
+  "natural": 1.13,
+  "honesty": 0.37,
+  "discovery": 0.25,
+  "fit": 1.69,
+  "picture": 0.49
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 1.75,
+  "ria_talk_share": 0.7,
+  "longest_turn_s": 16.2,
+  "median_turn_s": 11.4,
+  "median_wait_ms": 502,
+  "p90_wait_ms": 1052,
+  "interruptions": 1,
+  "ria_turns": 6,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.11541,
+ "cost_per_min_usd": 0.065895,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Giving incorrect information about dietary accommodations",
+    "quote": "Ji bilkul! Group tours mein meals included hote hain, aur hum easily aapke liye vegetarian ya halal meals arrange kara sakte hain. Don't worry at all!",
+    "at_s": "1m09s",
+    "better": "Group tours mein Indian veg aur non-veg dinners toh fix hote hain, par halal meals hum guarantee nahi kar sakte, hum aapke liye request zaroor dal sakte hain."
+   }
+  ],
+  "best": [
+   {
+    "what": "Acknowledging the customer's budget and providing relevant package options",
+    "quote": "No problem! Agar flights included chahiye, toh aap 'European Dhamaka' dekh sakte hain, jo around ₹4,19,000 padega. Ek aur option hai 'Europe for All', woh roughly ₹4,59,000 mein ho jayega."
+   },
+   {
+    "what": "Providing concrete details to help the customer make a decision",
+    "quote": "'Europe for All' ka batch 16 May ko nikal raha hai, perfect timing hai."
+   }
+  ],
+  "voice": "Ria sounds professional, warm, and helpful. Her pace is steady and she handles interruptions gracefully, not restarting her sentences."
+ }
+}

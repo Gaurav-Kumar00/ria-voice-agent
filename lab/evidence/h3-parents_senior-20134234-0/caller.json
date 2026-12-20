@@ -1,0 +1,54 @@
+{
+ "call_id": "h3-parents_senior-20134234-0",
+ "scenario": "parents_senior",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 99.8,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Swiss French Delight - Summer 2027"
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.5,
+   "text": "Hello."
+  },
+  {
+   "t": 13.7,
+   "text": "Haan, sahi time hai. Bolo."
+  },
+  {
+   "t": 28.0,
+   "text": "Hum chaar log jaa rahe hain—main, mere husband, aur unke parents."
+  },
+  {
+   "t": 44.8,
+   "text": "Parents senior citizens hain, toh unka comfort sabse zaroori hai. Mummy ke knees mein problem hai aur unhe Jain food chahiye."
+  },
+  {
+   "t": 64.1,
+   "text": "Acha, toh ismein pace thoda slow rahega? Parents ke liye zyada tiring toh nahi hoga na?"
+  },
+  {
+   "t": 82.1,
+   "text": "Haan, ye toh acha option lag raha hai. Aap departure dates share kar sakti hain?"
+  },
+  {
+   "t": 97.8,
+   "text": "Hum 18 May wala date consider kar sakte hain. Ek baar husband se discuss karke final karti hoon."
+  },
+  {
+   "t": 119.1,
+   "text": "Aap details bhej dijiye. Hum Saturday morning baat kar sakte hain."
+  },
+  {
+   "t": 120.5,
+   "text": "Bye."
+  }
+ ],
+ "error": null
+}

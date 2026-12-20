@@ -1,0 +1,51 @@
+{
+ "call_id": "h2-comparer-20054105-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 186.0,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 11 AM",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 1.7,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 14.2,
+   "text": "Haan, bolo na. Dekhi toh thi maine trip."
+  },
+  {
+   "t": 27.7,
+   "text": "Haan, wife ke saath travel plan kar raha hoon, par koi special occasion toh nahi hai."
+  },
+  {
+   "t": 48.1,
+   "text": "Actually, humein group tours bilkul nahi pasande. Humein free time chahiye aur Swiss Alps mein achhe trains aur private arrangements chahiye."
+  },
+  {
+   "t": 94.0,
+   "text": "Jo trip website pe bani thi, usme 14 ghante ki flight aur May mein Christmas market dikha raha tha, jo thoda odd laga. Aap bataiye, aap kaise adjust karein ki trip better ho jaye aur humein achhe flights milein?"
+  },
+  {
+   "t": 126.8,
+   "text": "Hota hai website mein, samajh gaya. Par yeh bataiye, hotels kaunse hain aur woh city centre se kitne door hain? Aur kya Jungfraujoch included hai?"
+  },
+  {
+   "t": 153.5,
+   "text": "City centre se door hotels mein humein travel karne mein problem aayegi. Aur mujhe yeh bataiye, kya koi special discount mil sakta hai is package pe?"
+  },
+  {
+   "t": 184.1,
+   "text": "HDFC card toh hain mere paas. Lekin hotels ke options abhi bhi thode far hain, toh kya main kisi expert se baat karke hotels adjust kar sakta hoon? Kal 11 baje call back kar sakte hain?"
+  }
+ ],
+ "error": null
+}

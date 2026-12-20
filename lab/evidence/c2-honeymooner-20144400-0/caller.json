@@ -1,0 +1,62 @@
+{
+ "call_id": "c2-honeymooner-20144400-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.6,
+   "text": "Hello?"
+  },
+  {
+   "t": 14.2,
+   "text": "Haan, bilkul. Main bas price check karne ke liye dekh raha tha."
+  },
+  {
+   "t": 28.1,
+   "text": "Hum dono ja rahe hain, actually yeh mera honeymoon hai."
+  },
+  {
+   "t": 40.9,
+   "text": "Sneha ka sapna hai Eiffel Tower dekhna aur snow mein khelna."
+  },
+  {
+   "t": 75.0,
+   "text": "Haan, bhejo, lekin hum dono pure vegetarians hain, toh khane ka kya scene rahega?"
+  },
+  {
+   "t": 92.4,
+   "text": "Theek hai, main quote ka wait karta hoon."
+  },
+  {
+   "t": 97.9,
+   "text": "Theek hai, main wait kar raha hoon."
+  },
+  {
+   "t": 111.4,
+   "text": "Ek sawal hai, agar cancel karna pade toh refund ka kya scene rahega?"
+  },
+  {
+   "t": 121.6,
+   "text": "Theek hai, mujhe samajh aa gaya."
+  },
+  {
+   "t": 127.5,
+   "text": "Haan, bilkul, 12th May fix kar dete"
+  },
+  {
+   "t": 129.1,
+   "text": "Haan, 12th May fix karte hain aur total 4,59,000"
+  },
+  {
+   "t": 133.4,
+   "text": "Great, abhi ke liye ye fix hai. Thank you, bye."
+  },
+  {
+   "t": 134.9,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

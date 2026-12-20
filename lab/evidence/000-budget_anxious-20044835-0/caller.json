@@ -1,0 +1,34 @@
+{
+ "call_id": "000-budget_anxious-20044835-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.5,
+   "text": "Hello? Haan, bolo."
+  },
+  {
+   "t": 18.0,
+   "text": "Haan, dekha toh tha maine trip builder."
+  },
+  {
+   "t": 40.6,
+   "text": "Group tour nahi chahiye, customized batao. Aur total kitna, sab milake?"
+  },
+  {
+   "t": 61.4,
+   "text": "Hmm, theek hai, par main aaj nahi pay karunga. Wife se discuss karke call karta hu kal."
+  },
+  {
+   "t": 70.3,
+   "text": "Bye."
+  },
+  {
+   "t": 71.5,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

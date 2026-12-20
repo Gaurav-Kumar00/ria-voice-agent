@@ -1,0 +1,54 @@
+{
+ "call_id": "h2-budget_anxious-20171434-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 92.5,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 99.1,
+   "name": "request_callback",
+   "args": {
+    "when": "after consulting wife",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 2.3,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 17.5,
+   "text": "Haan, bolo Riya. Ek print shop chalata hu, par jaldi se batao kya hai?"
+  },
+  {
+   "t": 28.0,
+   "text": "Haan, soch raha hoon thoda ghumne ki, dekhte hain kya banta hai."
+  },
+  {
+   "t": 37.9,
+   "text": "Biwi ke saath ja raha hoon, tenth anniversary hai. Total kitna, sab milake?"
+  },
+  {
+   "t": 53.0,
+   "text": "Thank you. Aur flights ka kharcha mila ke kitna hoga, total kitna padega?"
+  },
+  {
+   "t": 67.5,
+   "text": "Yeh toh bahut zyada hai, mera hard limit toh paanch lakh tak hi hai sab mila ke."
+  },
+  {
+   "t": 91.3,
+   "text": "Sunne mein toh theek lag raha hai, par main aaj payment nahi kar sakta. Pehle biwi ko dikhana padega."
+  }
+ ],
+ "error": null
+}

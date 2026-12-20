@@ -1,0 +1,54 @@
+{
+ "call_id": "h2-honeymooner-20054105-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 116.7,
+   "name": "send_payment_link",
+   "args": {
+    "package_name": "Europe for All - Summer 2027",
+    "departure_date": "2027-05-16",
+    "travellers": 2,
+    "amount_now_inr": 206000,
+    "total_trip_inr": 459062
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.6,
+   "text": "Hello, Rohan here."
+  },
+  {
+   "t": 15.7,
+   "text": "Haan Ria, sahi time hai. Bolo."
+  },
+  {
+   "t": 31.1,
+   "text": "Haan, hum dono ke liye hai. Actually humari shadi hone wali hai February mein, toh honeymoon ke liye plan kar rahe hain."
+  },
+  {
+   "t": 49.4,
+   "text": "Hum dono ke liye Eiffel Tower dekhna aur snow mein khelna bahut zaruri hai. Sneha ka bada dream hai ye."
+  },
+  {
+   "t": 71.5,
+   "text": "Yeh package toh budget mein fit ho raha hai. Par hum pure vegetarian hain, toh khane ka kya scene hoga isme?"
+  },
+  {
+   "t": 86.9,
+   "text": "Haan, yeh chalega. Waise, agar plan cancel karna pade toh kya policy hai aapki?"
+  },
+  {
+   "t": 100.7,
+   "text": "Theek hai, yeh samajh mein aata hai. Hum book karne ke liye ready hain."
+  },
+  {
+   "t": 130.7,
+   "text": "Link mil gaya hai. Thank you, Riya. Bye."
+  }
+ ],
+ "error": null
+}

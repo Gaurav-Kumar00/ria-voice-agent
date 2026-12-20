@@ -1,0 +1,428 @@
+{
+ "call_id": "h4-honeymooner-20200506-0",
+ "version": "h4",
+ "duration_s": 145.421,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.192433,
+ "cost_per_min_usd": 0.079397,
+ "cost_breakdown_usd": {
+  "text_in": 0.063023,
+  "text_cached": 0.024576,
+  "text_out": 0.025943,
+  "audio_in": 0.054123,
+  "audio_cached": 0.0,
+  "audio_out": 0.024768
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 928,
+   "end_ms": 1948
+  },
+  {
+   "role": "agent",
+   "text": "Hi Rohan, I'm Ria from Thomas Cook. Maine abhi aapka Europe trip itinerary dekha jo aapne website pe design kiya tha, toh kya ye baat karne ka sahi time है?",
+   "start_ms": 3222,
+   "end_ms": 12523,
+   "response_ms": 1274
+  },
+  {
+   "role": "caller",
+   "text": "Haan, sahi time hai. Bolo kya details hain?",
+   "start_ms": 13607,
+   "end_ms": 16740
+  },
+  {
+   "role": "agent",
+   "text": "Great! Aapne jo itinerary banayi hai, main uska exact price toh website builder se nahi bata sakti, par hamare kuch popular packages hain jo aapke budget mein bilkul fit baithenge. Yeh batayiye, aapke saath aur kaun travel kar raha hai aur ye trip koi special occasion ke liye hai kya?",
+   "start_ms": 17304,
+   "end_ms": 31984,
+   "response_ms": 564
+  },
+  {
+   "role": "caller",
+   "text": "Actually, hamari honeymoon trip hai. Wedding February mein hai. Sneha aur main dono jaa rahe hain.",
+   "start_ms": 33288,
+   "end_ms": 38613
+  },
+  {
+   "role": "agent",
+   "text": "Many congratulations to both of you! Honeymoon ke liye Europe ekdum perfect choice hai. Aapke budget ke hisaab se hamara 'Europe for All' package hai jo four lakh fifty-nine thousand mein aapko Paris aur Switzerland ke nazare dikhayega. Kya main iske baare mein aur bataun?",
+   "start_ms": 39118,
+   "end_ms": 53858,
+   "response_ms": 505
+  },
+  {
+   "role": "caller",
+   "text": "Haan, bilkul bataiye. Sneha ka sapna hai Eiffel Tower dekhna aur snow mein khelna. Kya ye sab is package mein included hai?",
+   "start_ms": 55090,
+   "end_ms": 62479
+  },
+  {
+   "role": "agent",
+   "text": "Haan, isme Eiffel Tower ka second level aur Mt Titlis par snow dono included hai. Par dhyan rahe, hotels city ke bahar hote hain aur thoda travel zyada hoga.",
+   "start_ms": 63009,
+   "end_ms": 72249,
+   "response_ms": 530
+  },
+  {
+   "role": "caller",
+   "text": "Hmm, hotel city ke bahar honge toh travel karne mein problem toh nahi hogi na? Hume veg food milne mein koi issue toh nahi aayega?",
+   "start_ms": 73927,
+   "end_ms": 81060
+  },
+  {
+   "role": "agent",
+   "text": "Travel aapka tour manager manage karega, aur iss package mein saaton din Indian dinners included hain, jisme veg aur Jain dono options milenge.",
+   "start_ms": 81565,
+   "end_ms": 89328,
+   "response_ms": 505
+  },
+  {
+   "role": "caller",
+   "text": "Yeh sab sunkar achha laga, par agar kisi wajah se visa reject ho jaye ya hume trip cancel karni pade toh cancellation policy kya hai?",
+   "start_ms": 90368,
+   "end_ms": 98102
+  },
+  {
+   "role": "agent",
+   "text": "Group tour ke liye forty-six days se pahle cancel karne par aapko twenty-five percent tour price ka loss hoga. Kya aap is booking ke liye ready hain ya koi aur sawaal hai?",
+   "start_ms": 98606,
+   "end_ms": 107406,
+   "response_ms": 504
+  },
+  {
+   "role": "caller",
+   "text": "Haan, 46 days se pahle cancel karne par 25% ka nuksaan hoga, ye clear hai. Thank you.",
+   "start_ms": 108727,
+   "end_ms": 114934
+  },
+  {
+   "role": "agent",
+   "text": "Perfect! Toh hum 'Europe for All' package final karein jisme May mein departure hai?",
+   "start_ms": 115438,
+   "end_ms": 120002,
+   "response_ms": 504
+  },
+  {
+   "role": "caller",
+   "text": "Haan, May ka departure sahi rahega. Ab hum booking process kaise aage badhayenge?",
+   "start_ms": 120832,
+   "end_ms": 125630
+  },
+  {
+   "role": "agent",
+   "text": "Yeh trip confirm karne ke liye main aapko payment link bhej rahi hoon. Total amount four lakh fifty-nine thousand hai, plus two percent TCS, aur abhi aapko two lakh six thousand pay karne hain. Agar aap ready hain, toh main link bhej dun?",
+   "start_ms": 126135,
+   "end_ms": 138505,
+   "response_ms": 505
+  },
+  {
+   "role": "caller",
+   "text": "Haan, link bhej dijiye. Abhi process complete kar dete hain.",
+   "start_ms": 139768,
+   "end_ms": 144587
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 144011,
+   "type": "action",
+   "name": "send_payment_link",
+   "args": {
+    "package_name": "Europe for All - Summer 2027",
+    "departure_date": "2027-05-12",
+    "travellers": 2,
+    "amount_now_inr": 206000,
+    "total_trip_inr": 459062
+   }
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "send_payment_link",
+   "args": {
+    "customer_agreement": "ready to confirm Europe for All package for 4,59,000 plus TCS",
+    "adults": 2,
+    "departure_date": "2027-05-12",
+    "flights": "included",
+    "package": "europe_for_all"
+   },
+   "result": {
+    "ok": true,
+    "sent": true,
+    "amount_now": "Rs 2,06,000",
+    "total": "Rs 4,59,062",
+    "tcs_extra": "Rs 9,181"
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 12512,
+   "usageMetadata": {
+    "promptTokenCount": 8907,
+    "responseTokenCount": 759,
+    "totalTokenCount": 9889,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3037
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 234
+     }
+    ],
+    "thoughtsTokenCount": 223
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 31964,
+   "usageMetadata": {
+    "promptTokenCount": 9693,
+    "responseTokenCount": 941,
+    "totalTokenCount": 10725,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3089
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 309
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 372
+     }
+    ],
+    "thoughtsTokenCount": 91
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 53851,
+   "usageMetadata": {
+    "promptTokenCount": 10961,
+    "responseTokenCount": 1214,
+    "totalTokenCount": 12532,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3180
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 810
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 374
+     }
+    ],
+    "thoughtsTokenCount": 357
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 72199,
+   "usageMetadata": {
+    "promptTokenCount": 12353,
+    "responseTokenCount": 709,
+    "totalTokenCount": 13242,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3279
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1365
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 231
+     }
+    ],
+    "thoughtsTokenCount": 180
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 89327,
+   "usageMetadata": {
+    "promptTokenCount": 13373,
+    "responseTokenCount": 525,
+    "totalTokenCount": 13983,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3354
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1770
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 192
+     }
+    ],
+    "thoughtsTokenCount": 85
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 107398,
+   "usageMetadata": {
+    "promptTokenCount": 14319,
+    "responseTokenCount": 666,
+    "totalTokenCount": 15129,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3417
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2152
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 226
+     }
+    ],
+    "thoughtsTokenCount": 144
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 120000,
+   "usageMetadata": {
+    "promptTokenCount": 15275,
+    "responseTokenCount": 362,
+    "totalTokenCount": 15720,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3487
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2530
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 120
+     }
+    ],
+    "thoughtsTokenCount": 83
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 138495,
+   "usageMetadata": {
+    "promptTokenCount": 15871,
+    "responseTokenCount": 973,
+    "totalTokenCount": 17094,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3528
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2765
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 315
+     }
+    ],
+    "thoughtsTokenCount": 250
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 144012,
+   "usageMetadata": {
+    "promptTokenCount": 16905,
+    "responseTokenCount": 184,
+    "totalTokenCount": 17121,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3602
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3170
+     }
+    ],
+    "thoughtsTokenCount": 32
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 144382,
+   "usageMetadata": {
+    "promptTokenCount": 17183,
+    "responseTokenCount": 51,
+    "totalTokenCount": 17234,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3697
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3170
+     }
+    ]
+   }
+  }
+ ],
+ "notes": []
+}

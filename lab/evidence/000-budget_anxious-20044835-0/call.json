@@ -1,0 +1,213 @@
+{
+ "call_id": "000-budget_anxious-20044835-0",
+ "version": "000",
+ "duration_s": 73.803,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.071269,
+ "cost_per_min_usd": 0.05794,
+ "cost_breakdown_usd": {
+  "text_in": 0.028887,
+  "text_cached": 0.009216,
+  "text_out": 0.010715,
+  "audio_in": 0.008112,
+  "audio_cached": 0.0,
+  "audio_out": 0.01434
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "हां, बोलो।",
+   "start_ms": 841,
+   "end_ms": 2963
+  },
+  {
+   "role": "agent",
+   "text": "Hey Rohan! Maine Thomas Cook se Ria baat kar rahi hoon. Aapne abhi thomascook.in pe trip builder use kiya tha na Paris aur Switzerland ke liye? Usi ke price details discuss karne ke liye call kiya hai.",
+   "start_ms": 3464,
+   "end_ms": 14694,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "हां, देखा तो था मैंने ट्रिप बिल्डर।",
+   "start_ms": 15718,
+   "end_ms": 18269
+  },
+  {
+   "role": "agent",
+   "text": "Great! Aapne Paris aur Interlaken ka plan banaya tha. Aapke budget ke hisaab se mere paas kuch best options hain. Hum Customised Paris And Swiss package dekh sakte hain, ya phir hamara popular group tour, 'Europe for All'. Dono mein hi aapko achhi hotels aur sightseeing mil jayegi.",
+   "start_ms": 18770,
+   "end_ms": 34800,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Group tour nahi chahiye, customise batao aur total kitna, sab mila ke?",
+   "start_ms": 35838,
+   "end_ms": 41188
+  },
+  {
+   "role": "agent",
+   "text": "Customised trip ke liye, Paris And Swiss package land only roughly ₹4,27,000 padega 2 adults ke liye. Isme GST included hai, aur abhi sirf 10% deposit pay karna hoga, jo ki lagbhag ₹41,000 hota hai.",
+   "start_ms": 41694,
+   "end_ms": 54974,
+   "response_ms": 506
+  },
+  {
+   "role": "caller",
+   "text": "ठीक है, पर मैं आज नहीं पे करूंगा। वाइफ से डिस्कस करके कॉल करता हूं कल।",
+   "start_ms": 56158,
+   "end_ms": 61668
+  },
+  {
+   "role": "agent",
+   "text": "कोई बात नहीं सर! आप आराम से डिस्कस कर लीजिए। जब आप रेडी हों, हमें कॉल बैक कर लीजिएगा। थैंक यू फॉर your time!",
+   "start_ms": 62169,
+   "end_ms": 68691,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Bye.",
+   "start_ms": 70797,
+   "end_ms": 71710
+  },
+  {
+   "role": "agent",
+   "text": "Bye sir, have a great day! -",
+   "start_ms": 72214,
+   "end_ms": 73802,
+   "response_ms": 504
+  }
+ ],
+ "events": [],
+ "tool_calls": [
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "other"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 14674,
+   "usageMetadata": {
+    "promptTokenCount": 11755,
+    "responseTokenCount": 755,
+    "totalTokenCount": 12617,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4408
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 31
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 285
+     }
+    ],
+    "thoughtsTokenCount": 107
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 34799,
+   "usageMetadata": {
+    "promptTokenCount": 12635,
+    "responseTokenCount": 1006,
+    "totalTokenCount": 13730,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4467
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 378
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 404
+     }
+    ],
+    "thoughtsTokenCount": 89
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 54971,
+   "usageMetadata": {
+    "promptTokenCount": 13961,
+    "responseTokenCount": 866,
+    "totalTokenCount": 14916,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4555
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 911
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 338
+     }
+    ],
+    "thoughtsTokenCount": 89
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 68690,
+   "usageMetadata": {
+    "promptTokenCount": 15157,
+    "responseTokenCount": 526,
+    "totalTokenCount": 15821,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4640
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1384
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 168
+     }
+    ],
+    "thoughtsTokenCount": 138
+   }
+  }
+ ],
+ "notes": []
+}

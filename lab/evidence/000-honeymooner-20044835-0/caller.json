@@ -1,0 +1,66 @@
+{
+ "call_id": "000-honeymooner-20044835-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 144.7,
+   "name": "send_payment_link",
+   "args": {
+    "package_name": "Paris And Swiss",
+    "departure_date": "2027-02-15",
+    "travellers": 2,
+    "amount_now_inr": 40686,
+    "total_trip_inr": 427207
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.5,
+   "text": "Hello, haan, kaun?"
+  },
+  {
+   "t": 15.8,
+   "text": "Haan Ria, maine dekha tha website pe kuch options."
+  },
+  {
+   "t": 31.6,
+   "text": "Haan, wahi plan dekh raha tha main. Total cost kitna padega aur kya kya include hai usme?"
+  },
+  {
+   "t": 60.1,
+   "text": "Yeh toh budget mein aa raha hai, lekin hum log vegetarian hain toh khane ka kya arrangements rahenge? Plus, yeh hamara honeymoon hai toh kuch special expect kar sakte hain kya?"
+  },
+  {
+   "t": 77.1,
+   "text": "Haan, bilkul! Veg options mil jaayenge aur honeymoon request pe cake ya room decor ka zaroor hotel se dekh lenge."
+  },
+  {
+   "t": 90.9,
+   "text": "Main flights khud dekh lunga. Visa process ka guidance milega na? Aur cancellation policy kya hai?"
+  },
+  {
+   "t": 115.1,
+   "text": "Thik hai, visa aur cancellation clear hai. Jo humne sightseeing hotels aur baaki details discuss kiye hain, sab final quote mein aa gaya na?"
+  },
+  {
+   "t": 126.6,
+   "text": "Haan, hum log 15th February se travel plan kar rahe hain. 10 din ka trip rakhenge."
+  },
+  {
+   "t": 143.6,
+   "text": "Haan, payment link bhej dijiye, main check karta hoon aur confirm karta hoon."
+  },
+  {
+   "t": 160.7,
+   "text": "Haan, link mil gaya hai. Main check karta hoon. Thank you. Bye!"
+  },
+  {
+   "t": 161.8,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

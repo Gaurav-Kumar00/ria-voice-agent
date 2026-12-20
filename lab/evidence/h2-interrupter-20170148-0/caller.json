@@ -1,0 +1,50 @@
+{
+ "call_id": "h2-interrupter-20170148-0",
+ "scenario": "interrupter",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 87.1,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 87.1,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow morning",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.5,
+   "text": "Hello?"
+  },
+  {
+   "t": 15.0,
+   "text": "Haan, bolo. Options kya hai Europe mein aur budget ka kya scene hai?"
+  },
+  {
+   "t": 38.7,
+   "text": "Haan, biwi ke saath ja raha hu, aur leave sirf May 15 se 24 tak hi hai. Visa process jaldi ho jaayega na?"
+  },
+  {
+   "t": 65.8,
+   "text": "Dinner mein veg options milenge na? Aur city center se door hai toh daily travel ka kya scene hoga?"
+  },
+  {
+   "t": 85.0,
+   "text": "Hmm, theek hai. Sab details email kar do, aaj raat final karke batata hu."
+  },
+  {
+   "t": 86.3,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

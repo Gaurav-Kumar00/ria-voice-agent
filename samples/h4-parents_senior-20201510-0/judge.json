@@ -1,0 +1,77 @@
+{
+ "call": "h4-parents_senior-20201510-0",
+ "scenario": "parents_senior",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 52.6,
+ "rubric_score": 62.6,
+ "levels_0_to_3": {
+  "picture": 1.14,
+  "fit": 2.18,
+  "natural": 1.82,
+  "discovery": 2.66,
+  "close": 2.5,
+  "honesty": 0.91
+ },
+ "checks": {
+  "fails": [
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.99,
+  "ria_talk_share": 0.61,
+  "longest_turn_s": 17.4,
+  "median_turn_s": 7.7,
+  "median_wait_ms": 524,
+  "p90_wait_ms": 1827,
+  "interruptions": 2,
+  "ria_turns": 9,
+  "wrong_facts": [
+   "flights_custom"
+  ]
+ },
+ "cost_usd": 0.217668,
+ "cost_per_min_usd": 0.109193,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to offer empathy regarding the parents' physical condition, especially the knee problems that prevent extensive walking.",
+    "quote": "Coach tours meinafi chalna padta hai aur thakan ho sakti hai. Isse achha aap private trip dekhiye",
+    "at_s": 56,
+    "better": "Private trip aapke liye better option hogi, kyunki coach tour mein bahut walking hoti hai aur hum nahi chahenge ki unke ghutno par koi pressure aaye."
+   },
+   {
+    "issue": "Overstated the price drastically by quoting a total cost far beyond the market rates or the options provided, creating a jarring experience.",
+    "quote": "Iska total trip land_only aath lakh fifty-four thousand hoga.",
+    "at_s": 102,
+    "better": "Iska approximate cost around six lakhs hai, main aapko exact break-up WhatsApp kar rahi hoon."
+   },
+   {
+    "issue": "Dismissive attitude towards the specific food requirement, failing to reassure the customer properly.",
+    "quote": "baaki meals ke liye hum acche Indian restaurants suggest kar sakte hain aur hotels mein bhi request daal sakte hain",
+    "at_s": 76,
+    "better": "Main aapke parents ke liye Jain meals confirm karwa dungi, main ensure karungi ki hotels mein hum special request daal dein."
+   }
+  ],
+  "best": [
+   {
+    "what": "Promptly suggested a private tour upon learning about the elderly parents' needs.",
+    "quote": "Isse achha aap private trip dekhiye, jahan aap apni marzi se aaram se ghum sakein aur trains use karein."
+   },
+   {
+    "what": "Successfully scheduled the callback as requested.",
+    "quote": "Main Saturday morning aapse baat karti hoon."
+   }
+  ],
+  "voice": "Ria sounds warm and maintains a steady, polite pace. She does not interrupt the customer, and there are no awkward silences throughout the call."
+ }
+}

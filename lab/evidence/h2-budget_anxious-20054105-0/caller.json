@@ -1,0 +1,58 @@
+{
+ "call_id": "h2-budget_anxious-20054105-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 141.9,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.8,
+   "text": "Haan, hello."
+  },
+  {
+   "t": 22.9,
+   "text": "Haan, bolo. Sahi time hai."
+  },
+  {
+   "t": 34.1,
+   "text": "Biwi ke saath ja raha hu, 10th anniversary hai humari."
+  },
+  {
+   "t": 47.9,
+   "text": "Bas tension free ghumna hai, aur total kitna, sab milake?"
+  },
+  {
+   "t": 75.8,
+   "text": "Dekho, 5 lakh mera hard limit hai, sab milake. Isme taxes vagera sab aa gaya na? Kuch hidden charges toh nahi honge baad mein?"
+  },
+  {
+   "t": 98.1,
+   "text": "Visa toh abhi apply nahi kiya hai. Tabhi sahi dates decide nahi kar pa rahe."
+  },
+  {
+   "t": 122.3,
+   "text": "Mai ka mahina toh theek hai, par agar cancellation hua, toh paisa kitna wapas milega? Papa ki tabiyat kharab rehti hai thodi."
+  },
+  {
+   "t": 140.7,
+   "text": "Main apni biwi se discuss karke aaj raat batata hu. Aap mujheDETAILS WhatsApp pe bhej sakte ho?"
+  },
+  {
+   "t": 151.6,
+   "text": "Haan, theek hai. Jab bhej do toh batana."
+  },
+  {
+   "t": 162.7,
+   "text": "Haan, mil gaya. Bye."
+  }
+ ],
+ "error": null
+}

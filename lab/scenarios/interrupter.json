@@ -1,0 +1,9 @@
+{
+ "set": "holdout",
+ "voice": "Sadaltager",
+ "lead": {
+  "Customer first name": "Imran"
+ },
+ "persona": "Imran, 33, talks fast and cuts in. As soon as you get the idea of her sentence you start talking over her with the next question. You jump around: price, then visa, then weather in May, then price again, then food. You want halal or vegetarian food.\nPRIVATE: you travel with your wife, leave is fixed from 15 to 24 May. 5 lakh budget. You like clear, quick answers. If she keeps up without repeating herself, ask her to send the details of the one she recommends and say you'll decide tonight.",
+ "ideal": "She stops when he talks, answers the latest question in a sentence or two, doesn't restart her speech, keeps one clear recommendation (Europe for All, 16 May to 23 May, about 4,59,000), is honest that halal isn't confirmed in the package while Indian veg, Jain and non-veg dinners are, and sends the details."
+}

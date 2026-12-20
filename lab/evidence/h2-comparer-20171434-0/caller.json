@@ -1,0 +1,62 @@
+{
+ "call_id": "h2-comparer-20171434-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 151.4,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 162.6,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "details_sent",
+ "caller_said": [
+  {
+   "t": 2.2,
+   "text": "Hello, haan boliye."
+  },
+  {
+   "t": 16.2,
+   "text": "Haan, time toh hai. Boliye, kya help karni hai?"
+  },
+  {
+   "t": 26.7,
+   "text": "Meri wife ke saath plan kar raha hoon."
+  },
+  {
+   "t": 41.8,
+   "text": "Main dusre quotes bhi dekh raha hoon, toh budget exact toh nahi par around 6 lakhs expect kar raha hoon."
+  },
+  {
+   "t": 62.4,
+   "text": "Sunne mein theek hai, par yeh bataiye ki ismein hotels kaunse hain and city centre se kitne door hain?"
+  },
+  {
+   "t": 81.2,
+   "text": "Haan, humein city centre ke paas hotels chahiye taaki hum khud se ghum sakein, group tours mein nahi jaana humein."
+  },
+  {
+   "t": 107.9,
+   "text": "Haan, direct flights chahiye. Aur yeh bataiye ki kya Iternary mein Jungfraujoch included hai? Website par toh 15 May ke liye Christmas market dikha raha tha, uska kya matlab hai?"
+  },
+  {
+   "t": 130.5,
+   "text": "Yeh quote budget se thoda upar ja raha hai. Kya koi khas discount ya offer applicable hai jisse yeh budget mein aa sake?"
+  },
+  {
+   "t": 150.1,
+   "text": "Theek hai, yeh price better lag rahi hai. Par main puri itinerary detail mein dekhunga, uske baad hi final kuch bol paunga."
+  }
+ ],
+ "error": null
+}

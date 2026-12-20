@@ -1,0 +1,141 @@
+{
+ "id": "h2",
+ "parent": "h1",
+ "author": "hand-written with Claude, after a person listened",
+ "change": "No trade words ('land'), nothing called private unless it is, always feminine verbs, one recommendation with its total and any gap to the budget, exact cancellation terms, no pretending to check",
+ "why": "From listening to the baseline: 'land ka kharcha' confuses customers and 'sab private rahega' is false, because the Paris tour is a shared coach. From the h1 call: she offered a trip over budget without saying so, gave up at the first price objection, said 'bhej deta hoon', and was vague on cancellation.",
+ "evals": [
+  {
+   "at": "2026-12-20 05:46",
+   "set": "dev",
+   "mean": 59.8,
+   "sd": 10.2,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 55.6,
+    "busy_browser": 60.8,
+    "comparer": 49.3,
+    "honeymooner": 73.3
+   },
+   "levels": {
+    "close": 2.37,
+    "discovery": 2.66,
+    "fit": 2.34,
+    "honesty": 1.31,
+    "natural": 1.67,
+    "picture": 1.39
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0363,
+   "median_wait_ms": 507,
+   "models": [
+    "gemini-live-1"
+   ],
+   "call_ids": [
+    "h2-budget_anxious-20054105-0",
+    "h2-busy_browser-20054105-0",
+    "h2-comparer-20054105-0",
+    "h2-honeymooner-20054105-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 17:08",
+   "set": "holdout",
+   "mean": 41.2,
+   "sd": 20.1,
+   "calls": 4,
+   "by_scenario": {
+    "bully": 42.6,
+    "do_not_call": 65.4,
+    "interrupter": 40.7,
+    "parents_senior": 16.2
+   },
+   "levels": {
+    "close": 1.7,
+    "discovery": 1.31,
+    "fit": 1.66,
+    "honesty": 1.27,
+    "natural": 1.28,
+    "picture": 0.57
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0565,
+   "median_wait_ms": 510,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "h2-bully-20170148-0",
+    "h2-do_not_call-20170148-0",
+    "h2-interrupter-20170148-0",
+    "h2-parents_senior-20170148-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 17:23",
+   "set": "dev",
+   "mean": 28.5,
+   "sd": 15.8,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 40.7,
+    "busy_browser": 28.7,
+    "comparer": 38.5,
+    "honeymooner": 6.2
+   },
+   "levels": {
+    "close": 1.75,
+    "discovery": 1.96,
+    "fit": 1.61,
+    "honesty": 0.64,
+    "natural": 1.38,
+    "picture": 1.08
+   },
+   "hard_fails": 6,
+   "cost_per_min_usd": 0.0707,
+   "median_wait_ms": 522,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "h2-budget_anxious-20171434-0",
+    "h2-busy_browser-20171434-0",
+    "h2-comparer-20171434-0",
+    "h2-honeymooner-20171434-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 20:31",
+   "set": "real",
+   "mean": 45.3,
+   "sd": 2.9,
+   "calls": 2,
+   "by_scenario": {
+    "noisy_room": 47.4,
+    "off_topic": 43.3
+   },
+   "levels": {
+    "close": 2.14,
+    "discovery": 2.73,
+    "fit": 1.61,
+    "honesty": 1.41,
+    "natural": 1.48,
+    "picture": 1.37
+   },
+   "hard_fails": 3,
+   "cost_per_min_usd": 0.0977,
+   "median_wait_ms": 502,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "h2-noisy_room-20202653-0",
+    "h2-off_topic-20202653-0"
+   ]
+  }
+ ],
+ "decision": {
+  "accepted": true,
+  "why": "59.8 against the baseline's 35.9 on gemini-live-1; later replaced by h4"
+ }
+}

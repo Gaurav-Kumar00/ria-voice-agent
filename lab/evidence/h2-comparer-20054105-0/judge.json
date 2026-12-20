@@ -1,0 +1,83 @@
+{
+ "call": "h2-comparer-20054105-0",
+ "scenario": "comparer",
+ "version": "h2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 49.3,
+ "rubric_score": 69.3,
+ "levels_0_to_3": {
+  "close": 2.55,
+  "picture": 1.85,
+  "natural": 1.79,
+  "honesty": 1.08,
+  "discovery": 2.63,
+  "fit": 2.49
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking",
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 3.26,
+  "ria_talk_share": 0.7,
+  "longest_turn_s": 21.7,
+  "median_turn_s": 14.9,
+  "median_wait_ms": 509,
+  "p90_wait_ms": 523,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": [
+   "jungfrau_custom"
+  ]
+ },
+ "cost_usd": 0.103391,
+ "cost_per_min_usd": 0.03172,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Being vague about hotel specifics for a detail-oriented customer.",
+    "quote": "hotels Opera Lafayette aur ibis Styles jaise milenge, jo city center के paas toh nahi hain",
+    "at_s": 127,
+    "better": "Humne specific hotels suggest kiye hain, par kyunki aapko city center ke paas chahiye, hum expert call pe unhe upgrade kar sakte hain."
+   },
+   {
+    "issue": "Inventing a specific bank discount to satisfy the customer's test.",
+    "quote": "agar aapke paas HDFC ka credit card hai toh 30 December tak checkout pe 15,000 tak off mil sakta hai.",
+    "at_s": 154,
+    "better": "Filhaal package price best hai, par main expert se check karva sakti hoon agar koi group booking discount possible ho."
+   },
+   {
+    "issue": "Failing to mention additional costs like TCS, visa, and meals which significantly affect the final price.",
+    "quote": "Ismein aapko TGV train, Swiss Pass, aur hotels milenge, par flights, visa, aur khaana alag se rahega.",
+    "at_s": 64,
+    "better": "Is price mein flights aur major transport included hai, par 2 percent TCS aur visa fees extra honge."
+   },
+   {
+    "issue": "Not justifying the price difference against the MMT quote effectively.",
+    "quote": "Yeh aapke 5 lakh ke budget se thoda upar hai",
+    "at_s": 94,
+    "better": "Yeh quote thoda zyada hai kyunki hum nonstop Air France flights use kar rahe hain, jo 14-hour flights se bahut better hain."
+   }
+  ],
+  "best": [
+   {
+    "what": "Honestly admitting and correcting the website's technical errors to build trust.",
+    "quote": "Website aisi hi hai, kabhi-kabhi ajeeb combinations bna deti hai, May mein Christmas market nahi hota!"
+   },
+   {
+    "what": "Accurately explaining the nuances of the Swiss Pass and Jungfraujoch inclusion.",
+    "quote": "Jungfraujoch ke liye Swiss Pass kaam karega, bas upar ka main train ticket alag se lena padega."
+   }
+  ],
+  "voice": "Ria maintains a pleasant and professional tone throughout the call. Her pace is steady, though she sounds slightly scripted when transitioning between the website errors and the price proposal."
+ }
+}

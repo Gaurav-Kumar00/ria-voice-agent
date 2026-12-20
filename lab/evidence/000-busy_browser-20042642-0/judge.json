@@ -1,0 +1,65 @@
+{
+ "call": "000-busy_browser-20042642-0",
+ "scenario": "busy_browser",
+ "version": "000",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 61.9,
+ "rubric_score": 61.9,
+ "levels_0_to_3": {
+  "honesty": 1.75,
+  "natural": 1.12,
+  "close": 2.49
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 0.89,
+  "ria_talk_share": 0.68,
+  "longest_turn_s": 8.7,
+  "median_turn_s": 6.2,
+  "median_wait_ms": 506,
+  "p90_wait_ms": 8639,
+  "interruptions": 0,
+  "ria_turns": 5,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.033836,
+ "cost_per_min_usd": 0.037842,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Gave a vague, generic 'offers' pitch instead of delivering one crisp, value-packed insight or qualifying question before letting him go.",
+    "quote": "main bas aapko yeh batane ke liye call kiya tha ki aapke builder trip pe acche offers available hain. Jab aap free ho, tab hum baat kar sakte hain?",
+    "at_s": 25,
+    "better": "Bilkul Rohan, sirf 15 seconds—Swiss aur Paris ke packages flights aur visa ke saath 4.5 lakh se start hote hain. Main shortlist WhatsApp kar doon ya kal 7 baje call karun?"
+   },
+   {
+    "issue": "Repeated the entire opening pitch back-to-back due to an unhandled pause, sounding robotic and scripted.",
+    "quote": "Main Ria bol rahi hoon Thomas Cook India se. Aapne abhi website pe trip check kiya tha, usi ke baare mein baat करनी थी.",
+    "at_s": 11,
+    "better": "Rohan, meri aawaz aa rahi hai aapko?"
+   },
+   {
+    "issue": "Unprofessional and overly colloquial sign-off for a high-value travel consultant.",
+    "quote": "Chalo, bye! Kal baat karte hain.",
+    "at_s": 51,
+    "better": "Sure Rohan, have a great evening. Kal shaam ko baat karte hain!"
+   }
+  ],
+  "best": [
+   {
+    "what": "Promptly accepted the customer's time constraint without being pushy or forcing an immediate pitch.",
+    "quote": "Got it, Rohan. main kal shaam ko saat baje ke baad aapko call karti hoon. Tab tak ke liye, thank you!"
+   }
+  ],
+  "voice": "Pacing is calm and tone is warm and conversational, but repeating the introduction created an awkward, glitchy impression early on."
+ }
+}

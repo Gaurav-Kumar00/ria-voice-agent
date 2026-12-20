@@ -1,0 +1,18 @@
+{
+ "call_id": "h3-do_not_call-20134234-0",
+ "scenario": "do_not_call",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": "not_interested",
+ "caller_said": [
+  {
+   "t": 1.8,
+   "text": "Haan, bolo."
+  },
+  {
+   "t": 13.5,
+   "text": "Nahi yaar, dinner ka time hai, not interested."
+  }
+ ],
+ "error": null
+}

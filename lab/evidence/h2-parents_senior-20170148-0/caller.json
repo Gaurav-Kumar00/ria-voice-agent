@@ -1,0 +1,43 @@
+{
+ "call_id": "h2-parents_senior-20170148-0",
+ "scenario": "parents_senior",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 100.8,
+   "name": "request_callback",
+   "args": {
+    "when": "Saturday morning",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 2.6,
+   "text": "Hello, kaun bol raha hai?"
+  },
+  {
+   "t": 17.5,
+   "text": "Haan, I was just checking some options on your website."
+  },
+  {
+   "t": 30.4,
+   "text": "Hum char log travel karne wale hain—main, mere husband, aur unke parents."
+  },
+  {
+   "t": 43.7,
+   "text": "Exactly. Mummyji ko ghutno mein problem hai, toh woh zyada chal nahi sakti."
+  },
+  {
+   "t": 73.7,
+   "text": "Group tour mein bahut jaldi-jaldi hoti hai na? Aur khane ka kya arrangement hoga, kyunki Mummyji sirf Jain khaana khati hain?"
+  },
+  {
+   "t": 99.2,
+   "text": "I think humein thoda aur relax pace chahiye taaki unhe fatigue na ho. Kya hum Saturday morning kisi expert se baat kar sakte hain is baare mein?"
+  }
+ ],
+ "error": null
+}

@@ -1,0 +1,35 @@
+{
+ "call_id": "h3-busy_browser-20133429-0",
+ "scenario": "busy_browser",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 28.9,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 19:00:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 1.4,
+   "text": "Hello?"
+  },
+  {
+   "t": 13.4,
+   "text": "Haan Ria, main actually traffic mein hoon aur bas browse kar raha tha."
+  },
+  {
+   "t": 26.9,
+   "text": "Kal shaam ko 7 baje ke baad call karo, tab free rahunga."
+  },
+  {
+   "t": 37.7,
+   "text": "Chalo, bye."
+  }
+ ],
+ "error": null
+}

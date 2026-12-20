@@ -1,0 +1,539 @@
+{
+ "call_id": "h2-honeymooner-20054105-0",
+ "version": "h2",
+ "duration_s": 136.125,
+ "models": [
+  "gemini-live-1"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.096489,
+ "cost_per_min_usd": 0.04253,
+ "cost_breakdown_usd": {
+  "text_in": 0.021289,
+  "text_cached": 0.000368,
+  "text_out": 0.016591,
+  "audio_in": 0.031848,
+  "audio_cached": 0.000749,
+  "audio_out": 0.025644
+ },
+ "transcript": [
+  {
+   "role": "agent",
+   "text": "Hey Rohan, Ria here from Thomas Cook. Maine dekha aapne website pe ek Europe trip banaya hai, toh kya abhi baat karne ka sahi time hai?",
+   "start_ms": 4025,
+   "end_ms": 12275
+  },
+  {
+   "role": "caller",
+   "text": "Haan Ria, sahi time hai. Bolo.",
+   "start_ms": 13323,
+   "end_ms": 16112
+  },
+  {
+   "role": "agent",
+   "text": "Badhiya! Maine aapka trip builder dekha, Paris aur Interlaken ka plan banaya hai aapne. Yeh trip aap dono ke liye hai?",
+   "start_ms": 16620,
+   "end_ms": 23801,
+   "response_ms": 508
+  },
+  {
+   "role": "caller",
+   "text": "Haan, hum dono ke liye hai. Actually hamari shaadi hone waali hai February mein toh honeymoon ke liye plan kar rahe hain.",
+   "start_ms": 24882,
+   "end_ms": 31478
+  },
+  {
+   "role": "agent",
+   "text": "Arre wah, advance congratulations! Honeymoon ke liye toh Europe best hai. Toh is trip mein aapke liye sabse important kya hai, aaram se ghumna ya saare main sights dekhna?",
+   "start_ms": 31988,
+   "end_ms": 42594,
+   "response_ms": 510
+  },
+  {
+   "role": "caller",
+   "text": "Hum dono ke liye Eiffel Tower dekhna aur snow mein khelna bahut zaroori hai. Sneha ka bada dream hai yeh.",
+   "start_ms": 43642,
+   "end_ms": 50156
+  },
+  {
+   "role": "agent",
+   "text": "Sneha ka dream sunke mazaa aa gaya! May mein Titlis pe snow pakka milegi, aur Eiffel Tower ka magic alag hota hai. Aapke budget ke liye hamara 'Europe for All' package best rahega, jo chaar lakh unsath hazaar ka hai.k.",
+   "start_ms": 50672,
+   "end_ms": 64833,
+   "response_ms": 516
+  },
+  {
+   "role": "caller",
+   "text": "Yeh package toh budget mein fit ho raha hai, par hum pure vegetarian hain toh khane ka kya scene hoga isme?",
+   "start_ms": 65962,
+   "end_ms": 72082
+  },
+  {
+   "role": "agent",
+   "text": "Isme aapko breakfast aur saat Indian dinners milenge, jisme veg aur Jain options bhi aate hain. Lunch aapko khud dekhna hoga. Yeh chale ga aapko?",
+   "start_ms": 72594,
+   "end_ms": 80984,
+   "response_ms": 512
+  },
+  {
+   "role": "caller",
+   "text": "Haan, yeh chalega. Waise agar plan cancel karna pade toh kya policy hai aapki?",
+   "start_ms": 82082,
+   "end_ms": 87276
+  },
+  {
+   "role": "agent",
+   "text": "Agar aap chhayalis din ya usse pehle cancel karte hain, toh tour price ka pachees percent kat-ta hai. Aur paas aane pe yeh percentage badhta jata hai.",
+   "start_ms": 87776,
+   "end_ms": 96258,
+   "response_ms": 500
+  },
+  {
+   "role": "caller",
+   "text": "Thik hai, yeh samajh mein aata hai. Hum book karne ke liye ready hain.",
+   "start_ms": 97403,
+   "end_ms": 101339
+  },
+  {
+   "role": "agent",
+   "text": "Awesome! Toh aapka Europe for All tour, solah May ke liye, chaar lakh unsath hazaar ka hai. Ispe do percent TCS extra hai, aur abhi aapko do lakh chhah hazaar bharne honge. Main aapko abhi payment link bhejti hoon.",
+   "start_ms": 101840,
+   "end_ms": 115760,
+   "response_ms": 501
+  },
+  {
+   "role": "agent",
+   "text": "Link WhatsApp pe bhej diya hai,aap wahan se payment ka process pura kar sakte hain.",
+   "start_ms": 116085,
+   "end_ms": 120189
+  },
+  {
+   "role": "agent",
+   "text": "Payment link mein TCS amount bhi clear kar diya hai, jo ki nau hazaar ek sau ikasi rupaye hai.",
+   "start_ms": 120487,
+   "end_ms": 126007
+  },
+  {
+   "role": "caller",
+   "text": "Link mil gaya hai. Thank you Ria. Bye.",
+   "start_ms": 127802,
+   "end_ms": 131227
+  },
+  {
+   "role": "agent",
+   "text": "Arre, my pleasure! Enjoy kijiye aapka honeymoon. Bye bye!",
+   "start_ms": 131729,
+   "end_ms": 136089,
+   "response_ms": 502
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 116748,
+   "type": "action",
+   "name": "send_payment_link",
+   "args": {
+    "package_name": "Europe for All - Summer 2027",
+    "departure_date": "2027-05-16",
+    "travellers": 2,
+    "amount_now_inr": 206000,
+    "total_trip_inr": 459062
+   }
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "get_quote",
+   "args": {
+    "flights": "included",
+    "departure_date": "2027-05-16",
+    "adults": 2,
+    "package": "europe_for_all"
+   },
+   "result": {
+    "ok": true,
+    "package": "europe_for_all",
+    "package_name": "Europe for All - Summer 2027",
+    "departure_date": "2027-05-16",
+    "adults": 2,
+    "flights": "included",
+    "total_trip_inr": 459062,
+    "amount_now_inr": 206000,
+    "tcs_extra_inr": 9181
+   }
+  },
+  {
+   "name": "send_payment_link",
+   "args": {
+    "package": "europe_for_all",
+    "customer_agreement": "Thik hai, yeh samajh mein aata hai. Hum book karne ke liye ready hain.",
+    "departure_date": "2027-05-16",
+    "adults": 2,
+    "flights": "included"
+   },
+   "result": {
+    "ok": true,
+    "sent": true,
+    "amount_now": "Rs 2,06,000",
+    "total": "Rs 4,59,062",
+    "tcs_extra": "Rs 9,181"
+   }
+  },
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "payment_link_sent"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 12269,
+   "usageMetadata": {
+    "promptTokenCount": 3337,
+    "responseTokenCount": 207,
+    "totalTokenCount": 3950,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3337
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 207
+     }
+    ],
+    "thoughtsTokenCount": 406
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 23800,
+   "usageMetadata": {
+    "promptTokenCount": 3683,
+    "responseTokenCount": 181,
+    "totalTokenCount": 4285,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3409
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 274
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 181
+     }
+    ],
+    "thoughtsTokenCount": 421
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 42593,
+   "usageMetadata": {
+    "promptTokenCount": 4113,
+    "responseTokenCount": 266,
+    "totalTokenCount": 4819,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3496
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 617
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 266
+     }
+    ],
+    "thoughtsTokenCount": 440
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 64822,
+   "usageMetadata": {
+    "promptTokenCount": 4644,
+    "responseTokenCount": 355,
+    "totalTokenCount": 5701,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3601
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1043
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1641
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 475
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 355
+     }
+    ],
+    "thoughtsTokenCount": 702
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 80981,
+   "usageMetadata": {
+    "promptTokenCount": 5281,
+    "responseTokenCount": 211,
+    "totalTokenCount": 5801,
+    "cachedContentTokenCount": 2115,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3732
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1547
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1495
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 620
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 211
+     }
+    ],
+    "thoughtsTokenCount": 309
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 96257,
+   "usageMetadata": {
+    "promptTokenCount": 5703,
+    "responseTokenCount": 214,
+    "totalTokenCount": 6197,
+    "cachedContentTokenCount": 2115,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3818
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1883
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1417
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 698
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 214
+     }
+    ],
+    "thoughtsTokenCount": 280
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 115706,
+   "usageMetadata": {
+    "promptTokenCount": 6102,
+    "responseTokenCount": 395,
+    "totalTokenCount": 7039,
+    "cachedContentTokenCount": 2115,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3909
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2191
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1355
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 760
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 351
+     }
+    ],
+    "thoughtsTokenCount": 542
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 120188,
+   "usageMetadata": {
+    "promptTokenCount": 6711,
+    "responseTokenCount": 175,
+    "totalTokenCount": 7110,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4167
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2542
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1315
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 801
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 103
+     }
+    ],
+    "thoughtsTokenCount": 224
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 126004,
+   "usageMetadata": {
+    "promptTokenCount": 6982,
+    "responseTokenCount": 139,
+    "totalTokenCount": 7309,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4335
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2645
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1315
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 801
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 139
+     }
+    ],
+    "thoughtsTokenCount": 188
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 136045,
+   "usageMetadata": {
+    "promptTokenCount": 7254,
+    "responseTokenCount": 126,
+    "totalTokenCount": 7423,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4387
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2865
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1280
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 836
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 110
+     }
+    ],
+    "thoughtsTokenCount": 43
+   }
+  }
+ ],
+ "notes": []
+}

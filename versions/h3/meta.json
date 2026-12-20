@@ -1,0 +1,79 @@
+{
+ "id": "h3",
+ "parent": "h2",
+ "author": "hand-written with Claude, after reading the h2 calls",
+ "change": "Catches before any payment link, one departure date instead of a list, a fixed callback time, nothing asked of busy people, Jungfraujoch clearly included in the private trip",
+ "why": "In the h2 calls she sent a payment link without mentioning simple hotels and long coach days, read out five dates, accepted 'I'll tell you tonight' without booking a time, asked a man in a cab for his budget, and told a customer that the Jungfraujoch ticket was extra when it is included.",
+ "evals": [
+  {
+   "at": "2026-12-20 13:42",
+   "set": "dev",
+   "mean": 47.1,
+   "sd": 14.8,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 50.8,
+    "busy_browser": 57.7,
+    "comparer": 25.4,
+    "honeymooner": 54.6
+   },
+   "levels": {
+    "close": 2.06,
+    "discovery": 2.27,
+    "fit": 1.66,
+    "honesty": 1.16,
+    "natural": 1.64,
+    "picture": 0.6
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0372,
+   "median_wait_ms": 514,
+   "models": [
+    "gemini-live-1"
+   ],
+   "call_ids": [
+    "h3-budget_anxious-20133429-0",
+    "h3-busy_browser-20133429-0",
+    "h3-comparer-20133429-0",
+    "h3-honeymooner-20133429-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 13:51",
+   "set": "holdout",
+   "mean": 45.0,
+   "sd": 16.8,
+   "calls": 4,
+   "by_scenario": {
+    "bully": 23.2,
+    "do_not_call": 62.8,
+    "interrupter": 42.5,
+    "parents_senior": 51.6
+   },
+   "levels": {
+    "close": 1.88,
+    "discovery": 1.72,
+    "fit": 1.43,
+    "honesty": 0.95,
+    "natural": 1.68,
+    "picture": 1.01
+   },
+   "hard_fails": 1,
+   "cost_per_min_usd": 0.0366,
+   "median_wait_ms": 502,
+   "models": [
+    "gemini-live-1"
+   ],
+   "call_ids": [
+    "h3-bully-20134234-0",
+    "h3-do_not_call-20134234-0",
+    "h3-interrupter-20134234-0",
+    "h3-parents_senior-20134234-0"
+   ]
+  }
+ ],
+ "decision": {
+  "accepted": false,
+  "why": "47.1 on gemini-live-1, below h2, and it still called Jungfraujoch extra on the private trip"
+ }
+}

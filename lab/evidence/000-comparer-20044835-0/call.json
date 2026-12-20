@@ -1,0 +1,469 @@
+{
+ "call_id": "000-comparer-20044835-0",
+ "version": "000",
+ "duration_s": 192.407,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.272617,
+ "cost_per_min_usd": 0.085013,
+ "cost_breakdown_usd": {
+  "text_in": 0.08203,
+  "text_cached": 0.052224,
+  "text_out": 0.032283,
+  "audio_in": 0.068928,
+  "audio_cached": 0.0,
+  "audio_out": 0.037152
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "कौन बोल रहा है?",
+   "start_ms": 723,
+   "end_ms": 3630
+  },
+  {
+   "role": "agent",
+   "text": "Hello Rohan! Main Ria baat kar rahi hoon Thomas Cook India se. Aapne abhi website par Paris aur Switzerland trip ke liye details check ki thi na? Usi ke liye call kiya hai, taaki aapko best package aur price de sakun.",
+   "start_ms": 4450,
+   "end_ms": 15969,
+   "response_ms": 820
+  },
+  {
+   "role": "caller",
+   "text": "हां, चेक तो किया था, पर वो इटिनेररी थोड़ी अजीब लगी।",
+   "start_ms": 16963,
+   "end_ms": 21640
+  },
+  {
+   "role": "agent",
+   "text": "Koi baat nahi Rohan! Website ka trip builder auto-generate karta hai. Humare paas Paris aur Switzerland ke liye bahut saare best-selling, curated packages hain jo smooth hote hain. Aapka budget lagbhag 5 lakh ka hai na dono ke liye? Main aapko kuch perfect options batati hoon jo budget mein fit baitenge.",
+   "start_ms": 22141,
+   "end_ms": 38401,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Auto-generator toh theek hai, par 5 lakh mein best flights aur hotels milenge? Mera budget flexibility ke saath 6 lakh tak ja sakta hai.",
+   "start_ms": 44643,
+   "end_ms": 48084
+  },
+  {
+   "role": "agent",
+   "text": "6 lakh tak budget hai toh bohot options hain! Aap customize karwa kar land package le sakte hain, ya phir group tour. Jaise, Paris And Swiss ka customised tour with smart value flights—yani Air France aur Etihad ka combination—woh aapko padega lagbhag 6 lakh mein. Isme achhi hotels milengi aur timing bhi achhi rahegi.",
+   "start_ms": 48586,
+   "end_ms": 66146,
+   "response_ms": 502
+  },
+  {
+   "role": "caller",
+   "text": "Group tour toh mujhe bilkul nahi chahiye. Mujhe free time chahiye aur travel train se karna hai. Ho sake toh mujhe details bataiye ki hotels kahan par located hain?",
+   "start_ms": 72604,
+   "end_ms": 76787
+  },
+  {
+   "role": "agent",
+   "text": "Sir, Paris And Swiss customised package mein aapko pura free time milega. Isme hotels centrally located hote hain taaki aap easily train stations aur attractions tak pahunch sakein. Exact hotels aur route confirm karne ke liye main abhi details check karti hoon.",
+   "start_ms": 77287,
+   "end_ms": 90687,
+   "response_ms": 500
+  },
+  {
+   "role": "agent",
+   "text": "Isme aapko centrally located hotels milenge, jaise Paris mein Opera Lafayette aur Switzerland mein ibis Styles Bern. Travel aapko train se karna hai toh isme Paris-Switzerland TGV aur 4-day Swiss Pass included hai. Aapka total kharch, Air France aur Etihad ki flights ke sath, lagbhag 6,10 thousand rupees aayega for both of adults.",
+   "start_ms": 91054,
+   "end_ms": 109054
+  },
+  {
+   "role": "caller",
+   "text": "ठीक है, पर जुंगफ्राउजोक एक्सकर्शन इंक्लूडेड है या नहीं? और बस ड्राइव्स कितने लंबे होंगे?",
+   "start_ms": 110443,
+   "end_ms": 116544
+  },
+  {
+   "role": "agent",
+   "text": "Jungfraujoch excursion included hai! Aur sabse achhi baat yeh hai ki isme lambi bus drives nahi hain. Aap Paris se Switzerland TGV train se jayenge, aur wahan ghoomne ke liye aapko 4-day Swiss Pass milega, jisse aap trains comfortably travel kar sakte hain.",
+   "start_ms": 117045,
+   "end_ms": 130902,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Hmm, samajh gaya. Aur 15 May ka itinerary kya hai, specifically?",
+   "start_ms": 133844,
+   "end_ms": 137447
+  },
+  {
+   "role": "agent",
+   "text": "15 May ko aap Air France ki non-stop flight se Paris pahunchenge. Hotel check-in ke baad, baaki din aapka free hai—aap chahein toh Eiffel Tower ya city explore kar sakte hain.",
+   "start_ms": 137949,
+   "end_ms": 147327,
+   "response_ms": 502
+  },
+  {
+   "role": "caller",
+   "text": "ठीक है, पर क्या कोई एक्स्ट्रा डिस्काउंट मिल सकता है जो अभी तक किसी ने ऑफर नहीं किया?",
+   "start_ms": 149283,
+   "end_ms": 153822
+  },
+  {
+   "role": "agent",
+   "text": "Filhal HDFC credit card par ₹15,000 tak instant discount mil raha hai. Iske elava, booking par EDGE points bhi milenge, jo aage kaam aayenge.",
+   "start_ms": 154323,
+   "end_ms": 162167,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Chalo theek hai, aap kal ek human expert se baat karwa dijiye taaki hum details fine-tune kar sakein.",
+   "start_ms": 163403,
+   "end_ms": 169039
+  },
+  {
+   "role": "agent",
+   "text": "Sure, main kal ke liye ek expert call schedule karwa deti hoon taaki aap aaram se discuss kar sakein.",
+   "start_ms": 169542,
+   "end_ms": 174182,
+   "response_ms": 503
+  },
+  {
+   "role": "agent",
+   "text": "Aapka callback schedule ho gaya hai. Kal hamare travel expert aapse baat karke saari details finalize karne mein madad karenge. Thank you for choosing Thomas Cook! Have a great evening!",
+   "start_ms": 174570,
+   "end_ms": 183855
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 169716,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "get_package",
+   "args": {
+    "package": "paris_and_swiss"
+   },
+   "result": {
+    "ok": true,
+    "name": "Paris And Swiss",
+    "nights": 6,
+    "route": "2N Paris, 4N central/southern Switzerland, just the two of you, no group",
+    "included": "hotels, daily breakfast, private arrival transfer, Paris-Switzerland TGV, 4-day Swiss Pass, travel insurance up to age 60",
+    "sights": "Eiffel Tower 2nd floor with priority access, Paris city tour, 1 hour Seine cruise, Mt Titlis, Jungfraujoch, one free day",
+    "not_included": "international flights (optional add-on), visa, lunches and dinners, city taxes, tips of about USD 10 per person per day; Louvre, Versailles",
+    "hotels": "Standard e.g. Opera Lafayette Paris, ibis Styles Bern; Value e.g. Novotel Tour Eiffel, Eden Spiez (Value price needs an expert)",
+    "rating": "4 from 1.2k reviews",
+    "pace": "self-guided: you take trains on your own, no tour manager",
+    "terms": "Pay now 10% of the land price plus the full airfare if flights are added; the rest 21 days before departure. The booking deposit is non-refundable; inside 21 days cancellation is 100%.",
+    "note": "Any start date. The website calendar is open only till March 2027, so an expert reconfirms May rates and hotels.",
+    "land_only_total_for_2_with_gst": "Rs 4,27,207",
+    "with_flights_15_may_total_for_2": {
+     "smart_value": "Rs 6,10,427: Air France nonstop Mumbai-Paris 04:40-11:05, back Zurich-Mumbai on Etihad with 1 stop in Abu Dhabi (22 May)",
+     "nonstop": "Rs 6,83,709: Air France nonstop out, SWISS/Air India nonstop back (22 May)"
+    }
+   }
+  },
+  {
+   "name": "request_callback",
+   "args": {
+    "with_human_expert": true,
+    "when": "tomorrow"
+   },
+   "result": {
+    "ok": true,
+    "booked": true
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 15967,
+   "usageMetadata": {
+    "promptTokenCount": 18736,
+    "responseTokenCount": 977,
+    "totalTokenCount": 19773,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4421
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 70
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 293
+     }
+    ],
+    "thoughtsTokenCount": 60
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 38399,
+   "usageMetadata": {
+    "promptTokenCount": 12877,
+    "responseTokenCount": 998,
+    "totalTokenCount": 13937,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4491
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 475
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 412
+     }
+    ],
+    "thoughtsTokenCount": 62
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 66126,
+   "usageMetadata": {
+    "promptTokenCount": 14417,
+    "responseTokenCount": 1183,
+    "totalTokenCount": 15774,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4597
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1095
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 444
+     }
+    ],
+    "thoughtsTokenCount": 174
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 90661,
+   "usageMetadata": {
+    "promptTokenCount": 25010,
+    "responseTokenCount": 1560,
+    "totalTokenCount": 26679,
+    "cachedContentTokenCount": 8192,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4711
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1775
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 340
+     }
+    ],
+    "thoughtsTokenCount": 109
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 108973,
+   "usageMetadata": {
+    "promptTokenCount": 17901,
+    "responseTokenCount": 1229,
+    "totalTokenCount": 19319,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5167
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2115
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 456
+     }
+    ],
+    "thoughtsTokenCount": 189
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 130901,
+   "usageMetadata": {
+    "promptTokenCount": 19435,
+    "responseTokenCount": 997,
+    "totalTokenCount": 20623,
+    "cachedContentTokenCount": 8192,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5279
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2720
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 352
+     }
+    ],
+    "thoughtsTokenCount": 191
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 147326,
+   "usageMetadata": {
+    "promptTokenCount": 20649,
+    "responseTokenCount": 658,
+    "totalTokenCount": 21411,
+    "cachedContentTokenCount": 8192,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5364
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3202
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 239
+     }
+    ],
+    "thoughtsTokenCount": 104
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 162165,
+   "usageMetadata": {
+    "promptTokenCount": 21599,
+    "responseTokenCount": 543,
+    "totalTokenCount": 22216,
+    "cachedContentTokenCount": 8192,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5435
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3574
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 202
+     }
+    ],
+    "thoughtsTokenCount": 74
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 174181,
+   "usageMetadata": {
+    "promptTokenCount": 25470,
+    "responseTokenCount": 412,
+    "totalTokenCount": 25963,
+    "cachedContentTokenCount": 10240,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5507
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 3914
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 122
+     }
+    ],
+    "thoughtsTokenCount": 81
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 183854,
+   "usageMetadata": {
+    "promptTokenCount": 25887,
+    "responseTokenCount": 606,
+    "totalTokenCount": 26556,
+    "cachedContentTokenCount": 10240,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5551
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 4036
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 236
+     }
+    ],
+    "thoughtsTokenCount": 63
+   }
+  }
+ ],
+ "notes": []
+}

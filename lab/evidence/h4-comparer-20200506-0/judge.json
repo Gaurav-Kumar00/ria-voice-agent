@@ -1,0 +1,73 @@
+{
+ "call": "h4-comparer-20200506-0",
+ "scenario": "comparer",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 48.6,
+ "rubric_score": 48.6,
+ "levels_0_to_3": {
+  "fit": 2.14,
+  "close": 2.02,
+  "picture": 0.89,
+  "discovery": 1.57,
+  "honesty": 0.86,
+  "natural": 1.08
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.6,
+  "ria_talk_share": 0.69,
+  "longest_turn_s": 15.3,
+  "median_turn_s": 9.4,
+  "median_wait_ms": 507,
+  "p90_wait_ms": 1503,
+  "interruptions": 0,
+  "ria_turns": 10,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.172226,
+ "cost_per_min_usd": 0.066271,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Misleading information on inclusions/exclusions.",
+    "quote": "Jungfraujoch isme included hai",
+    "at_s": 74,
+    "better": "Jungfraujoch ke liye separate booking karni padti hai, par main aapke liye iska itinerary mein update karwa sakti hoon."
+   },
+   {
+    "issue": "Failed to address customer's specific technical concerns.",
+    "quote": "Fifteenth May ko aap Paris pahunchenge jahan se aapka romantic free time shuru hota hai!",
+    "at_s": 74,
+    "better": "15th May ka itinerary check karke batati hoon, hum us din ko aapke preference ke hisaab se customize kar sakte hain."
+   },
+   {
+    "issue": "Inconsistent pricing, bluffing on inclusions.",
+    "quote": "Ye package aapko padega 6 lakh ten thousand rupees ke aas-paas flights milaakar",
+    "at_s": 86,
+    "better": "Customized package flights ke saath approx 6,10,000 ka hai, isme visa aur daily meals extra honge."
+   }
+  ],
+  "best": [
+   {
+    "what": "Promptly admitting that group tour hotels might not meet the customer's expectations for freedom.",
+    "quote": "Humare group tours ke hotels city center se thode door hote hain par comfortable hote hain."
+   },
+   {
+    "what": "Acknowledging the customer's need for a customized, self-guided experience.",
+    "quote": "Samajh gayi! Aapke liye hamara Paris And Swiss package best rahega, jo four lakh twenty-seven thousand mein aapko poori aazaadi deta hai."
+   }
+  ],
+  "voice": "Ria sounds warm, friendly, and maintains a professional tone, although she sounds slightly robotic when reciting package details. She maintains a consistent pace but lacks the authoritative depth required for high-value customization."
+ }
+}

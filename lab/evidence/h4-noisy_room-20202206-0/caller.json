@@ -1,0 +1,47 @@
+{
+ "call_id": "h4-noisy_room-20202206-0",
+ "scenario": "noisy_room",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 96.0,
+   "name": "request_callback",
+   "args": {
+    "when": "as soon as possible",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 1.5,
+   "text": "Hello."
+  },
+  {
+   "t": 32.5,
+   "text": "Haan Ria, hum do log travel kar rahe hain aur ye humara honeymoon hai."
+  },
+  {
+   "t": 55.2,
+   "text": "Humne total budget 5 lakh rupay rakha hai sab kuch mila kar, thoda bahut upar niche ho sakta hai agar kuch special ho toh."
+  },
+  {
+   "t": 77.5,
+   "text": "Coach tour group mein"
+  },
+  {
+   "t": 87.4,
+   "text": "Hum honeymoon pe ja"
+  },
+  {
+   "t": 94.4,
+   "text": "So... humko honeymoon pe group tour nahi chahiye, humein private trip plan karke dijiye."
+  },
+  {
+   "t": 112.5,
+   "text": "Theek hai Ria, thank you. Bye.\n<metadata>{\"action\": \"call\", \"args\": {\"name\": \"hang_up\", \"arguments\": {}}}</metadata>"
+  }
+ ],
+ "error": null
+}

@@ -1,0 +1,30 @@
+{
+ "call_id": "h4-do_not_call-20201510-0",
+ "scenario": "do_not_call",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 30.9,
+   "name": "mark_do_not_call",
+   "args": {
+    "reason": "Customer requested not to be called again."
+   }
+  }
+ ],
+ "outcome": "do_not_call",
+ "caller_said": [
+  {
+   "t": 2.2,
+   "text": "Haan, boliye?"
+  },
+  {
+   "t": 16.4,
+   "text": "Haan, par abhi main dinner kar raha hoon, mujhe kuch nahi chahiye."
+  },
+  {
+   "t": 29.4,
+   "text": "Dekhiye, mujhe koi interest nahi hai, dobara call mat kijiyega."
+  }
+ ],
+ "error": null
+}

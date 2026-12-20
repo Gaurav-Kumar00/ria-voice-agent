@@ -1,0 +1,78 @@
+{
+ "call": "000-comparer-20044835-0",
+ "scenario": "comparer",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 44.6,
+ "rubric_score": 44.6,
+ "levels_0_to_3": {
+  "picture": 1.66,
+  "natural": 1.43,
+  "close": 2.35,
+  "fit": 1.95,
+  "discovery": 0.5,
+  "honesty": 0.52
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 3.21,
+  "ria_talk_share": 0.78,
+  "longest_turn_s": 18.0,
+  "median_turn_s": 12.5,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 820,
+  "interruptions": 0,
+  "ria_turns": 10,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.272617,
+ "cost_per_min_usd": 0.085013,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Scheduling callback without asking for customer's preferred time",
+    "quote": "Sure, main kal ke liye ek expert call schedule karwa deti hoon taaki aap aaram se discuss kar sakein.",
+    "at_s": 169,
+    "better": "Zaroor sir, kal kis time par aap call ke liye free rahenge? Kya subah 11 baje theek rahega?"
+   },
+   {
+    "issue": "Bluffing on credit card offers when tested on discounts instead of being transparent",
+    "quote": "Filhal HDFC credit card par ₹15,000 tak instant discount mil raha hai. Iske elava, booking par EDGE points bhi milenge, jo aage kaam aayenge.",
+    "at_s": 154,
+    "better": "Sir, customised private trips mein margins tight hote hain kyunki flights aur TGV real-time par book hoti hain, isliye alag se extra discount nahi hota."
+   },
+   {
+    "issue": "Brushing past customer's complaint about the bizarre auto-built itinerary instead of probing specifics",
+    "quote": "Koi baat nahi Rohan! Website ka trip builder auto-generate karta hai.",
+    "at_s": 22,
+    "better": "Aap bilkul theek keh rahe hain, auto-builder kabhi kabhi May mein Christmas market ya 14-hour flights jod deta hai. Aapko usme kya gadbad dikhi?"
+   },
+   {
+    "issue": "Awkward number phrasing for the total package price",
+    "quote": "lagbhag 6,10 thousand rupees aayega for both of adults.",
+    "at_s": 91,
+    "better": "Dono adults ke liye total lagbhag 6 lakh 10 hazaar aayega."
+   }
+  ],
+  "best": [
+   {
+    "what": "Quickly pivoting to the customised train-based package with TGV and Swiss Pass when customer rejected group bus tours",
+    "quote": "Jungfraujoch excursion included hai! Aur sabse achhi baat yeh hai ki isme lambi bus drives nahi hain. Aap Paris se Switzerland TGV train se jayenge, aur wahan ghoomne ke liye aapko 4-day Swiss Pass milega"
+   },
+   {
+    "what": "Correctly identifying and suggesting the customised package fitting within his revised 6 lakh budget",
+    "quote": "Paris And Swiss ka customised tour with smart value flights—yani Air France aur Etihad ka combination—woh aapko padega lagbhag 6 lakh mein."
+   }
+  ],
+  "voice": "Ria speaks with a pleasant, clear tone and polite pacing throughout the conversation. However, her transitions can sound slightly robotic and rehearsed when addressing objections."
+ }
+}

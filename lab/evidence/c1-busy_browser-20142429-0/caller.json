@@ -1,0 +1,39 @@
+{
+ "call_id": "c1-busy_browser-20142429-0",
+ "scenario": "busy_browser",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 38.3,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 19:00:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.6,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 15.3,
+   "text": "Actually, abhi main cab mein hoon aur traffic hai. Main bas browse kar raha tha."
+  },
+  {
+   "t": 36.0,
+   "text": "Kal shaam ko saat baje ke baad call karein? Basically hum log May mein plan kar rahe hain aur humein Swiss mountains mein zyada interest hai."
+  },
+  {
+   "t": 50.0,
+   "text": "Theek hai, chalo theek hai. Bye."
+  },
+  {
+   "t": 50.7,
+   "text": "<no speech detected>"
+  }
+ ],
+ "error": null
+}

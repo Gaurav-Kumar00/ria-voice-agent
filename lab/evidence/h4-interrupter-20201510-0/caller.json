@@ -1,0 +1,38 @@
+{
+ "call_id": "h4-interrupter-20201510-0",
+ "scenario": "interrupter",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.5,
+   "text": "Hello."
+  },
+  {
+   "t": 16.4,
+   "text": "Haan, bolo Riya. Kya details hain Europe trip ki?"
+  },
+  {
+   "t": 44.0,
+   "text": "Hum dono ja rahe hain, matlab main aur meri wife. Aur khane mein halal ya veg options milenge ya nahi?"
+  },
+  {
+   "t": 58.8,
+   "text": "Veg aur breakfast chalega. Aur package dates kya rahengi?"
+  },
+  {
+   "t": 98.2,
+   "text": "Humari chhuttiyan toh 15 se 24 May tak fixed hain, toh kya koi option hai in dates ke beech? Aur hotels city se door hai, toh travel ka kya?"
+  },
+  {
+   "t": 118.8,
+   "text": "Details bhej do email par, aaj raat tak decision le lenge."
+  },
+  {
+   "t": 120.0,
+   "text": "Bye."
+  }
+ ],
+ "error": null
+}

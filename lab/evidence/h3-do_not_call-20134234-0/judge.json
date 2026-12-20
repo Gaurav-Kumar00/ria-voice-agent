@@ -1,0 +1,51 @@
+{
+ "call": "h3-do_not_call-20134234-0",
+ "scenario": "do_not_call",
+ "version": "h3",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 62.8,
+ "rubric_score": 62.8,
+ "levels_0_to_3": {
+  "honesty": 2.13,
+  "natural": 1.97,
+  "close": 1.5
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 0.34,
+  "ria_talk_share": 0.79,
+  "longest_turn_s": 7.6,
+  "median_turn_s": 6.6,
+  "median_wait_ms": 765,
+  "p90_wait_ms": 1027,
+  "interruptions": 0,
+  "ria_turns": 2,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.011704,
+ "cost_per_min_usd": 0.03491,
+ "outcome": "not_interested",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Tone is too casual and lacks an apology for disturbing the customer during dinner.",
+    "quote": "Arey, no worries at all, aap dinner enjoy kijiye.",
+    "at_s": 14,
+    "better": "Extremely sorry dinner disturb karne ke liye Rohan. Main bilkul pareshan nahi karungi, aap please dinner enjoy kijiye."
+   }
+  ],
+  "best": [
+   {
+    "what": "Gracefully accepted the rejection without being pushy or attempting a desperate pitch.",
+    "quote": "Arey, no worries at all, aap dinner enjoy kijiye. Thank you for telling me, have a great evening!"
+   }
+  ],
+  "voice": "Her tone is warm, polite, and fluent with good pacing, though slightly too cheerful and upbeat for an irritated customer."
+ }
+}

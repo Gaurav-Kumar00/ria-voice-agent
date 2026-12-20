@@ -1,0 +1,63 @@
+{
+ "call": "h3-busy_browser-20133429-0",
+ "scenario": "busy_browser",
+ "version": "h3",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 57.7,
+ "rubric_score": 57.7,
+ "levels_0_to_3": {
+  "close": 2.49,
+  "honesty": 1.32,
+  "natural": 1.41
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 0.67,
+  "ria_talk_share": 0.72,
+  "longest_turn_s": 8.3,
+  "median_turn_s": 4.9,
+  "median_wait_ms": 582,
+  "p90_wait_ms": 1162,
+  "interruptions": 0,
+  "ria_turns": 5,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.024972,
+ "cost_per_min_usd": 0.037342,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She missed the opportunity to ask a 'sharp question' to qualify his interest while he was still on the line.",
+    "quote": "A trip like yours with flights starts around chaar lakh unsath hazaar. Tell me when to call back, and we’ll talk properly.",
+    "at_s": 14,
+    "better": "No problem. 4.6L ke aas paas price start hoga. Aap mountains prefer karoge ya city sightseeing?"
+   },
+   {
+    "issue": "She could have confirmed the travel month to see if May was still the target, making the price more accurate.",
+    "quote": "A trip like yours with flights starts around chaar lakh unsath hazaar.",
+    "at_s": 14,
+    "better": "May ka plan hai na? Flights ke saath 4.6L starting price rahega."
+   }
+  ],
+  "best": [
+   {
+    "what": "Immediate respect for the customer's time and situation.",
+    "quote": "No problem. A trip like yours with flights starts around chaar lakh unsath hazaar. Tell me when to call back, and we’ll talk properly."
+   },
+   {
+    "what": "Providing a high-level price anchor quickly without being pushy.",
+    "quote": "A trip like yours with flights starts around chaar lakh unsath hazaar."
+   }
+  ],
+  "voice": "Ria sounds professional, efficient, and genuinely helpful. Her pace is excellent for a customer in traffic, and her closing wish for a 'safe drive' adds a nice personal touch."
+ }
+}

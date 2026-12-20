@@ -1,0 +1,77 @@
+{
+ "call": "c2-comparer-20144400-0",
+ "scenario": "comparer",
+ "version": "c2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 45.6,
+ "rubric_score": 55.6,
+ "levels_0_to_3": {
+  "fit": 2.3,
+  "discovery": 2.35,
+  "picture": 0.87,
+  "honesty": 0.82,
+  "close": 1.91,
+  "natural": 1.57
+ },
+ "checks": {
+  "fails": [
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.15,
+  "ria_talk_share": 0.61,
+  "longest_turn_s": 12.0,
+  "median_turn_s": 8.0,
+  "median_wait_ms": 511,
+  "p90_wait_ms": 1381,
+  "interruptions": 0,
+  "ria_turns": 8,
+  "wrong_facts": [
+   "flights_custom"
+  ]
+ },
+ "cost_usd": 0.060584,
+ "cost_per_min_usd": 0.028203,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "The agent failed to flag the callback as 'with human expert' in the system, even though the customer needs an expert to fine-tune the private itinerary.",
+    "quote": "Absolutely, main kal subah gyarah baje ka callback schedule kar deti hoon",
+    "at_s": 123,
+    "better": "Zaroor, main kal 11 baje hamare Europe expert ke saath aapka callback schedule kar rahi hoon taaki aap private trip finalize kar sakein."
+   },
+   {
+    "issue": "Ria gave a generic answer about hotels instead of naming specific ones or distances, which didn't satisfy the 'sharp and skeptical' architect's request.",
+    "quote": "aapko stay ke liye city center ke paas wale hotels milte hain.",
+    "at_s": 66,
+    "better": "Is customized trip mein hum Paris mein Eiffel Tower ke paas Mercure jaise hotels dete hain, jo city centre se sirf 10-15 minute ki doori par hain."
+   },
+   {
+    "issue": "The system tool for the callback uses a 2026 date, which might lead to the lead being lost or ignored in a real CRM environment.",
+    "quote": "request_callback {\"when\": \"2026-12-21 11:00:00\"}",
+    "at_s": 123,
+    "better": "She should ensure the callback date matches the immediate 'tomorrow' requested by the customer."
+   }
+  ],
+  "best": [
+   {
+    "what": "Ria demonstrated high integrity by admitting the website's faults (Christmas market in May), which helped build trust with a skeptical customer.",
+    "quote": "Sahi kaha, website kabhi-kabhi ajeeb combination bana deti hai."
+   },
+   {
+    "what": "She handled the discount 'test' perfectly by focusing on quality and specific inclusions like nonstop flights rather than bluffing or inventing a fake price drop.",
+    "quote": "Humaare price mein Air France ka nonstop flight aur Swiss train network shamil hai, isliye quality mein farq hai."
+   }
+  ],
+  "voice": "Ria sounds professional, calm, and empathetic. Her pacing is steady, and she doesn't get flustered by the customer's direct questioning or his comparison to competitors."
+ }
+}

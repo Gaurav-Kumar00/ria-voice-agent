@@ -1,0 +1,54 @@
+{
+ "call_id": "h4-parents_senior-20201510-0",
+ "scenario": "parents_senior",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 103.7,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 111.4,
+   "name": "request_callback",
+   "args": {
+    "when": "Saturday morning",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 3.1,
+   "text": "Hello, haan boliye."
+  },
+  {
+   "t": 15.1,
+   "text": "Haan, theek time hai, boliye."
+  },
+  {
+   "t": 33.2,
+   "text": "Hum log chaar log hain—main, mere husband, aur unke parents. Koi special occasion toh nahi hai, bas family trip plan kar rahe the."
+  },
+  {
+   "t": 55.3,
+   "text": "Budget toh flexi hai, lekin parents ki age sixty-seven aur seventy-one hai, toh unhe zyada chalne mein problem hogi. Kya coach tour comfortable rahega unke liye?"
+  },
+  {
+   "t": 75.0,
+   "text": "Haan, yeh sahi kaha aapne. Private tour mein flexibility rahegi. Lekin parents sirf Jain khana khate hain, toh kya sab kuch manage ho payega?"
+  },
+  {
+   "t": 99.9,
+   "text": "Haan, details aur cost bhej dijiye. Main Saturday morning available rahungi baat karne ke liye."
+  },
+  {
+   "t": 114.1,
+   "text": "Haan, mil gayi details. Bye."
+  }
+ ],
+ "error": null
+}

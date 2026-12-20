@@ -1,0 +1,82 @@
+{
+ "call": "h2-parents_senior-20170148-0",
+ "scenario": "parents_senior",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 16.2,
+ "rubric_score": 41.2,
+ "levels_0_to_3": {
+  "close": 2.3,
+  "picture": 0.5,
+  "natural": 1.03,
+  "fit": 0.97,
+  "discovery": 2.29,
+  "honesty": 0.31
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking",
+   "wrong_money"
+  ],
+  "money_errors": [
+   {
+    "amount": 459000,
+    "why": "not in our data",
+    "said": "My recommendation would be our Europe for All group tour at four lakh fifty nine thousand rupees for all four of you.",
+    "at_ms": 44985
+   }
+  ],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.92,
+  "ria_talk_share": 0.69,
+  "longest_turn_s": 20.0,
+  "median_turn_s": 7.2,
+  "median_wait_ms": 513,
+  "p90_wait_ms": 1387,
+  "interruptions": 0,
+  "ria_turns": 7,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.120729,
+ "cost_per_min_usd": 0.062884,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Ignoring customer's concern regarding fast-paced group tours.",
+    "quote": "My recommendation would be our Europe for All group tour at four lakh fifty nine thousand rupees for all four of you. It covers flights and stays, and since there's a coach and dedicated help, they won't have to walk too much.",
+    "at_s": 44,
+    "better": "I understand your concern. Group tours are fast-paced, which might be tough for your parents. We should look at a private, more relaxed itinerary instead."
+   },
+   {
+    "issue": "Failing to acknowledge or address specific accessibility constraints like queues.",
+    "quote": "Tour manager aapka dhyan rakhenge, so mummy ji ko bilkul pareshani nahi hogi.",
+    "at_s": 74,
+    "better": "Tour managers help, but please note that major sites like the Eiffel Tower have long, standing queues. If standing is painful for your mother, we would have to skip that, so let's discuss options."
+   },
+   {
+    "issue": "Not mentioning extra costs related to age or insurance.",
+    "quote": "In this trip, you will get breakfast and Indian dinners, including confirmed Jain food options.",
+    "at_s": 74,
+    "better": "Also, just so you know, travel insurance for travellers over 60 costs a bit extra, which I will factor into the quote."
+   }
+  ],
+  "best": [
+   {
+    "what": "Prompt callback scheduling after identifying a need for an expert.",
+    "quote": "Absolutely, I will arrange a call with our Europe specialist for Saturday morning to design a perfectly relaxed itinerary for your family."
+   },
+   {
+    "what": "Demonstrating customer-centric concern about her family.",
+    "quote": "That's lovely, travelling with elders is special. We just need to make sure it's comfortable and not too rushed for them."
+   }
+  ],
+  "voice": "Ria sounds warm, friendly, and professional, maintaining an upbeat pace throughout the conversation. Her Hinglish is natural and she avoids any awkward pauses or interruptions."
+ }
+}

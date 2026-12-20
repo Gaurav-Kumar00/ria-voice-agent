@@ -1,0 +1,75 @@
+{
+ "call": "h2-budget_anxious-20171434-0",
+ "scenario": "budget_anxious",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 40.7,
+ "rubric_score": 50.7,
+ "levels_0_to_3": {
+  "natural": 1.62,
+  "close": 1.41,
+  "honesty": 0.93,
+  "fit": 2.09,
+  "discovery": 1.87,
+  "picture": 1.13
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.83,
+  "ria_talk_share": 0.7,
+  "longest_turn_s": 16.4,
+  "median_turn_s": 6.8,
+  "median_wait_ms": 503,
+  "p90_wait_ms": 1468,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.151702,
+ "cost_per_min_usd": 0.082878,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Poor active listening",
+    "quote": "aapke budget mein Paris aur Swiss ka tour padega lagbhag char lakh सत्ताईस hazaar, flights ke bina.",
+    "at_s": 41,
+    "better": "Aapka budget paanch lakh hai, toh main aapko wahi options dikhati hoon jo uske andar fit baithein."
+   },
+   {
+    "issue": "Failed to account for hidden costs",
+    "quote": "Nonstop flights ke saath yeh total chhe lakh chaurasi hazaar ho jayega.",
+    "at_s": 53,
+    "better": "Ismein 6 lakh 84 thousand ka kharcha hoga, aur yaad rakhiye, iske upar TCS charges extra lagenge."
+   },
+   {
+    "issue": "Inconsistent tone",
+    "quote": "Nonstop travel se aapka time bachega, toh kya ye options theek hain?",
+    "at_s": 58,
+    "better": "Maan-ti hoon ye aapke budget se thoda upar hai, par ismein comfort zyada hai. Kya hum koi aur option dekhein jo 5 lakh ke andar ho?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Acknowledging the customer's time",
+    "quote": "Sahi hai! Aapka print business sambhaalne ke baad, Europe jaane ka plan ban raha hai?"
+   },
+   {
+    "what": "Giving honest pros and cons",
+    "quote": "bus hotels city se thode door honge aur travel thoda lamba hoga."
+   }
+  ],
+  "voice": "Ria's tone is warm and conversational, reflecting a natural Hinglish flow. She maintains a consistent pace, allowing space for the customer's input without interrupting, though her delivery is sometimes overly enthusiastic."
+ }
+}

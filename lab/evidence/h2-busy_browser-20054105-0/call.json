@@ -1,0 +1,231 @@
+{
+ "call_id": "h2-busy_browser-20054105-0",
+ "version": "h2",
+ "duration_s": 51.605,
+ "models": [
+  "gemini-live-1"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.029161,
+ "cost_per_min_usd": 0.033905,
+ "cost_breakdown_usd": {
+  "text_in": 0.009093,
+  "text_cached": 6.4e-05,
+  "text_out": 0.006786,
+  "audio_in": 0.004011,
+  "audio_cached": 6.3e-05,
+  "audio_out": 0.009144
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "हेलो",
+   "start_ms": 682,
+   "end_ms": 2717
+  },
+  {
+   "role": "agent",
+   "text": "Hey Rohan, Ria here from Thomas Cook. Maine dekha aapne abhi website pe Paris aur Switzerland ka trip banaya hai, toh kya abhi baat karne ka sahi time hai?",
+   "start_ms": 3177,
+   "end_ms": 12009
+  },
+  {
+   "role": "agent",
+   "text": "Haan, main wahi Thomas Cook se bol rahi hoon. Aapne jo Europe ka trip plan kiya hai, usme aapke saath kaun-kaon travel kar raha hai?",
+   "start_ms": 12381,
+   "end_ms": 20011,
+   "response_ms": 9664
+  },
+  {
+   "role": "caller",
+   "text": "Haan, actually main abhi cab mein hoon aur thoda busy hoon. Bas browsing hi kar raha tha main.",
+   "start_ms": 21202,
+   "end_ms": 26477
+  },
+  {
+   "role": "agent",
+   "text": "Koi baat nahi, main bas ye puchne wali thi ki aapka budget kya hai, taaki main sahi options bhej saku. Aap free kab honge baat karne ke liye?",
+   "start_ms": 26978,
+   "end_ms": 35610,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Main kal sham ko 7:00 ke baad free rahunga.",
+   "start_ms": 36642,
+   "end_ms": 39924
+  },
+  {
+   "role": "agent",
+   "text": "Bilkul, toh main kal sham saat baje ka callback set karti hoon aur aapse baat karti hoon.",
+   "start_ms": 40429,
+   "end_ms": 45370,
+   "response_ms": 505
+  },
+  {
+   "role": "caller",
+   "text": "Theek hai, theek hai. Thank you. Bye.",
+   "start_ms": 46364,
+   "end_ms": 48846
+  },
+  {
+   "role": "agent",
+   "text": "Chaliye, thank you! Kal baat karte hain. -",
+   "start_ms": 49354,
+   "end_ms": 51605,
+   "response_ms": 508
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 41487,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 7 PM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 7 PM",
+    "with_human_expert": false
+   },
+   "result": {
+    "ok": true,
+    "booked": true
+   }
+  },
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "callback_booked"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 12008,
+   "usageMetadata": {
+    "promptTokenCount": 3337,
+    "responseTokenCount": 222,
+    "totalTokenCount": 3703,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3337
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 222
+     }
+    ],
+    "thoughtsTokenCount": 144
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 20005,
+   "usageMetadata": {
+    "promptTokenCount": 3680,
+    "responseTokenCount": 192,
+    "totalTokenCount": 4069,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3407
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 273
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 192
+     }
+    ],
+    "thoughtsTokenCount": 197
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 35609,
+   "usageMetadata": {
+    "promptTokenCount": 4089,
+    "responseTokenCount": 220,
+    "totalTokenCount": 4941,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3495
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 594
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 220
+     }
+    ],
+    "thoughtsTokenCount": 632
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 45369,
+   "usageMetadata": {
+    "promptTokenCount": 4471,
+    "responseTokenCount": 152,
+    "totalTokenCount": 5134,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3579
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 892
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1694
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 422
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 128
+     }
+    ],
+    "thoughtsTokenCount": 511
+   }
+  }
+ ],
+ "notes": []
+}

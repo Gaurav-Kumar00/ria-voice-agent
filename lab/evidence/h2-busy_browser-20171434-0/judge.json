@@ -1,0 +1,68 @@
+{
+ "call": "h2-busy_browser-20171434-0",
+ "scenario": "busy_browser",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 28.7,
+ "rubric_score": 38.7,
+ "levels_0_to_3": {
+  "close": 2.1,
+  "natural": 1.53,
+  "honesty": 0.27
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.19,
+  "ria_talk_share": 0.69,
+  "longest_turn_s": 12.5,
+  "median_turn_s": 7.7,
+  "median_wait_ms": 533,
+  "p90_wait_ms": 1239,
+  "interruptions": 0,
+  "ria_turns": 5,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.06836,
+ "cost_per_min_usd": 0.057396,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to respect customer time by not acknowledging the 'busy' context immediately.",
+    "quote": "Maine abhi aapka Europe trip builder dekha jo aapne abhi customize kiya tha, is this a good time to talk?",
+    "at_s": 5,
+    "better": "Hi Rohan, yeh Ria from Thomas Cook. Dekha aapne Europe trip customize kiya, kya abhi baat kar sakte hai, ya baad mein call karu?"
+   },
+   {
+    "issue": "Asking generic irrelevant questions instead of focusing on the customer's stated interest.",
+    "quote": "Waise ye trip aap kiske liye plan kar rahe ho, partner ke sath ya friends group?",
+    "at_s": 21,
+    "better": "Nice! Swiss mountains are perfect in May. Aapne kuch khaas dekha hai kya waha?"
+   },
+   {
+    "issue": "Aggressive sales pitch about a specific package despite the customer being in a rush.",
+    "quote": "Aapka budget 5 lakh ke andar hai, toh hamara 'Swiss French Delight' package perfect rahega. Paris bhi covered hai aur Switzerland mein romantic mountain views aur snow dono milenge.",
+    "at_s": 48,
+    "better": "Perfect, main kuch best options aur rough cost aapko WhatsApp kar deti hu. Aap shaam ko dekh lo, fir detail mein discuss karenge."
+   }
+  ],
+  "best": [
+   {
+    "what": "Promptly agreed to the customer's request to schedule a follow-up call.",
+    "quote": "Got it. Main kal shaam ko saath baje ke baad aapko details bhej deti hoon aur hum baat karte hain."
+   }
+  ],
+  "voice": "Ria sounds warm and approachable with a clear, professional accent. However, her pace is slightly hurried, and she interrupts the customer's intent by sticking to a predefined sales script rather than listening to his cues."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "call_id": "000-parents_senior-20170801-0",
+ "scenario": "parents_senior",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 93.2,
+   "name": "request_callback",
+   "args": {
+    "when": "Saturday morning",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 2.4,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 16.8,
+   "text": "Haan, dekha tha maine. Bolo."
+  },
+  {
+   "t": 39.6,
+   "text": "Actually, mere kuch questions hain. Hum log chaar log ja rahe hain- main, mere husband aur unke parents. Kya ye coach tours elderly parents ke liye comfortable rahenge?"
+  },
+  {
+   "t": 60.6,
+   "text": "Hn, customise toh hum kar lenge. Par meri saas ko ghutno mein problem hai, toh zyada chalna ya khade rehna unke liye mushkil ho jayega. Kya aap ka plan is cheez ka dhyan rakhta hai?"
+  },
+  {
+   "t": 78.1,
+   "text": "Accha, aur ek cheez. Mere parents-in-law sirf Jain food khaate hain. Kya aapka plan usme help kar sakta hai?"
+  },
+  {
+   "t": 92.1,
+   "text": "Sahi hai phir toh. Aap mujhe Saturday morning call kar sakte hain, hum detail mein discuss karenge."
+  }
+ ],
+ "error": null
+}

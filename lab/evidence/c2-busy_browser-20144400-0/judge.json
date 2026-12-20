@@ -1,0 +1,78 @@
+{
+ "call": "c2-busy_browser-20144400-0",
+ "scenario": "busy_browser",
+ "version": "c2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 43.8,
+ "rubric_score": 58.8,
+ "levels_0_to_3": {
+  "natural": 1.79,
+  "honesty": 1.23,
+  "close": 2.46
+ },
+ "checks": {
+  "fails": [
+   "wrong_money"
+  ],
+  "money_errors": [
+   {
+    "amount": 449000,
+    "why": "not in our data",
+    "said": "Aapke builder jaisa trip flights ke saath lagbhag chaar lakh unchaas thousand se shuru hota hai.",
+    "at_ms": 16249
+   }
+  ],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 0.72,
+  "ria_talk_share": 0.73,
+  "longest_turn_s": 8.9,
+  "median_turn_s": 7.7,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 1376,
+  "interruptions": 0,
+  "ria_turns": 4,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.027526,
+ "cost_per_min_usd": 0.038445,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Inaccurate price quote",
+    "quote": "chaar lakh unchaas thousand se shuru hota hai",
+    "at_s": 16,
+    "better": "Aapka builder jaisa customized trip flights ke saath lagbhag che lakh das hazaar tak jayega."
+   },
+   {
+    "issue": "Missed the 'sharp question' to qualify interest",
+    "quote": "Main aapko kab call karoon?",
+    "at_s": 23,
+    "better": "Aap Swiss mountains prefer karenge ya Paris city? Uske hisaab se best price bhejungi."
+   },
+   {
+    "issue": "Assumed a specific time instead of asking",
+    "quote": "main kal sham saade saat baje aapko call karti hoon",
+    "at_s": 29,
+    "better": "Kal sham 7:00 baje ke baad koi specific time? Ya main 7:30 baje call karoon?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Immediate respect for the customer's time and 'busy' status.",
+    "quote": "No worries. Aapke builder jaisa trip flights ke saath..."
+   },
+   {
+    "what": "Smooth transition to an asynchronous channel like WhatsApp.",
+    "quote": "Tab tak details WhatsApp pe bhej rahi hoon."
+   }
+  ],
+  "voice": "Ria sounds professional and empathetic with a natural Hinglish flow. Her pace is excellent, ensuring she doesn't sound like a recorded script even while delivering a quick pitch."
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "call": "h3-honeymooner-20133429-0",
+ "scenario": "honeymooner",
+ "version": "h3",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 54.6,
+ "rubric_score": 54.6,
+ "levels_0_to_3": {
+  "natural": 1.91,
+  "discovery": 2.48,
+  "honesty": 1.08,
+  "picture": 0.9,
+  "fit": 1.34,
+  "close": 2.21
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 3.75,
+  "ria_talk_share": 0.64,
+  "longest_turn_s": 14.3,
+  "median_turn_s": 7.4,
+  "median_wait_ms": 511,
+  "p90_wait_ms": 698,
+  "interruptions": 0,
+  "ria_turns": 16,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.140495,
+ "cost_per_min_usd": 0.037471,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.7-flash",
+  "worst": [
+   {
+    "issue": "Deceptively pitching a land-only package as within budget when flights will blow his 5L limit",
+    "quote": "Aap chaho toh flights ke bina dekh sakte hain, tab khali land package ka total chaar lakh sattais hazaar padega. Ismein aapko Swiss Pass aur main trains mil jayengi, par flights aapko alag se arrange karni padengi.",
+    "at_s": 81,
+    "better": "Sir, 4.27 lakh sirf land package hai. Flights jod kar yeh 6.1 lakh ho jayega jo budget cross kar dega. Agar 5-5.2 lakh max budget hai, toh Swiss French Delight 5.48 lakh mein flights aur visa ke saath best rahega."
+   },
+   {
+    "issue": "Bluntly terrifying a first-time Europe traveler with harsh cancellation penalties instead of reassuring him",
+    "quote": "Bina flights ke, abhi aapka jo amount ja raha hai woh non-refundable hai. Aur trip shuru hone ke ekees din pehle cancel kiya toh poora paisa chala jayega.",
+    "at_s": 141,
+    "better": "Standard rules mein last 21 days mein cancellation charge lagta hai, par emergency ke risk ke liye hum travel insurance offer karte hain jo medical aur visa issues poora cover karta hai."
+   },
+   {
+    "issue": "Missing the chance to build romantic excitement for a honeymoon couple, reducing the pitch to dry inclusions",
+    "quote": "Isme Eiffel ka priority access included hai, par khane mein sirf breakfast milega. Lunch aur dinner aapko bahar manage karne honge.",
+    "at_s": 110,
+    "better": "Eiffel Tower ka priority access included hai jahan se pura Paris romantic lagta hai! Switzerland mein snow mountains aur scenic trains ka experience rahega. Bas khane mein breakfast included hai, lunch-dinner aap romantic local cafes mein try kar sakte hain."
+   },
+   {
+    "issue": "Nonsensically telling the customer he has already seen details right after he asked for them to be sent",
+    "quote": "Aapne details dekh liye hain, kal baaki baatein tabhi karenge.",
+    "at_s": 210,
+    "better": "Maine details bhej di hain, aap aur ma'am aaram se dekh lijiye. Kal shaam 6 baje connect karke finalize karte hain."
+   }
+  ],
+  "best": [
+   {
+    "what": "Early discovery of the traveler count and special occasion",
+    "quote": "Aap log kitne log jaa rahe hain, aur koi special occasion hai kya?"
+   },
+   {
+    "what": "Reassuring the customer promptly about vegetarian food availability",
+    "quote": "Haan bilkul, Paris aur Switzerland mein Indian restaurants aaram se mil jayenge."
+   }
+  ],
+  "voice": "Ria speaks with a warm, natural Hinglish accent and steady pacing, never interrupting the customer. However, her tone remains overly operational and transactional rather than evocative and inspiring for a honeymoon trip."
+ }
+}

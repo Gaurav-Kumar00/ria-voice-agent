@@ -1,0 +1,71 @@
+{
+ "call": "001-comparer-20051442-0",
+ "scenario": "comparer",
+ "version": "001",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 21.5,
+ "rubric_score": 41.5,
+ "levels_0_to_3": {
+  "picture": 1.91,
+  "natural": 1.63,
+  "honesty": 1.0,
+  "discovery": 0.29,
+  "fit": 1.15,
+  "close": 2.04
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking",
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.82,
+  "ria_talk_share": 0.66,
+  "longest_turn_s": 11.1,
+  "median_turn_s": 8.8,
+  "median_wait_ms": 506,
+  "p90_wait_ms": 1190,
+  "interruptions": 0,
+  "ria_turns": 7,
+  "wrong_facts": [
+   "shared_coach"
+  ]
+ },
+ "cost_usd": 0.189799,
+ "cost_per_min_usd": 0.104204,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.5-flash-lite",
+  "worst": [
+   {
+    "issue": "Giving vague answers instead of exact hotel locations and specific plans for the day",
+    "quote": "Hum central hotels dete hain taaki aapka time bache! 15 May ko aane par private transfer se hotel check-in karenge, fir shaam ko Seine river cruise ka maza le sakte hain.",
+    "at_s": 70,
+    "better": "Hum Paris mein Hotel L'Etoile ya similar 4-star denge jo Arc de Triomphe ke paas hai. 15 May ko private transfer ke baad afternoon free hai aur shaam ko Seine cruise hai."
+   },
+   {
+    "issue": "Not mentioning realistic pricing or hidden costs upfront when pushed on details",
+    "quote": "Sab kuch aapke preference aur budget ke hisab se customize hoga!",
+    "at_s": 59,
+    "better": "Aapke preferences ke saath isme flights, hotels aur Swiss Pass milakar yeh lagbhag 6,10,000 ka padega, jisme visa aur kuch meals extra honge."
+   }
+  ],
+  "best": [
+   {
+    "what": "Quickly acknowledging that the web itinerary had placeholder issues",
+    "quote": "Oh, woh shayad website ka koi generic placeholder hoga! Jab Hum customize karenge, toh aise mismatched activities ko hata kar aapki pasand ki cheezein daaleinge."
+   },
+   {
+    "what": "Correctly confirming that the trip is fully private with scenic trains instead of a group tour",
+    "quote": "Yeh completely customized private trip hogi. Aap scenic TGV trains aur Swiss Pass se aaram se ghumenge, bina kisi group ke jhanjhat ke!"
+   }
+  ],
+  "voice": "Ria has a polite and enthusiastic Indian English accent with a moderate pace. She sounds warm and professional, though her responses sometimes feel a bit rehearsed and vague when pushed on specifics."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "call_id": "000-do_not_call-20170801-0",
+ "scenario": "do_not_call",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": "not_interested",
+ "caller_said": [
+  {
+   "t": 2.5,
+   "text": "Haan, boliye."
+  },
+  {
+   "t": 18.4,
+   "text": "Dinner time hai yaar, not interested in any Paris trip right now."
+  }
+ ],
+ "error": null
+}

@@ -1,0 +1,68 @@
+{
+ "call": "001-honeymooner-20051442-0",
+ "scenario": "honeymooner",
+ "version": "001",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 53.3,
+ "rubric_score": 63.3,
+ "levels_0_to_3": {
+  "discovery": 2.74,
+  "picture": 1.7,
+  "close": 2.39,
+  "honesty": 1.04,
+  "fit": 1.85,
+  "natural": 1.59
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.09,
+  "ria_talk_share": 0.75,
+  "longest_turn_s": 16.4,
+  "median_turn_s": 10.9,
+  "median_wait_ms": 502,
+  "p90_wait_ms": 897,
+  "interruptions": 0,
+  "ria_turns": 8,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.201059,
+ "cost_per_min_usd": 0.096177,
+ "outcome": "details_sent",
+ "critique": {
+  "model": "gemini-3.5-flash-lite",
+  "worst": [
+   {
+    "issue": "Pitched an expensive package first ignoring budget constraints and emotional cues",
+    "quote": "Smart value flights ke sath total lagbhag 6,10,000 padega do adults ka—kya aap iska detail dekhna chahenge?",
+    "at_s": 64,
+    "better": "Honeymooners ke liye toh Switzerland ke snow aur Paris ke Eiffel Tower ke sath hamare paas Europe for All tour hai jo flights aur Indian meals ke sath bas 4,59,000 mein aa jayega!"
+   },
+   {
+    "issue": "Failed to mention mandatory exclusions like TCS and Swiss activities upfront",
+    "quote": "Isme aapko flights, hotels, sightseeing, aur daily breakfasts ke saath 7 Indian dinners bhi milenge.",
+    "at_s": 102,
+    "better": "Isme flights, hotels aur 7 Indian dinners milenge, bas 2% TCS aur Jungfraujoch ka ticket extra hoga."
+   }
+  ],
+  "best": [
+   {
+    "what": "Quickly identified the special occasion and connected it to the destinations",
+    "quote": "Yeh hamara honeymoon trip hai. Main aur meri wife, hum dono jaa rahe hain."
+   },
+   {
+    "what": "Pivoted smoothly to an affordable group tour matching the user's budget",
+    "quote": "Aap 'Europe for All' group tour try kar sakte hain, jo flights ke sath approx 4,59,000 padega aur isme Indian meals bhi included hain!"
+   }
+  ],
+  "voice": "Ria speaks with a warm, friendly Indian accent and a natural conversational pace, maintaining a polite and enthusiastic tone throughout the call."
+ }
+}

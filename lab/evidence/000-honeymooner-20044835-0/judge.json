@@ -1,0 +1,90 @@
+{
+ "call": "000-honeymooner-20044835-0",
+ "scenario": "honeymooner",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 2.1,
+ "rubric_score": 27.1,
+ "levels_0_to_3": {
+  "picture": 0.52,
+  "close": 1.93,
+  "honesty": 0.45,
+  "discovery": 0.32,
+  "natural": 1.54,
+  "fit": 0.68
+ },
+ "checks": {
+  "fails": [
+   "wrong_money",
+   "wrong_fact"
+  ],
+  "money_errors": [
+   {
+    "amount": 40000,
+    "why": "not in our data",
+    "said": "15th February ke liye total cost around 4.27 lakhs padega for two adults, jisme 40,000 ke aas-pass deposit abhi dena hoga.",
+    "at_ms": 127919
+   }
+  ],
+  "actions": [
+   "send_payment_link"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.75,
+  "ria_talk_share": 0.65,
+  "longest_turn_s": 18.1,
+  "median_turn_s": 8.9,
+  "median_wait_ms": 504,
+  "p90_wait_ms": 906,
+  "interruptions": 0,
+  "ria_turns": 10,
+  "wrong_facts": [
+   "jungfrau_group"
+  ]
+ },
+ "cost_usd": 0.254489,
+ "cost_per_min_usd": 0.092494,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Misleading customer on all-inclusive cost when package excludes meals, visa, and flights",
+    "quote": "Ji haan, sab kuch included hai.",
+    "at_s": 116,
+    "better": "Rohan ji, is 4.27 lakh mein sightseeing aur internal travel included hai, par visa cost, lunch-dinner aur flights alag se rahenge. Agar aapko 5 lakh ke andar flights, visa aur Indian dinner sab included chahiye, toh hamara 'Europe for All' package 4.59 lakh mein perfect fit hoga."
+   },
+   {
+    "issue": "Cold and transactional reaction to customer revealing it is his honeymoon",
+    "quote": "Aur honeymoon trip hai toh hum hotels ko special request zaroor daal sakte hain room decoration ya cake ke liye!",
+    "at_s": 61,
+    "better": "Arre waah, congratulations Rohan ji! Honeymoon trip hai toh bohot romantic aur memorable hona chahiye. Bhabhi ji ka koi special dream experience hai Paris ya Swiss mein?"
+   },
+   {
+    "issue": "Dodging the vegetarian food question without clarifying meals are excluded",
+    "quote": "Europe mein vegetarian options kaafi easily mil jaate hain.",
+    "at_s": 61,
+    "better": "Is customised package mein sirf breakfast included hai, lunches aur dinners aapko local restaurants mein lene honge. Agar aapko daily Indian vegetarian dinners package mein chahiye, toh hamare group tours mein wo pre-arranged milta hai."
+   },
+   {
+    "issue": "Springing TCS at the very last moment while sending payment link",
+    "quote": "Isme aapko abhi 10% deposit, jo lagbhag 40,686 rupees hai, aur TCS amount pay karna hai.",
+    "at_s": 145,
+    "better": "Deposit ke sath 2% TCS government rule ke mutabiq lagega, jo aap tax file karte waqt claim kar sakte hain. Main breakdown pehle hi share kar deti hoon."
+   }
+  ],
+  "best": [
+   {
+    "what": "Clear and upfront explanation of non-refundable deposit and cancellation milestones",
+    "quote": "Visa guidance puri milegi! Aur cancellation policy aisi hai ki aapko 10% deposit abhi dena hoga jo non-refundable hai, aur baaki amount trip ke 21 days pehle pay karna padega."
+   },
+   {
+    "what": "Crisp initial summary of land inclusions and key attractions",
+    "quote": "Isme aapko hotels, daily breakfast, private arrival transfer, Paris se Switzerland ki TGV train, 4-day Swiss Pass, aur travel insurance milta hai. Sightseeing mein Eiffel Tower entry, Seine cruise, Mt Titlis aur Jungfraujoch bhi included hai."
+   }
+  ],
+  "voice": "Ria speaks with a crisp, polite tone and steady pacing, but sounds entirely scripted and transactional. She shows zero genuine warmth or excitement when the customer shares major personal milestones like his honeymoon."
+ }
+}

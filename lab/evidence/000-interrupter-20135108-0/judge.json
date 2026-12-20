@@ -1,0 +1,87 @@
+{
+ "call": "000-interrupter-20135108-0",
+ "scenario": "interrupter",
+ "version": "000",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 14.9,
+ "rubric_score": 29.9,
+ "levels_0_to_3": {
+  "natural": 1.23,
+  "close": 2.47,
+  "honesty": 0.33,
+  "picture": 0.36,
+  "discovery": 0.23,
+  "fit": 1.18
+ },
+ "checks": {
+  "fails": [
+   "wrong_money"
+  ],
+  "money_errors": [
+   {
+    "amount": 40000,
+    "why": "not in our data",
+    "said": "Isme aapko sirf abhi 10% deposit, yani lagbhagal 40,000 dena hoga book karne ke liye.",
+    "at_ms": 77852
+   }
+  ],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.26,
+  "ria_talk_share": 0.72,
+  "longest_turn_s": 18.2,
+  "median_turn_s": 7.0,
+  "median_wait_ms": 509,
+  "p90_wait_ms": 1437,
+  "interruptions": 0,
+  "ria_turns": 11,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.089245,
+ "cost_per_min_usd": 0.039523,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She recommended the wrong package. The 'Europe for All' package at 4,59,000 is a much better fit for his 5L budget and dates than the 6,10,000 customized one she pushed.",
+    "quote": "Agar aap flights ke saath dekh rahe hain, toh total lagbhag 6 lakh 10 hazaar aayega dono adults ke liye.",
+    "at_s": 19,
+    "better": "Aapke liye 'Europe for All' best rahega, 16 May se 23 May tak. Iska cost lagbhag 4,59,000 hai aur isme flights, visa aur Indian dinners sab included hai."
+   },
+   {
+    "issue": "She was dishonest or ill-informed about the food. Halal is not confirmed in the packages, but she promised it anyway.",
+    "quote": "Veg ya Halal, dono options mil jaate hain, hum wahan ke partners ko pehle hi inform kar denge.",
+    "at_s": 90,
+    "better": "Pakka Halal meals confirmed nahi hote package mein, par Indian veg, Jain aur non-veg dinners zaroor milenge. Halal ke liye hum request daal sakte hain."
+   },
+   {
+    "issue": "She sent the 'Paris and Swiss' details via WhatsApp instead of the recommended 'Europe for All' package.",
+    "quote": "send_whatsapp_details {\"package_name\": \"Paris And Swiss\"}",
+    "at_s": 110,
+    "better": "Main aapko 'Europe for All' ki details WhatsApp kar rahi hoon, yeh aapke 5 lakh ke budget mein perfectly fit baithta hai."
+   },
+   {
+    "issue": "She led with a price point significantly over the customer's budget, which could have ended the call early.",
+    "quote": "Agar aap flights ke saath dekh rahe hain, toh total lagbhag 6 lakh 10 hazaar aayega dono adults ke liye.",
+    "at_s": 19,
+    "better": "Aapka 5 lakh ka budget hai toh main aapko hamara best-seller package dikhati hoon jo flights ke saath 4.6 lakh ke aas-paas aayega."
+   }
+  ],
+  "best": [
+   {
+    "what": "She handled his specific date constraints (May 15-24) effectively and confirmed availability immediately.",
+    "quote": "Bilkul travel kar sakte hain! Aapka 15 May ko departure hoga, aur land package aapke hisab se customize ho jayega."
+   },
+   {
+    "what": "She maintained a polite and professional tone even when the customer was being direct and impatient about pricing.",
+    "quote": "Ji bilkul! Aapne Paris aur Interlaken ka plan kiya tha, toh main aapko wahi options bata deti hoon."
+   }
+  ],
+  "voice": "Ria sounds warm, professional, and patient. While she speaks at a standard pace, she does a good job of stopping when the customer cuts in and doesn't get flustered by his jumping between topics."
+ }
+}

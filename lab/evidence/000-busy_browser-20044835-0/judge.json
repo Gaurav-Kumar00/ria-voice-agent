@@ -1,0 +1,75 @@
+{
+ "call": "000-busy_browser-20044835-0",
+ "scenario": "busy_browser",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 39.8,
+ "rubric_score": 39.8,
+ "levels_0_to_3": {
+  "natural": 1.21,
+  "honesty": 0.5,
+  "close": 2.11
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.7,
+  "ria_talk_share": 0.74,
+  "longest_turn_s": 21.2,
+  "median_turn_s": 8.7,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 503,
+  "interruptions": 1,
+  "ria_turns": 7,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.138317,
+ "cost_per_min_usd": 0.081168,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Steamrolled past the customer's clear statement that he was busy in a cab, forcing an immediate pitch instead of scheduling a callback.",
+    "quote": "Koi baat nahi Rohan! Bas ek minute lagega. Aapka budget 5 lakh ke aas-paas tha na? Humare paas kuch amazing customize options hain jo aapke budget mein fit baitenge aur Paris-Switzerland cover karenge.",
+    "at_s": 20,
+    "better": "Samajh sakti hoon Rohan, traffic mein disturb nahi karungi. Ek line batayein—kab call back karoon, ya seedha WhatsApp par details bhej doon?"
+   },
+   {
+    "issue": "Dumped a 22-second price monologue on a busy customer and quoted 4,27,000 without clarifying that flights were excluded.",
+    "quote": "May perfect time hai! Humare paas Paris aur Swiss ke liye best options hain. Jaise aap customize karwana chahein toh 6 nights ka 'Paris And Swiss' package padega lagbhag 4,27,000 mein. Aur agar group tour dekh rahe hain toh 'Europe for All' hai 7 nights ka, around 4,59,000 for two adults. Dono mein badhiya hotels aur sightseeing covered hai.",
+    "at_s": 38,
+    "better": "May best season hai! 6 nights customized lagbhag 4.27 lakh plus flights aayega, aur group tour flights ke sath 4.59 lakh. Aapko customized pasand hai ya group?"
+   },
+   {
+    "issue": "Closed the call passively on WhatsApp without locking in a specific day or time for the next call.",
+    "quote": "Maine details WhatsApp par bhej di hain. Hope aapko pasand aayenge! Call karne ke liye dhanyawaad.",
+    "at_s": 91,
+    "better": "Details WhatsApp par bhej di hain. Aap cab se nikal kar aaram se dekh lijiye—kal shaam 7 baje 2 minute ke liye connect karein?"
+   },
+   {
+    "issue": "Pitched a phantom 'Swiss Special package' verbally but triggered 'Swiss French Delight' in the system, creating confusion.",
+    "quote": "Tab toh aapke liye 'Swiss Special package' best rahega! Ye 7 nights ka customised trip hai jo specifically Swiss mountains aur scenic spots cover karta hai.",
+    "at_s": 67,
+    "better": "Agar mountains priority hain, toh Swiss Alps focus customized itinerary best rahegi. Main exact mountain-focused plan share karti hoon."
+   }
+  ],
+  "best": [
+   {
+    "what": "Quickly aligned with the customer's interest shift toward Swiss mountains rather than continuing to push Paris.",
+    "quote": "Tab toh aapke liye 'Swiss Special package' best rahega! Ye 7 nights ka customised trip hai jo specifically Swiss mountains aur scenic spots cover karta hai."
+   },
+   {
+    "what": "Immediately agreed to send details on WhatsApp without badgering the customer to make a booking decision on the spot.",
+    "quote": "Ji bilkul Rohan! Main abhi aapko Swiss Special package ki saari details WhatsApp par bhej deti hoon. Aap aaram se check kijiye aur batayega!"
+   }
+  ],
+  "voice": "Ria speaks with a pleasant, upbeat tone and natural Hinglish accent. However, her pace is overly relentless for a customer stuck in transit, and her abrupt cut-off at the end sounded unpolished."
+ }
+}

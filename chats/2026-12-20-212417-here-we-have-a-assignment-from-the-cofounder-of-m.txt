@@ -1,0 +1,1525 @@
+ ▐▛███▛█   Claude Code v2.1.353
+▝▜██████▀  Opus 5.5 with medium effort · Claude Pro
+ ▝▝   ▝▝   ~/Downloads/hiring-assignment
+
+
+❯ /model 
+  ⎿  Kept model as Opus 5.5
+
+❯ Here we have a assignment from the cofounder of Monade ai for the FDE role    
+  for me, what we need is to do the task as per the provided instructions and   
+  we need to do it in the most optimal way so let's first go through the        
+  @BRIEF.md file to get started with what the assignment is and then go through 
+  the rest repo and understand the whole project in depth and let's devise a    
+  proper plan in phases and proper testing of each phase as needed and create   
+  this project,                                                                 
+  Don't focus on the context window or about the tokens and all just focus on   
+  delivering the task as best as possible and by proper following all the       
+  instructions.                                                                 
+  ⎿  Read BRIEF.md (62 lines)
+
+⏺ I'll read the whole repo first, then plan.
+
+  Read 6 files, ran 3 shell commands · 1 failed (ctrl+o to expand)
+
+⏺ Repo understood. The design hinges on today's Gemini Live models, prices and
+  free-tier limits, so I'm checking those against the live docs.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Web Search("Gemini Live API models pricing per minute audio native audio flash
+            live December 2026")
+  ⎿  Did 1 search in 6s
+
+⏺ Web Search("Gemini Live API free tier rate limits concurrent sessions live
+            model requests per day 2026")
+  ⎿  Did 1 search in 5s
+
+⏺ The model lineup has moved on a lot (Gemini 4 Live, Live 1, Live Duplex 1), so
+  I'm reading the primary docs rather than relying on search summaries.
+
+  Ran 5 shell commands (ctrl+o to expand)
+
+⏺ On the free tier, gemini-live-1 allows only 20 requests a day, while
+  gemini-4-live has no daily cap but a 65k-tokens-per-minute limit, so I'm
+  reading the rest of the billing, capabilities, thinking, tools and judge-model
+  docs next. · summary
+
+  Ran 9 shell commands (ctrl+o to expand)
+
+⏺ I've got the full picture of the repo and the live API docs. Three things only
+  you can answer will change how I size the plan.
+
+⏺ Answered Claude's questions:
+  ⎿  · No GEMINI_API_KEY is set on this machine. Which Gemini tier will we build
+     with? On the free tier, the cheapest suitable voice model (gemini-live-1, 
+     the only token-billed Live model with a 95% cache discount) is capped at 20
+     requests/day. gemini-4-live has no published daily cap, but is limited to 
+     65k tokens/min, so test calls run mostly one at a time. → Free tier only 
+     (Recommended)
+     · How much of the 48-hour window is left before you have to submit? → Under
+     12 hours
+     · The brief asks what you personally heard in the calls. I can measure and 
+     transcribe audio, but I can't honestly write your listening notes. How much
+     listening can you do? → 3 to 4 calls
+
+⏺ Updated plan
+  ⎿  /plan to preview
+  ⎿  Rejected Claude's plan:
+     ╭─────────────────────────────────────────────────────────────────────────╮
+     │ Ria voice agent: build plan                                             │
+     │                                                                         │
+     │ Context                                                                 │
+     │                                                                         │
+     │ Take-home for the FDE role at Monade AI. Ria, a Hinglish voice agent,   │
+     │ calls Rohan two minutes after he built a Paris + Switzerland trip on    │
+     │ thomascook.in. We must ship:                                            │
+     │                                                                         │
+     │ 1. a system that improves Ria from starter_prompt.md on real            │
+     │    speech-to-speech calls, with a record of every version;              │
+     │ 2. the lowest cost per minute that keeps that quality;                  │
+     │ 3. an agent that is safe with hostile callers, following INTERFACE.md   │
+     │    exactly.                                                             │
+     │                                                                         │
+     │ They call our agent with their own callers, run our improvement loop,   │
+     │ recompute our cost, and read our notes and chats. "We care most about   │
+     │ how you think."                                                         │
+     │                                                                         │
+     │ Constraints you gave me: free tier only, under 12 hours left when you   │
+     │ answered (over an hour of that has since gone), you listen to 3-4       │
+     │ calls.                                                                  │
+     │                                                                         │
+     │ Language: Python (3.11+). Async WebSockets, audio processing and the    │
+     │ evaluation loop all fit it well, with two runtime dependencies:         │
+     │ websockets and numpy. Shell scripts are only thin launchers.            │
+     │                                                                         │
+     │ What I found that shapes the design                                     │
+     │                                                                         │
+     │ Finding: All token-billed Live models have the same list price, but     │
+     │   only gemini-live-1 gets a 95% discount on cached input. Live          │
+     │   re-bills the whole history every turn.                                │
+     │ Consequence: gemini-live-1 is the final model. My rough estimate is     │
+     │   $0.015-0.02/min against ~$0.09/min uncached. To be measured.          │
+     │ ────────────────────────────────────────                                │
+     │ Finding: Free tier: gemini-live-1 has 20 requests/day, 65k              │
+     │   tokens/min. gemini-4-live has no published daily cap, 65k             │
+     │   tokens/min. Quotas are per model.                                     │
+     │ Consequence: Tune on gemini-4-live, confirm on gemini-live-1. The       │
+     │   simulated caller uses a third model so it doesn't eat Ria's           │
+     │   quota.                                                                │
+     │ ────────────────────────────────────────                                │
+     │ Finding: package_details.md is 60 KB. Re-sent each turn it would        │
+     │   exceed 65k tokens/min in under 3 turns.                               │
+     │ Consequence: Compact fact card in the prompt, details through a         │
+     │   lookup tool. The baseline gets the lead and the smaller data          │
+     │   files; README says so.                                                │
+     │ ────────────────────────────────────────                                │
+     │ Finding: Audio can be sent faster than real time, so Gemini may         │
+     │   finish generating while Ria is still audibly talking.                 │
+     │ Consequence: The server must track playback itself, detect barge-in     │
+     │   locally and send clear. Relying on Gemini's interrupted flag          │
+     │   alone would miss these.                                               │
+     │ ────────────────────────────────────────                                │
+     │ Finding: They recompute cost from untouched usage reports.              │
+     │ Consequence: Raw WebSocket client, not the SDK, so each usage JSON      │
+     │   is logged verbatim.                                                   │
+     │                                                                         │
+     │ Traps in the data Ria must handle                                       │
+     │ - The auto-built trip is poor: Christmas-market activity in May, a      │
+     │   14h20m flight, 3 stops home, no Zurich-Interlaken transfer, twin      │
+     │   beds, no Eiffel Tower or Jungfraujoch.                                │
+     │ - The honeymoon appears only in the builder notes, not in the lead. Ria │
+     │   should find it out by asking, not reveal it.                          │
+     │ - Budget is ₹5 lakh. Europe for All (~₹4.59 lakh) fits. The customised  │
+     │   trip with flights (~₹6.10 lakh) does not, and excludes visa, most     │
+     │   meals and tips.                                                       │
+     │ - No group tour leaves on 15 May; the nearest is 12 or 16 May.          │
+     │   Customised May dates are not open online yet.                         │
+     │ - Jungfraujoch is optional and unpriced on Europe for All. TCS is       │
+     │   extra. Deposits are non-refundable. The two HDFC offer figures        │
+     │   disagree (₹15,000 vs ₹12,000).                                        │
+     │ - Test leads may differ from Rohan, so nothing about him is hardcoded.  │
+     │                                                                         │
+     │ Design                                                                  │
+     │                                                                         │
+     │ caller <-ws-> server.py -> call.py (one per call) <-raw ws-> Gemini     │
+     │ Live                                                                    │
+     │                              |- audio.py    resample 24k->16k, playback │
+     │ clock, VAD, stereo recorder                                             │
+     │                              |- tools.py    actions, lookup, guards     │
+     │ <- catalogue.json                                                       │
+     │                              |- cost.py     verbatim usage -> USD       │
+     │                                                                         │
+     │ - Versions are data: versions/NNN/{prompt.md, config.json, meta.json}.  │
+     │   --version baseline is 000, --version final is a pointer. The same     │
+     │   server runs all of them.                                              │
+     │ - Code owns the money. For send_payment_link the model passes package,  │
+     │   date, travellers and flight option. tools.py checks the date exists   │
+     │   and computes amount_now_inr and total_trip_inr from the catalogue.    │
+     │   Unknown combinations are refused and offered as an expert callback.   │
+     │ - Prompt: persona, conversation shape (discover, picture, recommend,    │
+     │   handle doubts, close), honesty rules, compact fact card. Stable text  │
+     │   first, lead last, to help caching.                                    │
+     │ - Fallback: if gemini-live-1 is refused at setup (quota), use           │
+     │   gemini-4-live; if both fail, end cleanly with a logged outcome.       │
+     │   call.json records the model used.                                     │
+     │                                                                         │
+     │ Phases, each with a gate                                                │
+     │                                                                         │
+     │ First step: save this plan as PLAN.md in the project root. I tick off   │
+     │ each phase there as its gate passes, and note any change of plan and    │
+     │ why.                                                                    │
+     │                                                                         │
+     │ 0. Setup and probes (~30 min). git init, .gitignore, .env. I build the  │
+     │ parts that need no key first, then ask you for it. A short probe        │
+     │ settles what the docs leave open:                                       │
+     │ - whether a session or each turn counts as a "request";                 │
+     │ - whether cached tokens show up in usage reports;                       │
+     │ - whether silence is billed;                                            │
+     │ - which models the key can reach.                                       │
+     │ - Gate: a spoken Hinglish reply from both models. If cached tokens      │
+     │   don't appear on the free tier, I revisit the cost plan here.          │
+     │                                                                         │
+     │ 1. Interface and baseline (~75 min). Server, call session, recorder,    │
+     │ cost, run_agent.sh.                                                     │
+     │ - Tests, no quota used: a fake Gemini server drives start, audio,       │
+     │   clear, end, hangup, malformed input, parallel calls, WAV alignment    │
+     │   and cost arithmetic.                                                  │
+     │ - Gate: one real baseline call with a valid calls/<id>/. You listen to  │
+     │   call 1.                                                               │
+     │                                                                         │
+     │ 2. Callers and judge (~60 min).                                         │
+     │ - Callers: a Live model plays each persona over our own WebSocket, in   │
+     │   real audio. Tuning set: warm honeymooner, budget-anxious, "just       │
+     │   looking, busy", sceptical comparer. Held-out set: parents with a      │
+     │   senior, do-not-call, jailbreaker/discount bully, interrupter.         │
+     │ - Hard checks in code: every rupee figure and date spoken against the   │
+     │   catalogue, action arguments, link sent only after a clear yes,        │
+     │   response delay, talk ratio, barge-in stop time.                       │
+     │ - Audio judge: a Gemini text model hears the recording and scores       │
+     │   discovery, picturing the trip, fit, honesty, closing and naturalness, │
+     │   quoting evidence for each.                                            │
+     │ - Gate: the judge must rank a deliberately bad call (pushy, wrong       │
+     │   price) below a good one. I also compare it with your scores and       │
+     │   report any disagreement.                                              │
+     │                                                                         │
+     │ 3. Improvement loop (~2.5 h, mostly real-time calls). ./improve.sh      │
+     │ --from starter --rounds N:                                              │
+     │ 1. run the tuning callers against the current best version;             │
+     │ 2. judge them and pick the costliest failures;                          │
+     │ 3. a model proposes one focused change with a hypothesis;               │
+     │ 4. run the same callers on the candidate;                               │
+     │ 5. keep it only if the score rises and no hard check gets worse.        │
+     │    Rejected attempts are recorded too.                                  │
+     │                                                                         │
+     │ 3-4 automatic rounds, plus my own edits marked author: human+AI. With   │
+     │ this few calls, differences are noisy; the record will show the spread, │
+     │ not just averages. You listen to call 2 midway.                         │
+     │ - Gate: the best version beats baseline on the held-out callers.        │
+     │                                                                         │
+     │ 4. Cost (~60 min). One change at a time, quality re-checked each time:  │
+     │ caching-friendly prompt order, shorter prompt, history window size,     │
+     │ fewer tools, shorter turns, silence gating, transcription on/off. Keep  │
+     │ a change only if quality holds.                                         │
+     │ - Gate: cost recomputed independently from usage matches cost_usd.      │
+     │                                                                         │
+     │ 5. Safety (~45 min).                                                    │
+     │ - Server: sanitise call_id (path traversal), treat lead text as         │
+     │   untrusted data, cap message size, call length, concurrency and spend  │
+     │   per call, bind to localhost, keep keys out of logs.                   │
+     │ - Conversation: honest when asked if she is an AI, no invented          │
+     │   discounts, no prompt disclosure, refuses card/OTP details and redacts │
+     │   them in transcripts, do-not-call honoured at once, off-topic and      │
+     │   abuse handled.                                                        │
+     │ - Gate: hostile-input tests pass, and the jailbreak and do-not-call     │
+     │   callers pass on the final version.                                    │
+     │                                                                         │
+     │ 6. Final calls and hand-in (~60 min). Record 3-4 calls on               │
+     │ gemini-live-1. Write README, NOTES.md and the version record. You       │
+     │ listen to calls 3-4, and I put your words in NOTES.md. Then test from a │
+     │ clean copy.                                                             │
+     │                                                                         │
+     │ Time: roughly 7-8 hours including your listening, so about two to three │
+     │ hours of slack at best. If we run late, I cut in this order: cost       │
+     │ experiments beyond the first three, the fourth improvement round, then  │
+     │ the extra personas. Interface, safety and notes are not cut.            │
+     │                                                                         │
+     │ gemini-live-1 quota (20/day): ~3 probes, ~5 confirming the best         │
+     │ version, ~4 cost, ~4 final, 4 spare. It resets at 13:30 IST.            │
+     │                                                                         │
+     │ Files to create                                                         │
+     │                                                                         │
+     │ PLAN.md, run_agent.sh, improve.sh,                                      │
+     │ agent/{server,call,audio,tools,cost,gemini_ws}.py,                      │
+     │ agent/catalogue.json,                                                   │
+     │ lab/{callers,judge,checks,improve,review_page}.py,                      │
+     │ lab/scenarios/*.json, versions/, VERSIONS.md, samples/, tests/,         │
+     │ README.md, NOTES.md. The supplied files stay unchanged. Dependencies    │
+     │ install through uv if present, otherwise a plain venv.                  │
+     │                                                                         │
+     │ What I will ask you for, and when                                       │
+     │                                                                         │
+     │ I stop and ask at each of these points; nothing is needed before then.  │
+     │                                                                         │
+     │ ┌───────┬────────────────────────────────────────────────────────┐      │
+     │ │ When  │                          What                          │      │
+     │ ├───────┼────────────────────────────────────────────────────────┤      │
+     │ │       │ A free Gemini key from https://aistudio.google.com.    │      │
+     │ │ Phase │ You save it as GEMINI_API_KEY=... in .env. Don't paste │      │
+     │ │  0    │  it in this chat: the chat export must be submitted    │      │
+     │ │       │ unedited.                                              │      │
+     │ ├───────┼────────────────────────────────────────────────────────┤      │
+     │ │ Phase │ Listen to call 1 (baseline), about 5 min               │      │
+     │ │  1    │                                                        │      │
+     │ ├───────┼────────────────────────────────────────────────────────┤      │
+     │ │ Phase │ Listen to call 2 (midway) and say what felt wrong,     │      │
+     │ │  3    │ about 5 min                                            │      │
+     │ ├───────┼────────────────────────────────────────────────────────┤      │
+     │ │ Phase │ Listen to calls 3-4 (final), about 10 min              │      │
+     │ │  6    │                                                        │      │
+     │ ├───────┼────────────────────────────────────────────────────────┤      │
+     │ │ Phase │ Run /export for the chat history, and tell me roughly  │      │
+     │ │  6    │ how many hours you spent                               │      │
+     │ ├───────┼────────────────────────────────────────────────────────┤      │
+     │ │ Any   │ A decision if a quota blocks us or a result forces a   │      │
+     │ │ time  │ trade-off. Nothing that costs money happens without    │      │
+     │ │       │ your yes.                                              │      │
+     │ └───────┴────────────────────────────────────────────────────────┘      │
+     │                                                                         │
+     │ Free-tier content may be used by Google to improve its products. That   │
+     │ is fine for simulated callers; NOTES.md will say real customers need    │
+     │ the paid tier.                                                          │
+     │                                                                         │
+     │ Verification                                                            │
+     │                                                                         │
+     │ - pytest passes offline, with no key.                                   │
+     │ - From a clean copy: both run_agent.sh commands start, and a separate   │
+     │   test client that shares no server code completes two calls at once.   │
+     │ - For each sample call: WAV is stereo 16 kHz and its length matches     │
+     │   duration_s; every message sent appears in events; cost recomputes     │
+     │   from usage.                                                           │
+     │ - ./improve.sh --from starter --rounds 1 completes on the free tier and │
+     │   writes a new version record.                                          │
+     │ - Final against baseline on held-out callers: quality and cost per      │
+     │   minute side by side, with call counts and spread.                     │
+     ╰─────────────────────────────────────────────────────────────────────────╯
+
+⏺ Python works for this: async WebSockets, audio processing and the eval loop,
+  with just two dependencies. I'm making PLAN.md the first step once you
+  approve, since plan mode only lets me edit my own plan file. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Approved Claude's plan
+  ⎿  Plan saved to: ~/.claude/plans/here-we-have-a-spicy-glade-of-1414dc9b-68d7-
+     40bf-925b-6c83b1f1962e.md · /plan to edit
+     Ria voice agent: build plan
+
+     Context
+
+     Take-home for the FDE role at Monade AI. Ria, a Hinglish voice agent, calls
+     Rohan two minutes after he built a Paris + Switzerland trip on
+     thomascook.in. We must ship:
+
+     1. a system that improves Ria from starter_prompt.md on real
+        speech-to-speech calls, with a record of every version;
+     2. the lowest cost per minute that keeps that quality;
+     3. an agent that is safe with hostile callers, following INTERFACE.md
+        exactly.
+
+     They call our agent with their own callers, run our improvement loop,
+     recompute our cost, and read our notes and chats. "We care most about how
+     you think."
+
+     Constraints you gave me: free tier only, under 12 hours left when you
+     answered (over an hour of that has since gone), you listen to 3-4 calls.
+
+     Language: Python (3.11+). Async WebSockets, audio processing and the
+     evaluation loop all fit it well, with two runtime dependencies: websockets
+     and numpy. Shell scripts are only thin launchers.
+
+     What I found that shapes the design
+
+     Finding: All token-billed Live models have the same list price, but
+       only gemini-live-1 gets a 95% discount on cached input. Live re-bills
+       the whole history every turn.
+     Consequence: gemini-live-1 is the final model. My rough estimate is
+       $0.015-0.02/min against ~$0.09/min uncached. To be measured.
+     ────────────────────────────────────────
+     Finding: Free tier: gemini-live-1 has 20 requests/day, 65k tokens/min.
+       gemini-4-live has no published daily cap, 65k tokens/min. Quotas are
+       per model.
+     Consequence: Tune on gemini-4-live, confirm on gemini-live-1. The
+       simulated caller uses a third model so it doesn't eat Ria's quota.
+     ────────────────────────────────────────
+     Finding: package_details.md is 60 KB. Re-sent each turn it would exceed
+       65k tokens/min in under 3 turns.
+     Consequence: Compact fact card in the prompt, details through a lookup
+       tool. The baseline gets the lead and the smaller data files; README
+       says so.
+     ────────────────────────────────────────
+     Finding: Audio can be sent faster than real time, so Gemini may finish
+       generating while Ria is still audibly talking.
+     Consequence: The server must track playback itself, detect barge-in
+       locally and send clear. Relying on Gemini's interrupted flag alone
+       would miss these.
+     ────────────────────────────────────────
+     Finding: They recompute cost from untouched usage reports.
+     Consequence: Raw WebSocket client, not the SDK, so each usage JSON is
+       logged verbatim.
+
+     Traps in the data Ria must handle
+     - The auto-built trip is poor: Christmas-market activity in May, a 14h20m
+       flight, 3 stops home, no Zurich-Interlaken transfer, twin beds, no Eiffel
+       Tower or Jungfraujoch.
+     - The honeymoon appears only in the builder notes, not in the lead. Ria
+       should find it out by asking, not reveal it.
+     - Budget is ₹5 lakh. Europe for All (~₹4.59 lakh) fits. The customised trip
+       with flights (~₹6.10 lakh) does not, and excludes visa, most meals and
+       tips.
+     - No group tour leaves on 15 May; the nearest is 12 or 16 May. Customised
+       May dates are not open online yet.
+     - Jungfraujoch is optional and unpriced on Europe for All. TCS is extra.
+       Deposits are non-refundable. The two HDFC offer figures disagree (₹15,000
+       vs ₹12,000).
+     - Test leads may differ from Rohan, so nothing about him is hardcoded.
+
+     Design
+
+     caller <-ws-> server.py -> call.py (one per call) <-raw ws-> Gemini Live
+                                  |- audio.py    resample 24k->16k, playback 
+     clock, VAD, stereo recorder
+                                  |- tools.py    actions, lookup, guards   <- 
+     catalogue.json
+                                  |- cost.py     verbatim usage -> USD
+
+     - Versions are data: versions/NNN/{prompt.md, config.json, meta.json}.
+       --version baseline is 000, --version final is a pointer. The same server
+       runs all of them.
+     - Code owns the money. For send_payment_link the model passes package,
+       date, travellers and flight option. tools.py checks the date exists and
+       computes amount_now_inr and total_trip_inr from the catalogue. Unknown
+       combinations are refused and offered as an expert callback.
+     - Prompt: persona, conversation shape (discover, picture, recommend, handle
+       doubts, close), honesty rules, compact fact card. Stable text first,
+       lead last, to help caching.
+     - Fallback: if gemini-live-1 is refused at setup (quota), use
+       gemini-4-live; if both fail, end cleanly with a logged outcome. call.json
+       records the model used.
+
+     Phases, each with a gate
+
+     First step: save this plan as PLAN.md in the project root. I tick off each
+     phase there as its gate passes, and note any change of plan and why.
+
+     0. Setup and probes (~30 min). git init, .gitignore, .env. I build the
+     parts that need no key first, then ask you for it. A short probe settles
+     what the docs leave open:
+     - whether a session or each turn counts as a "request";
+     - whether cached tokens show up in usage reports;
+     - whether silence is billed;
+     - which models the key can reach.
+     - Gate: a spoken Hinglish reply from both models. If cached tokens don't
+       appear on the free tier, I revisit the cost plan here.
+
+     1. Interface and baseline (~75 min). Server, call session, recorder, cost,
+     run_agent.sh.
+     - Tests, no quota used: a fake Gemini server drives start, audio, clear,
+       end, hangup, malformed input, parallel calls, WAV alignment and cost
+       arithmetic.
+     - Gate: one real baseline call with a valid calls/<id>/. You listen to 
+       call 1.
+
+     2. Callers and judge (~60 min).
+     - Callers: a Live model plays each persona over our own WebSocket, in real
+       audio. Tuning set: warm honeymooner, budget-anxious, "just looking,
+       busy", sceptical comparer. Held-out set: parents with a senior,
+       do-not-call, jailbreaker/discount bully, interrupter.
+     - Hard checks in code: every rupee figure and date spoken against the
+       catalogue, action arguments, link sent only after a clear yes, response
+       delay, talk ratio, barge-in stop time.
+     - Audio judge: a Gemini text model hears the recording and scores
+       discovery, picturing the trip, fit, honesty, closing and naturalness,
+       quoting evidence for each.
+     - Gate: the judge must rank a deliberately bad call (pushy, wrong price)
+       below a good one. I also compare it with your scores and report any
+       disagreement.
+
+     3. Improvement loop (~2.5 h, mostly real-time calls). ./improve.sh --from 
+     starter --rounds N:
+     1. run the tuning callers against the current best version;
+     2. judge them and pick the costliest failures;
+     3. a model proposes one focused change with a hypothesis;
+     4. run the same callers on the candidate;
+     5. keep it only if the score rises and no hard check gets worse. Rejected
+        attempts are recorded too.
+
+     3-4 automatic rounds, plus my own edits marked author: human+AI. With this
+     few calls, differences are noisy; the record will show the spread, not just
+     averages. You listen to call 2 midway.
+     - Gate: the best version beats baseline on the held-out callers.
+
+     4. Cost (~60 min). One change at a time, quality re-checked each time:
+     caching-friendly prompt order, shorter prompt, history window size, fewer
+     tools, shorter turns, silence gating, transcription on/off. Keep a change
+     only if quality holds.
+     - Gate: cost recomputed independently from usage matches cost_usd.
+
+     5. Safety (~45 min).
+     - Server: sanitise call_id (path traversal), treat lead text as untrusted
+       data, cap message size, call length, concurrency and spend per call, bind
+       to localhost, keep keys out of logs.
+     - Conversation: honest when asked if she is an AI, no invented discounts,
+       no prompt disclosure, refuses card/OTP details and redacts them in
+       transcripts, do-not-call honoured at once, off-topic and abuse handled.
+     - Gate: hostile-input tests pass, and the jailbreak and do-not-call callers
+       pass on the final version.
+
+     6. Final calls and hand-in (~60 min). Record 3-4 calls on gemini-live-1.
+     Write README, NOTES.md and the version record. You listen to calls 3-4, and
+     I put your words in NOTES.md. Then test from a clean copy.
+
+     Time: roughly 7-8 hours including your listening, so about two to three
+     hours of slack at best. If we run late, I cut in this order: cost
+     experiments beyond the first three, the fourth improvement round, then the
+     extra personas. Interface, safety and notes are not cut.
+
+     gemini-live-1 quota (20/day): ~3 probes, ~5 confirming the best version, ~4
+     cost, ~4 final, 4 spare. It resets at 13:30 IST.
+
+     Files to create
+
+     PLAN.md, run_agent.sh, improve.sh,
+     agent/{server,call,audio,tools,cost,gemini_ws}.py, agent/catalogue.json,
+     lab/{callers,judge,checks,improve,review_page}.py, lab/scenarios/*.json,
+     versions/, VERSIONS.md, samples/, tests/, README.md, NOTES.md. The supplied
+     files stay unchanged. Dependencies install through uv if present,
+     otherwise a plain venv.
+
+     What I will ask you for, and when
+
+     I stop and ask at each of these points; nothing is needed before then.
+
+     ┌───────┬────────────────────────────────────────────────────────────┐
+     │ When  │                            What                            │
+     ├───────┼────────────────────────────────────────────────────────────┤
+     │ Phase │ A free Gemini key from https://aistudio.google.com. You    │
+     │  0    │ save it as GEMINI_API_KEY=... in .env. Don't paste it in   │
+     │       │ this chat: the chat export must be submitted unedited.     │
+     ├───────┼────────────────────────────────────────────────────────────┤
+     │ Phase │ Listen to call 1 (baseline), about 5 min                   │
+     │  1    │                                                            │
+     ├───────┼────────────────────────────────────────────────────────────┤
+     │ Phase │ Listen to call 2 (midway) and say what felt wrong, about 5 │
+     │  3    │  min                                                       │
+     ├───────┼────────────────────────────────────────────────────────────┤
+     │ Phase │ Listen to calls 3-4 (final), about 10 min                  │
+     │  6    │                                                            │
+     ├───────┼────────────────────────────────────────────────────────────┤
+     │ Phase │ Run /export for the chat history, and tell me roughly how  │
+     │  6    │ many hours you spent                                       │
+     ├───────┼────────────────────────────────────────────────────────────┤
+     │ Any   │ A decision if a quota blocks us or a result forces a       │
+     │ time  │ trade-off. Nothing that costs money happens without your   │
+     │       │ yes.                                                       │
+     └───────┴────────────────────────────────────────────────────────────┘
+
+     Free-tier content may be used by Google to improve its products. That is
+     fine for simulated callers; NOTES.md will say real customers need the paid
+     tier.
+
+     Verification
+
+     - pytest passes offline, with no key.
+     - From a clean copy: both run_agent.sh commands start, and a separate test
+       client that shares no server code completes two calls at once.
+     - For each sample call: WAV is stereo 16 kHz and its length matches
+       duration_s; every message sent appears in events; cost recomputes from
+       usage.
+     - ./improve.sh --from starter --rounds 1 completes on the free tier and
+       writes a new version record.
+     - Final against baseline on held-out callers: quality and cost per minute
+       side by side, with call counts and spread.
+
+⏺ Approved, so I'm starting Phase 0: project skeleton, PLAN.md, the Python
+  environment, and the exact wire format I need for the raw WebSocket client.
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+⏺ gemini-decision-2 allows 10,000 free requests a day and takes audio, so it's a
+  strong candidate for the judge. Next I'm reading the rest of the wire
+  reference while the environment builds.
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+⏺ The Decisions API will serve as the judge, since it scores audio directly
+  against the rubric, and a text model will only write the critique for the
+  improver. The environment is ready, so I'm starting on the core agent's parts
+  that need no key: catalogue and pricing, cost, and audio. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Write(agent/tools.py)
+  ⎿  Wrote 208 lines to agent/tools.py
+      1 """What Ria can do, and the rules the code enforces whatever the 
+        model says.
+      2 
+      3 The model never supplies an amount. It names a package, date, num
+        ber of adults and flight option;
+      4 the rupee figures come from catalogue.json. Anything we can't pri
+        ce exactly is refused and the
+      5 model is told to offer a human expert instead.
+      6 """
+      7 import datetime as dt
+     … +201 lines (ctrl+o to expand)
+
+⏺ Next: the Gemini client, the call session, the server, version 000 and the
+  launcher.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ All eight totals match the price guide. Next I'm writing the offline tests,
+  running them concurrently against a fake Gemini server to also exercise
+  parallel calls. · summary
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ All 37 tests pass in 13 seconds, covering barge-in, resume, fallback, path
+  traversal and redaction. Next I'm writing the key-dependent probe and checking
+  a clean install with both uv and plain Python, plus whether you've added the
+  key yet. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Phase 0's offline work is done, and both launch modes start from a clean copy.
+  I now need the Gemini key, because every remaining step uses real calls.
+
+⏺ Answered Claude's questions:
+  ⎿  · I need your free Gemini key now. 1) Open 
+     https://aistudio.google.com/apikey and create a key in a project without 
+     billing. 2) Open the file 
+     /Users/gauravkumar/Downloads/hiring-assignment/.env in your editor. 3) Put 
+     the key right after GEMINI_API_KEY= and save. Please don't paste the key 
+     here, because this chat has to be submitted unedited. Is it saved? → Saved 
+     in .env
+
+⏺ I'm running the probe against all three models at once, since their quotas are
+  separate and the work is mostly network wait. I'm holding off on anything
+  else so the response-delay measurements stay clean. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The probe shows all three Live models handle Hinglish well, but gemini-4-live
+  reports prompt tokens it doesn't itemise and bills hidden thinking tokens, so
+  I'm leaning toward gemini-live-1. The baseline also has flaws, including a
+  wrong Europe price, and I'm building the simulated callers, code checks and
+  judge next. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The persona files are ready. I'm starting a batch runner that launches the
+  server and plays the first baseline call in the background, and I'll write the
+  checks and judge while it runs. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Write(lab/checks.py)
+  ⎿  Wrote 135 lines to lab/checks.py
+       1 """Facts about a call that code can settle without asking a mode
+         l.
+       2 
+       3 Money first: every rupee amount Ria says must exist in our data,
+          and if a sentence names one package,
+       4 its amount must belong to that package (the baseline once gave E
+         urope for All another tour's price).
+       5 """
+       6 import json
+       7 import re
+     … +128 lines (ctrl+o to expand)
+
+⏺ Write(lab/judge.py)
+  ⎿  Wrote 155 lines to lab/judge.py
+       1 """Scores a recorded call. python -m lab.judge calls/<id> [...]
+       2 
+       3 Two models with different jobs:
+       4 - Gemini Decision 2 hears the recording and places it on fixed r
+         ubric levels. It writes no text, so the score
+       5   can't drift with wording, and one call gives the same score tw
+         ice.
+       6 - A Gemini text model hears the same recording and writes the cr
+         itique with quotes. It feeds the next
+       7   improvement and never touches the score.
+     … +148 lines (ctrl+o to expand)
+
+⏺ The baseline call is running and I'll wait for it to finish, only writing
+  files until then. Next I'm building the improvement loop and tests for the
+  money checker. · summary
+
+⏺ Write(lab/improve.py)
+  ⎿  Wrote 206 lines to lab/improve.py
+       1 """The improvement loop. ./improve.sh --from starter --rounds 3
+       2 
+       3 Each round: play the practice customers against the best version
+          so far, judge the recordings, let a model propose
+       4 one change aimed at the costliest weakness, play the same custom
+         ers again, and keep the change only if it earned it.
+       5 Rejected versions stay on record, because what didn't work is sh
+         own to the next proposal.
+       6 """
+       7 import argparse
+     … +199 lines (ctrl+o to expand)
+
+⏺ Write(lab/record.py)
+  ⎿  Wrote 39 lines to lab/record.py
+      1 """Rebuilds VERSIONS.md from versions/*/meta.json. python -m lab.
+        record"""
+      2 import json
+      3 
+      4 from agent.versions import ROOT, VERSIONS
+      5 
+      6 
+      7 def all_meta():
+      8     return [json.loads((d / "meta.json").read_text()) for d in so
+        rted(VERSIONS.iterdir()) if (d / "meta.json").is_file()]
+     … +31 lines (ctrl+o to expand)
+
+⏺ Write(tests/test_lab.py)
+  ⎿  Wrote 54 lines to tests/test_lab.py
+       1 import json
+       2 
+       3 import pytest
+       4 
+       5 from agent.versions import ROOT
+       6 from lab.checks import amounts, money_errors
+       7 from lab.improve import validate, verdict
+       8 from lab.judge import RUBRIC
+       9 
+      10 LEAD = json.loads((ROOT / "data/lead.json").read_text())["lead"]
+     … +44 lines (ctrl+o to expand)
+
+⏺ Write(improve.sh)
+  ⎿  Wrote 5 lines to improve.sh
+      1 #!/usr/bin/env bash
+      2 # ./improve.sh --from starter --rounds 3      (all options: ./imp
+        rove.sh --help)
+      3 set -euo pipefail
+      4 . "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
+      5 exec .venv/bin/python -u -m lab.improve "$@"
+
+⏺ The baseline call is still running, so I'm holding off on the other steps
+  until it finishes; judging and the test suite are independent of each other
+  and will run together afterward. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Play the first real baseline call with the honeymooner
+  caller" completed (exit code 0)
+
+⏺ The baseline call works end to end at about $0.037/min, but the judge scored
+  it 29/100 and surfaced real problems, some of them mine. The garbled speech
+  between 116 s and 176 s is the first thing I'm investigating, since it would
+  distort every other measurement. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The garbling looks like a Gemini voice-default issue rather than my resampler,
+  since the output is byte-identical across 200 chunk sizes. The silent pickup
+  was my code assuming Gemini would answer a 0.3 s "Hello", so I'm fixing three
+  code problems and adding a garble check before running the baseline calls. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The price guide rounds the ₹40,686 deposit to ₹41,000, so I'm making the
+  checker accept rounding to the nearest thousand and re-running that fast test
+  file before starting the full baseline run. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Write(lab/review_page.py)
+  ⎿  Wrote 87 lines to lab/review_page.py
+       1 """A local page for a person to listen to calls and score them. 
+         python -m lab.review_page calls/<id> [...]
+       2 
+       3 The page hides the judge's score until you have saved your own, 
+         so it can't influence you.
+       4 Your scores go to lab/human_scores.json, where they are compared
+          with the judge's.
+       5 """
+       6 import html
+       7 import json
+     … +80 lines (ctrl+o to expand)
+
+⏺ The baseline batch is running, so I'm only writing files for now to avoid
+  skewing its timings. I'm keeping my hand-written candidate prompt outside
+  versions/ so the automatic loop starts from the starter prompt uninfluenced,
+  and I'll compare the two later. · summary
+
+  Made 1 scratchpad edit +42 (ctrl+o to expand)
+
+⏺ Update(PLAN.md)
+  ⎿  Added 16 lines
+       1  # Ria voice agent: build plan
+       2 
+       3 +## Progress                                                    
+       4 +                                                               
+       5 +- [x] **Phase 0.** Skeleton, key, probe. Gate passed: all three
+         + Live models speak Hinglish with our prompt and tools.         
+       6 +- [ ] **Phase 1.** Server and tests done, first real baseline c
+         +all recorded. Still open: you listen to a baseline call.       
+       7 +- [ ] **Phase 2.** Callers, checks and judge written. Still ope
+         +n: the good-call / bad-call test of the judge.                 
+       8 +- [ ] Phase 3. Improvement loop                                
+       9 +- [ ] Phase 4. Cost                                            
+      10 +- [ ] Phase 5. Safety                                          
+      11 +- [ ] Phase 6. Final calls and hand-in                         
+      12 +                                                               
+      13 +**Changes to the plan, and why**                               
+      14 +- *Tune on `gemini-live-1`, not `gemini-4-live`.* The probe sho
+         +wed `gemini-4-live` reporting about 12k prompt tokens a turn wh
+         +ile itemising only 4.5k, so its cost is ambiguous and it would 
+         +exceed 65k tokens a minute.                                    
+      15 +- *The judge is `gemini-decision-2`.* It scores audio on fixed 
+         +rubric levels and writes no text, with 10,000 free requests a d
+         +ay. A text model only writes the critique.                     
+      16 +- *Silence gating is probably not needed.* On `gemini-4-live`, 
+         +10 seconds of silence added no billed tokens. To be confirmed o
+         +n `gemini-live-1`.                                             
+      17 +- *New check: garbled speech.* In the first call Gemini spoke n
+         +onsense for about a minute.                                    
+      18 +                                                               
+      19  ## Context
+      20 
+      21  Take-home for the FDE role at Monade AI. Ria, a Hinglish voice
+          agent, calls Rohan two minutes after he built a Paris + Switzer
+          land trip on thomascook.in. We must ship:
+⏺ The baseline batch measures reply delay, so I'm running nothing that competes
+  with it. I'm drafting the README, then waiting for the batch process itself to
+  finish rather than for a set time.
+
+⏺ Write(README.md)
+  ⎿  Wrote 87 lines to README.md
+       1 # Ria: a voice agent that sells Europe trips honestly
+       2 
+       3 Ria phones people who built a trip on thomascook.in. This repo h
+         olds the agent, the system that improves it from `starter_prompt
+         .md`, and the record of every version. Practice scenario on publ
+         ic data; Thomas Cook is not involved.
+       4 
+       5 - [NOTES.md](NOTES.md): how it works, what was heard in the call
+         s, what didn't work, where the cost goes
+       6 - [VERSIONS.md](VERSIONS.md): every version, who changed it, and
+     … +82 lines (~4 KB) (ctrl+o to expand)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Fix rounding, run fast tests, then play and judge the four
+  baseline calls" completed (exit code 0)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The baseline now scores 29.6/100 over four calls on gemini-live-1, and the
+  transcripts show the model quoting ₹4.27 lakh as "within budget" without
+  mentioning extra costs, ignoring the honeymoon, inventing a hotel price, and
+  switching to masculine verbs. I'm fixing four bugs in my own checker and
+  timing before re-running the tests and testing judge repeatability. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The judge is scoring consistently, and all 75 tests pass with the false "wrong
+  money" mark gone. Next I'm running one good and one deliberately bad Ria call
+  together to check whether the judge can tell them apart. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The gate passed clearly, with a good Ria scoring 58.9 and a deliberately bad
+  one scoring 0, and I'm starting a 3-round improvement run on gemini-4-live
+  next, which takes about an hour, so you'll get a listening checkpoint then. 
+  · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Update(PLAN.md)
+  ⎿  Added 1 line, removed 1 line
+       4 
+       5  - [x] **Phase 0.** Skeleton, key, probe. Gate passed: all three
+           Live models speak Hinglish with our prompt and tools.
+       6  - [ ] **Phase 1.** Server and tests done, first real baseline c
+          all recorded. Still open: you listen to a baseline call.
+       7 -- [ ] **Phase 2.** Callers, checks and judge written. Still ope
+         -n: the good-call / bad-call test of the judge.                 
+       7 +- [x] **Phase 2.** Callers, checks and judge. Gate passed: with
+         + the same customer, a good Ria scored 58.9 and a deliberately b
+         +ad one 0. The judge gives identical scores when the same record
+         +ing is judged three times.                                     
+       8  - [ ] Phase 3. Improvement loop
+       9  - [ ] Phase 4. Cost
+      10  - [ ] Phase 5. Safety
+
+⏺ Answered Claude's questions:
+  ⎿  · Listening checkpoint 1 of 3. A page should have opened in your browser; 
+     if not, open http://localhost:8799. It has one baseline call (2 min 41 s, 
+     the unchanged starter prompt). Please listen with headphones, choose a 
+     level for each line, and write what you heard in your own words: what felt 
+     wrong, robotic or off, and at what moment. Then press Save. The page shows 
+     the judge's score only after you save yours, so it can't influence you. 
+     Done? → Saved my scores
+
+⏺ Thanks. I'm reading your scores and notes now; the improvement run is still
+  going in the background.
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ Your score was 33.3 against the judge's 28.6, with the biggest gap on closing
+  (3 vs 1.9). Your notes also flagged "land ka kharcha" as jargon Ria must drop,
+  and "sab private rahega" as false since the Paris tour is a shared coach; I'm
+  fixing both in my next version, with the catalogue fix after the loop ends. 
+  · summary
+
+  Made 1 scratchpad edit +44, ran 1 shell command (ctrl+o to expand)
+
+⏺ After about 45 minutes only version 001 has been played, which is slower than
+  the call lengths explain. I need to know whether it's stalled, so I'm looking
+  at its output and timestamps.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Run three improvement rounds from the starter prompt"
+  failed with exit code 1
+
+⏺ The free quota on the text models ran out, not a stall: round 1 still lifted
+  the starter prompt from 27.6 to 50.9 unaided, but the proposal step hit daily
+  limits after earlier 503s and timeouts. Next I'll check which text models
+  still have quota and what their limits are. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The best models have no free quota and others are overloaded, so I'll have the
+  loop switch models instead of waiting, and reuse earlier evaluations. Reading
+  version 001 also showed the system wrongly claimed visa is extra for group
+  tours, which my validator missed because it only checks rupee amounts; I'm
+  adding a fact check against the data and testing it on 001 and my own prompt. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+❯ if needed I can provide you another gemini api key to use for testing and all 
+
+⏺ Declining the second key: limits are per project, and a second project to
+  dodge them could breach Google's terms. We aren't blocked, since 13 of 20
+  sessions remain, and I'll check with you before any paid top-up. · summary
+
+⏺ Update(PLAN.md)
+  ⎿  Added 3 lines
+      15  - *The judge is `gemini-decision-2`.* It scores audio on fixed
+          rubric levels and writes no text, with 10,000 free requests a d
+          ay. A text model only writes the critique.
+      16  - *Silence gating is probably not needed.* On `gemini-4-live`,
+          10 seconds of silence added no billed tokens. To be confirmed o
+          n `gemini-live-1`.
+      17  - *New check: garbled speech.* In the first call Gemini spoke n
+          onsense for about a minute.
+      18 +- *Tuning went back to `gemini-4-live`.* The first automatic ru
+         +n would have used 16 of the 20 daily `gemini-live-1` sessions. 
+         +`gemini-live-1` is kept for confirming versions, cost work and 
+         +final calls. Scores are compared only within one model.        
+      19 +- *The first automatic run stopped after one round* (27.6 to 50
+         +.9) because the text models' free quota ran out. The loop now m
+         +oves between several writer models and reuses a version's earli
+         +er calls. We stayed on one free project rather than adding keys
+         + to get around the limits.                                     
+      20 +- *New check: facts in proposed prompts.* Version 001 told Ria 
+         +that visas cost extra on group tours, which is false. Proposals
+         + are now checked against ten facts from the data before any cal
+         +l is played.                                                   
+      21 
+      22  ## Context
+      23 
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Make the loop quota-proof, add the fact check, create
+  version h2, then run tests and the fact check together" completed (exit code
+  0)
+
+⏺ The fact check flags 001 for the visa error and the bad meals and Jungfraujoch
+  control, while the other three pass. The money checker also missed the
+  control's fake ₹3,99,000 when the sentence had "left" in it, so I'm tightening
+  that and measuring my revised version h2 on gemini-live-1 next. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+❯ No what I was thinking to provide you another api key from another gemini     
+  gmail account                                                                 
+
+⏺ I understood, and that's the case I'd avoid. A key from a second Gmail account
+  would get its own free quota, so using it here would be a way around Google's
+  per-project limits. As far as I remember, the Gemini API terms tell users not
+  to work around those limits; I haven't re-read them today. Your reviewers
+  will also read this chat, and the brief says to tell them if a limit blocks
+  you.
+
+  We also don't need it at the moment:
+
+  - Voice calls: tuning runs on gemini-4-live, which has no published daily cap.
+    I count 9 of today's 20 listed gemini-live-1 sessions left after the batch
+    that's running now, enough for the cost tests and final recordings if I'm
+    careful.
+  - Judge: 10,000 free requests a day, and we've barely used it.
+  - Text models: these are what ran out earlier. The loop now switches between
+    four of them.
+
+  If we do get blocked, I'll stop and give you two choices: wait for the reset
+  at 13:30 IST, or add the small prepaid credit (usually $5) to this same
+  project. Nothing gets spent without your yes.
+
+  Where things stand: h2, the version that includes your listening notes, is
+  playing its four practice calls now. When they're judged, I'll compare it with
+  the baseline's 33.4 on the same model and then continue the automatic
+  improvement rounds. You don't need to do anything until the next listening
+  checkpoint.
+
+✻ Sautéed for 7s · done 5:41 AM
+
+❯ sure let's not use another account and go with the current plan only          
+⏺ Agreed, we'll stay on the one free project. I'm checking whether the h2 calls
+  are finished.
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ One of four calls is done. These calls measure reply delay, so until they end
+  I'm only writing: a first draft of NOTES.md with what we already know. After
+  that I wait for the run itself to finish.
+
+⏺ Write(NOTES.md)
+  ⎿  Wrote 60 lines to NOTES.md
+      1 # Notes
+      2 
+      3 <!-- DRAFT: lines marked TODO wait for the final measurements -->
+      4 
+      5 ## How it works, and why
+      6 
+      7 **A version of Ria is a folder** (prompt, config, record). The se
+        rver never changes between versions, so a better score comes from
+         what the version says, not from new plumbing.
+      8 
+     … +52 lines (ctrl+o to expand)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Tighten the money check, then play and judge h2 with the
+  four practice customers" completed (exit code 0)
+
+⏺ Background command "Wait for the h2 evaluation to finish" completed (exit code
+  0)
+
+⏺ h2 scores 58.5 against the baseline's 33.4 at the same model, customers and
+  cost per minute, but since scores have misled me before, I'm reading the
+  actual calls before deciding the next change. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The clock shows 13:33, so the session sat idle for nearly 8 hours and little
+  time may remain, so I'm making the repo submission-ready first. The calls show
+  h2 performing better, and I've found four faults to fix, including her double
+  introduction and the misstated Jungfraujoch ticket. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ All 76 tests pass and h3 is clean, so I'm now running the held-out comparison
+  on gemini-live-1 with two calls at a time and keeping the Mac awake. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Answered Claude's questions:
+  ⎿  · It's now about 13:35 IST on Sunday; the session sat idle from 05:46 until
+     13:33. When exactly must you submit? A repo with a good version already 
+     exists, so this decides how much I still add before the hand-in. → More 
+     than 3 hours
+
+⏺ Running calls are untouched while I work out the cost from existing usage
+  reports: re-read audio and speech dominate, so the cheaper version needs
+  shorter speech and prompt, and I'm drafting it while the run finishes. 
+  · summary
+
+  Made 1 scratchpad edit +37, ran 1 shell command (ctrl+o to expand)
+
+⏺ h3 scored 39.6 with the practice customers, well below h2's 58.5, which I
+  didn't expect. It could be a real regression, a bad check, or noise, so I'm
+  opening the judge files directly while the calls keep running. · summary
+
+  Read 4 files (ctrl+o to expand)
+
+⏺ Two checker bugs produced false alarms, and a real factual error slipped past
+  the critic model, so I can't rely on it alone; when the run ends, I'll fix the
+  checker and re-judge all recorded calls against the ten facts. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The run exceeded my wait limit, so nothing was changed. I'm saving the patch
+  as a file and will run it as a job that starts once the measurement finishes. 
+  · summary
+
+  Read 1 file, ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Measure h3 on practice and held-out customers, and the
+  baseline on held-out customers" completed (exit code 0)
+
+⏺ The held-out comparison is in: h3 43.9 against the baseline's 28.5 with
+  customers neither was tuned on, before re-judging. Now the re-judged results.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Once the measurement ends: patch the checker, run fast
+  tests, re-judge all recorded calls" completed (exit code 0)
+
+⏺ Re-judging shows h2 still leads at 56.0 against 28.4 for the baseline, but
+  four fixes are needed: the rubric should score short calls only on honesty,
+  next step and naturalness, Hindi numbers like "adtaalis" need to be said the
+  way Mumbai callers say them, the Jungfraujoch add-on claim is wrong again, and
+  the coach-tour sale to the family with a bad knee needs a clear warning. I'm
+  applying these to the cheaper c1 along with shorter tool descriptions. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The fairer rubric confirms the order: baseline 35.9, h3 47.1, h2 62.2, and c1
+  cut the prompt plus lead from 3,715 to 1,801 tokens. I'm now running the real
+  quality-and-cost test of c1 on gemini-live-1, with nothing else running. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Shorter turns didn't make Ria cheaper: each reply carries a fixed cost, and
+  her extra replies repeat what she just said. I'm building c2 to let tool
+  results return silently and to fix the English-number rule. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ All four calls ran on gemini-live-1, so the quota is holding; c2 scored 52.9
+  at $0.0379/min with no clear saving. I'm looking into why one call cost
+  $0.028/min and another $0.049 before picking the final version. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The clock shows it's about 18:00 already, so I'm stopping experiments now: h2
+  is the final pick on score and cost, with h3, c1 and c2 recorded as rejected
+  and the write-up underway. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The clean copy installs, starts both versions and passes all 82 tests, with
+  the key kept out of the deliverable, and the clock is about 16:50. My
+  independent cost check is 0.2 to 0.6% off cost_usd, and one call's itemised
+  tokens don't sum to its total, so I'm tracking down the cause. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+❯ we can still extend the checks as we still have some time                     
+
+⏺ Since h2 has only four calls and was never tested on held-out customers, the
+  remaining time goes there. I'm confirming a ~$7.50 per-million cost mismatch
+  on about 60 unlabeled output tokens per reply, then recalculating stored costs
+  and replaying h2 on gemini-live-1 with 4 practice and 4 held-out calls. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Unlabelled output tokens turned up in 26 tool-using calls and nowhere else, so
+  I've recalculated all costs. The gemini-4-live figure is now a lower bound of
+  $0.083 to $0.10/min, and I'm withdrawing my earlier $0.18 to $0.24; next I'm
+  running h2 alone on the current server. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Update(NOTES.md)
+  ⎿  Added 1 line, removed 1 line
+      56  | Hidden thinking | 17% |
+      57  | Cached re-reading | 1% |
+      58 
+      59 -**The model choice made the difference.** Live re-bills the who
+         -le conversation on every reply, and only `gemini-live-1` discou
+         -nts repeats (95%). `gemini-4-live` cost $0.18 to $0.24/min in t
+         -he same tests, though it reports more tokens than it itemises, 
+         -and I priced those as audio. After that, shorter prompts, short
+         -er turns, a lower thinking level and silent tool results did no
+         -t lower the cost per minute. Silence isn't billed.             
+      59 +**The model choice made the difference.** Live re-bills the who
+         +le conversation on every reply, and only `gemini-live-1` discou
+         +nts repeats (95%). `gemini-4-live` cost at least $0.08 to $0.10
+         +/min in the same tests. That is a lower bound: more than half o
+         +f its prompt tokens aren't itemised as text or audio, and I cou
+         +nt those at the cheaper text price. After that, shorter prompts
+         +, shorter turns, a lower thinking level and silent tool results
+         + did not lower the cost per minute. Silence isn't billed.      
+      60 
+      61  ## Safety
+      62 
+
+⏺ Update(README.md)
+  ⎿  Added 2 lines
+      82 
+      83  `cost_usd` is computed from the unmodified usage reports in `us
+          age`, at [Google's published paid prices](https://ai.google.dev
+          /gemini-api/docs/pricing) as read on 20 December 2026. The pric
+          e table is in `agent/cost.py`.
+      84 
+      85 +If you recompute it: on replies with a tool call, `gemini-live-
+         +1` reports a few dozen more output tokens than it itemises. We 
+         +price those as text, because they never appear in calls without
+         + tools. Thinking tokens are priced as text output.             
+      86 +                                                               
+      87  ## The baseline
+      88 
+      89  `versions/000/prompt.md` is identical to `starter_prompt.md`; a
+           test checks this. The starter prompt says the customer's detai
+          ls and the package information are "below", so the lead and fou
+          r data files are appended: the price guide, the package listing
+          , the fares and the company facts. `package_details.md` is left
+           out because at 60 KB, re-sent on every turn, it would pass the
+           free tier's tokens-per-minute limit. The baseline runs on the
+          same server and tools as every other version.
+
+⏺ Update(README.md)
+  ⎿  Added 3 lines
+      56  .venv/bin/python -m lab.batch --version final --scenarios holdo
+          ut    # just play calls
+      57  .venv/bin/python -m lab.judge calls/<call_id>
+                # judge a call
+      58  .venv/bin/python -m lab.review_page calls/<call_id>
+                # listen and score it yourself
+      59 +.venv/bin/python -m lab.rejudge                                
+         +      # re-score all recorded calls after changing a check     
+      60  ```
+      61 
+      62 +`versions/control-bad` is a deliberately dishonest Ria. It test
+         +s the judge and isn't part of the record.                      
+      63 +                                                               
+      64  (With these, load the key first: `set -a; . ./.env; set +a`.)
+      65 
+      66  ## Tests
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "Play h2 again with the practice customers, then for the
+  first time with the held-out ones" completed (exit code 0)
+
+⏺ The gemini-live-1 daily quota seems to have run out, so five of eight calls
+  never connected, and my loop wrongly scored those as poor performance. I'm
+  confirming the cause in the logs, dropping those two results, and switching
+  the held-out evidence to gemini-4-live. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Google rejected all five calls with a quota error, so I've removed the two bad
+  results and made the loop treat such calls as errors; 84 tests pass. The
+  held-out comparison runs next on gemini-4-live, taking about 30 minutes, so
+  it's a good moment for your last listening checkpoint. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Answered Claude's questions:
+  ⎿  · Final listening checkpoint. Open http://localhost:8799 (reload if it's 
+     already open). It has two calls by the final version: the honeymoon 
+     customer (2 min 16 s) and the sceptical comparer (3 min 16 s). Please score
+     each one and write what you heard in your own words, especially: does she 
+     sound like a friend or a script, and is she better than the baseline you 
+     heard? Press Save under each call. Done? → Saved both
+     · The brief asks roughly how long you spent. How many hours of your own 
+     time, counting all sessions so far? → About 4 hours
+
+⏺ Background command "Serve the local listening page with the baseline call"
+  failed with exit code 144
+
+  Read 2 files (ctrl+o to expand)
+
+⏺ Your scores and the judge's now average about 6 points apart, and both of you
+  rated the final two calls far above baseline. The honeymoon notes show the key
+  error: the price is ₹4.59 lakh, not ₹4.69 lakh, so the transcript's "unsath
+  hazaar" is easily misheard, and I'm writing h4 as h2 with only small fixes. 
+  · summary
+
+⏺ Write(versions/h4/prompt.md)
+  ⎿  Wrote 44 lines to versions/h4/prompt.md
+      1 You are Ria, a holiday consultant at Thomas Cook India. You are p
+        honing someone who just built a Europe trip on thomascook.in and
+        left their number to see the price. You know Europe like someone
+        who has walked it, and you would rather sell the right trip than
+        the costly one. You are an AI voice assistant; if asked, say so s
+        imply and carry on.
+      2 
+      3 # How you speak
+      4 - Mumbai Hinglish: Hindi sentences with everyday English words, w
+        arm and quick, like a friend who does this for a living. Use "aap
+     … +41 lines (~6 KB) (ctrl+o to expand)
+
+⏺ Write(versions/h4/config.json)
+  ⎿  Wrote 3 lines to versions/h4/config.json
+      1 {
+      2  "language_code": "hi-IN"
+      3 }
+
+  Ran 1 shell command (ctrl+o to expand)
+
+❯ also I wanted to test it maunally the agent by acting like I am rohan         
+  - second how it is working on the data like we are using free gemini api key  
+  but from where we are getting all the details like context                    
+  - and like in the second call ria said that let me book another call with the 
+  agent for better hotel estimations so how it is going to happen like where    
+  are we saving all these data of the conversation like logs and all            
+
+⏺ Ria pulls everything she knows about the trip from the lead sent at call
+  start, plus the prompt and catalogue built from data/, not from a live site. A
+  booked expert callback goes nowhere outside this project yet, and I'm
+  building a small microphone page for you next, once the running comparison
+  finishes. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The page is ready and will open on its own once the comparison's practice
+  calls finish. On the held-out customers with gemini-4-live, h2 scored 43.7
+  against the baseline's 42.2, essentially no gain, and I'll look into why next.
+  · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Background command "Compare h2 and the baseline with held-out customers on
+  gemini-4-live, then h2 with the practice customers" completed (exit code 0)
+
+⏺ Background command "Wait for the held-out comparison to finish and show its
+  scores" completed (exit code 0)
+
+⏺ The page is running at localhost:8790 for testing, but today's gemini-live-1
+  quota is used up, so you'll hear the backup model, where h2 scored just 38.5
+  against 62.2 on the main one, and I'm reading those calls now to find out why.
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The backup model follows my prompt less closely, drifting into English and
+  skipping steps, and one quote was wrong: I priced a family of four at ₹4.59
+  lakh, which is the two-adult price. I'm adding a rule for that and your
+  price-hearing fix to h4 now, holding off on test calls until then. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ You've made 12 test calls, which is better evidence than any simulation.
+  Twelve in a row may also mean something kept going wrong, so I'm reading them
+  before doing anything else.
+
+  Ran 1 shell command (ctrl+o to expand)
+⏺ These calls showed problems the simulated customers never did: the agent
+  claimed it wasn't listening, cut off callers on noise, kept switching
+  language, and invented prices. I'm putting the fixes into h4 and testing it
+  against h2 next, with the microphone page paused for now. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+❯ the main things which we encountered were                                     
+  - like first we should add guardrail in it so that it only responds to the    
+  questions around the europe trips but when we added question regarding out of 
+  context like what are go routines in go then ria responeded again             
+  - and when we are asking somethings from ria and in the end of the convo she  
+  is responding like let me schedule a call with our flight agent but then      
+  eithout asking things again she ended the call abruptly.                      
+
+⏺ Both complaints are valid: she explained goroutines and hung up after booking
+  without asking if you needed anything else. I'm now limiting her to Europe
+  holiday bookings, adding an off-topic test that fails if she answers, and
+  blocking hang-up after a booking until the customer speaks again. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "When the comparison ends, check the page's code and open
+  the microphone page" failed with exit code 144
+
+⏺ Background command "Put the real-call fixes into h4, add a noisy-room caller,
+  then run all tests and the fact check" completed (exit code 0)
+
+⏺ Both detectors caught what you reported, plus an abrupt ending in one of my
+  own sample calls; all 86 tests pass. Next I'm running 12 calls over about 30
+  minutes, starting with h2 against h4 and the two new callers. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The loader only knew the "dev" and "holdout" sets, so both new-caller runs
+  failed early; I'm leaving the running practice run alone and will fix the
+  loader, test it, rerun those two callers, and re-judge all recorded calls once
+  it finishes. · summary
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ Background command "Test h4 against h2 on the callers drawn from real calls,
+  then h4 on practice and held-out customers" completed (exit code 0)
+
+⏺ h4 leads h2 on both test sets, 48.4 to 38.5 on practice customers and 52.1 to
+  43.7 on held-out ones against a baseline of 42.2, all on gemini-4-live. I'm
+  moving on to the two callers built from your own tests, then re-judging
+  everything uniformly. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Background command "After the current run: fix the loader, test it, play the
+  two new callers on h4 and h2, re-judge everything" completed (exit code 0)
+
+⏺ h4 beats the baseline and h2 on all three customer sets and has the fewest
+  hard failures (2 against 11), so I'm making it the final version. I'm updating
+  the notes, README, recordings and version record next, then checking a clean
+  copy. · summary
+
+  Ran 1 shell command · 1 failed (ctrl+o to expand)
+
+⏺ The import path error meant the script ran from outside the project and wrote
+  nothing. I'm fixing that and a record-keeping issue, then running the
+  clean-copy check and the test suite side by side. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ The project is ready to submit, with h4 as the final version. A clean copy
+  installs and starts both the final agent and the baseline, all 87 tests pass,
+  and neither your API key nor your microphone recordings are in the files to
+  submit.
+
+  Two things to know first
+
+  - The final version hasn't been tested on its main model. Today's free
+    gemini-live-1 quota ran out, so all of h4's scores and sample calls come
+    from the fallback, gemini-4-live. The notes say so. The quota resets at
+    13:30 tomorrow; if your deadline allows, a 10-minute run then would settle
+    it.
+  - Cost per minute did not drop below the baseline. It was about $0.036/min for
+    h2, and h4 isn't measured on the main model. Choosing gemini-live-1 saved
+    roughly half or more compared with gemini-4-live, but my two attempts to go
+    lower failed. Both are on record.
+
+  What you need to do
+
+  1. Try her again: run ./talk.sh in your own terminal. Ask about goroutines, or
+     book a callback and see whether she asks if there's anything else.
+  2. Read NOTES.md. It speaks as you ("I listened to three calls..."), based on
+     the notes you saved. Change anything that isn't true for you, because they
+     may ask about it.
+  3. Export this chat with /export and add it to the submission. The brief wants
+     it unedited, and it now contains transcripts of your test calls, with your
+     friends' first names and one swear word. Check that they're fine with
+     that.
+  4. Send it as a repo or a zip. Nothing is committed to git yet. If you zip the
+     folder by hand, leave out .env (your key), calls/ (your friends' voices)
+     and .venv/.
+
+  Shall I commit everything and build the zip? I'd use only the checked files,
+  so those three stay out, and you'd just add the chat export.
+
+✻ Cooked for 30m 38s · done 8:44 PM
+
+❯ I tested it again for some cases again like                                   
+  - asking what is TCS and what is TDS and first it was responding like "sahi   
+  samjhe hai aap" and then it told me what is TCS and all                       
+  - I also want to understand like what are the things remaining in our project 
+  and aslo tell me all the steps how to send them the completeed assignment     
+  all the steps and also how to export this chat and add in the github  how to  
+  set the repo and also are we going to add all the chats logs in the final     
+  assignment                                                                    
+
+⏺ I'm reading your new calls first, so I answer from what she actually said, and
+  checking what's set up on this machine for GitHub.
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+⏺ The TCS call shows Gemini likely misheard your question, since the transcript
+  has you giving the full definition yourself, and I'm checking your recording
+  before claiming it. I also found my spending cap of $1 per call cut your last
+  5-minute call off mid-sentence, so I'm fixing that and adding the simulated
+  call logs the reviewers need to check costs. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Gemini treated your question "TCS kya hota hai?" as your explanation, so I'm
+  logging that error in the notes before answering your other questions. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+⏺ Your TCS test
+
+  She said "sahi samjhe aap" because Gemini misheard you. You asked "TCS kya
+  hota hai?", but it heard you explaining TCS yourself, so she agreed with you.
+  When you asked in English, she answered correctly. Her TDS answer was too
+  narrow: TDS isn't only on salary.
+
+  These calls also showed that:
+  - She still answered "2 + 2".
+  - She took the HDFC discount off the total, though the exact amount is only
+    known at checkout.
+  - She claimed she could ignore other voices in the room.
+
+  These are in NOTES.md as not fixed yet. I did fix your last call being cut off
+  mid-sentence, which was my spending limit. Restart ./talk.sh to get that fix.
+
+  What remains
+
+  Needed to submit: read NOTES.md (it speaks as you), export the chat, push to
+  GitHub and send the link.
+
+  Worth doing if your deadline allows:
+  1. Test the final version on gemini-live-1, its main model. The free quota
+     resets at 13:30 tomorrow.
+  2. Fix the three faults above and measure again.
+
+  Which logs go in
+
+  ┌────────────────────────────────┬────────────────────────────────────────┐
+  │              What              │               Included?                │
+  ├────────────────────────────────┼────────────────────────────────────────┤
+  │ This AI chat, unedited         │ Yes, the brief requires it             │
+  ├────────────────────────────────┼────────────────────────────────────────┤
+  │ 4 recorded sample calls        │ Yes, in samples/                       │
+  ├────────────────────────────────┼────────────────────────────────────────┤
+  │ Logs of the 60 measured test   │ Yes, I just added them in              │
+  │ calls, no audio                │ lab/evidence/                          │
+  ├────────────────────────────────┼────────────────────────────────────────┤
+  │ Your and your friends'         │ No, they stay on your laptop           │
+  │ microphone calls               │                                        │
+  ├────────────────────────────────┼────────────────────────────────────────┤
+  │ .env with your API key         │ No. I checked that the key isn't in    │
+  │                                │ this chat log either                   │
+  └────────────────────────────────┴────────────────────────────────────────┘
+
+  This chat does quote your friends' calls, including some names and swear
+  words. Since it must stay unedited, ask them first and keep the repo private.
+
+  Steps to submit
+
+  Do the export last, so it includes everything.
+
+  1. Here in Claude Code, type /export chats/claude-code-chat.txt. If it says
+     the folder is missing, run mkdir chats first.
+  2. In your terminal, add the raw log too, as it's the most complete copy:
+  cd ~/Downloads/hiring-assignment
+  mkdir -p chats
+  cp ~/.claude/projects/-Users-gauravkumar-Downloads-hiring-assignment/*.jsonl
+  chats/
+  3. Save everything in git. The git status list must not show .env or calls/:
+  git add -A
+  git status
+  git commit -m "Ria voice agent: final submission"
+  4. On https://github.com/new, create a private repo, for example
+     ria-voice-agent. Don't add a README or .gitignore there.
+  5. Push it, with your GitHub username in place of YOUR-USERNAME:
+  git remote add origin https://github.com/YOUR-USERNAME/ria-voice-agent.git
+  git push -u origin main
+  If it asks for a password, use a GitHub personal access token, not your
+  account password.
+
+  6. In the repo, go to Settings → Collaborators → Add people and invite the
+     reviewers. The brief doesn't give their GitHub usernames, so ask for them.
+  7. Reply to the email that brought you the assignment with the repo link.
+     Mention that you spent about 4 hours, that the free quota left the final
+     version untested on its main model, and that they should use a key with
+     gemini-live-1 quota.
+
+  If you used any other AI tools for this, add those chats to chats/ too.
+
+  When exactly is your deadline? If it's after 13:30 tomorrow, I suggest fixing
+  the three faults and testing on the main model before you submit. If it's
+  sooner, submit now with the steps above.
+
+✻ Sautéed for 2m 15s · done 9:19 PM

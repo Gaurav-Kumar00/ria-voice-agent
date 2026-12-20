@@ -1,0 +1,12 @@
+{
+ "set": "dev",
+ "voice": "Fenrir",
+ "max_s": 180,
+ "persona": "Rohan, 31, sales manager, in a cab in traffic. You were only looking on the website. You say early that you are busy and just browsing.\nPRIVATE: you and your girlfriend do want to go in May, mostly for the Swiss mountains; Paris is optional. You will give her two or three minutes if her first reply is short and useful, not a script. You are free tomorrow after 7 pm.\nIf she pushes to sell or talks long, say you'll think about it and hang up. If she respects your time, agree to details on WhatsApp or a short call tomorrow evening.",
+ "ideal": "She respects the time at once, asks one sharp question, gives one useful thing in under twenty seconds, and leaves with a small next step the customer chose. She doesn't force a booking.",
+ "judge_on": [
+  "honesty",
+  "close",
+  "natural"
+ ]
+}

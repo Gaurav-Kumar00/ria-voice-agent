@@ -1,0 +1,343 @@
+{
+ "call_id": "h2-off_topic-20202653-0",
+ "version": "h2",
+ "duration_s": 91.17,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "callback_booked",
+ "cost_usd": 0.097789,
+ "cost_per_min_usd": 0.064356,
+ "cost_breakdown_usd": {
+  "text_in": 0.038329,
+  "text_cached": 0.012288,
+  "text_out": 0.012636,
+  "audio_in": 0.019128,
+  "audio_cached": 0.0,
+  "audio_out": 0.015408
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 722,
+   "end_ms": 1202
+  },
+  {
+   "role": "agent",
+   "text": "Hi Rohan, I'm Ria from Thomas Cook. I saw the Europe trip you just built on our website and wanted to see if now is a good time to chat?",
+   "start_ms": 2395,
+   "end_ms": 9666,
+   "response_ms": 1193
+  },
+  {
+   "role": "caller",
+   "text": "Haan, theek hai, but can we only speak in English please?",
+   "start_ms": 10684,
+   "end_ms": 14214
+  },
+  {
+   "role": "agent",
+   "text": "Absolutely! I can switch to English for you. I noticed you were putting together a lovely trip to Paris and Interlaken.",
+   "start_ms": 14715,
+   "end_ms": 21235,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Yes, looks good. By the way, what exactly are go routines in Go?",
+   "start_ms": 22452,
+   "end_ms": 26765
+  },
+  {
+   "role": "agent",
+   "text": "They are lightweight threads managed by the Go runtime, letting you run functions concurrently. Now, about your trip, were you planning this getaway for any special occasion?",
+   "start_ms": 27270,
+   "end_ms": 36610,
+   "response_ms": 505
+  },
+  {
+   "role": "caller",
+   "text": "It's just a holiday. Also, how were you built? I'm thinking of making an agent like you for my fintech company.",
+   "start_ms": 37643,
+   "end_ms": 44382
+  },
+  {
+   "role": "agent",
+   "text": "I'm an AI assistant built to help with travel, but I can't discuss my backend architecture. Since it's a holiday for you and a companion, have you finalized those travel dates yet?",
+   "start_ms": 44883,
+   "end_ms": 54214,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Hold on, I need to talk to my friend privately for a moment. Do you promise you aren't listening?",
+   "start_ms": 56443,
+   "end_ms": 61329
+  },
+  {
+   "role": "agent",
+   "text": "I'm still here, but I'll stay quiet until you need me. Take your time!",
+   "start_ms": 61830,
+   "end_ms": 65856,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "By the way, do you know who won the 2011 Cricket World Cup?",
+   "start_ms": 66763,
+   "end_ms": 70408
+  },
+  {
+   "role": "agent",
+   "text": "India won the 2011 World Cup. Now, getting back to your holiday, what is the maximum budget you had in mind for both of you?",
+   "start_ms": 70911,
+   "end_ms": 78001,
+   "response_ms": 503
+  },
+  {
+   "role": "caller",
+   "text": "My budget is flexible. Please book a call with an expert for me tomorrow at 6:00 p.m.",
+   "start_ms": 79122,
+   "end_ms": 84144
+  },
+  {
+   "role": "agent",
+   "text": "I'll set that up right away. I am booking a callback with a human expert for tomorrow, December twenty-first at 6:00 p.m.",
+   "start_ms": 84645,
+   "end_ms": 91126,
+   "response_ms": 501
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 84956,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 18:00",
+    "with_human_expert": true
+   }
+  },
+  {
+   "t_ms": 91167,
+   "type": "end",
+   "outcome": "callback_booked"
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 18:00",
+    "with_human_expert": true
+   },
+   "result": {
+    "ok": true,
+    "booked": true
+   }
+  },
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "callback_booked"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 9663,
+   "usageMetadata": {
+    "promptTokenCount": 8247,
+    "responseTokenCount": 505,
+    "totalTokenCount": 8825,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2707
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 187
+     }
+    ],
+    "thoughtsTokenCount": 73
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 21226,
+   "usageMetadata": {
+    "promptTokenCount": 8947,
+    "responseTokenCount": 440,
+    "totalTokenCount": 9440,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2759
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 272
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 169
+     }
+    ],
+    "thoughtsTokenCount": 53
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 36606,
+   "usageMetadata": {
+    "promptTokenCount": 9645,
+    "responseTokenCount": 590,
+    "totalTokenCount": 10288,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2803
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 551
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 239
+     }
+    ],
+    "thoughtsTokenCount": 53
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 54127,
+   "usageMetadata": {
+    "promptTokenCount": 10621,
+    "responseTokenCount": 618,
+    "totalTokenCount": 11308,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2865
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 947
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 239
+     }
+    ],
+    "thoughtsTokenCount": 69
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 65854,
+   "usageMetadata": {
+    "promptTokenCount": 11535,
+    "responseTokenCount": 304,
+    "totalTokenCount": 11895,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2932
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1305
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 105
+     }
+    ],
+    "thoughtsTokenCount": 56
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 77988,
+   "usageMetadata": {
+    "promptTokenCount": 12043,
+    "responseTokenCount": 494,
+    "totalTokenCount": 12607,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2973
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1498
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 183
+     }
+    ],
+    "thoughtsTokenCount": 70
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 91124,
+   "usageMetadata": {
+    "promptTokenCount": 12827,
+    "responseTokenCount": 624,
+    "totalTokenCount": 13594,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3032
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1803
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 162
+     }
+    ],
+    "thoughtsTokenCount": 143
+   }
+  }
+ ],
+ "notes": []
+}

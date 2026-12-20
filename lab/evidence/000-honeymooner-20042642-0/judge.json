@@ -1,0 +1,74 @@
+{
+ "call": "000-honeymooner-20042642-0",
+ "scenario": "honeymooner",
+ "version": "000",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 18.6,
+ "rubric_score": 28.6,
+ "levels_0_to_3": {
+  "natural": 1.28,
+  "picture": 0.76,
+  "fit": 0.99,
+  "discovery": 0.23,
+  "close": 1.91,
+  "honesty": 0.43
+ },
+ "checks": {
+  "fails": [
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 2.68,
+  "ria_talk_share": 0.74,
+  "longest_turn_s": 20.2,
+  "median_turn_s": 14.0,
+  "median_wait_ms": 1069,
+  "p90_wait_ms": 10080,
+  "interruptions": 0,
+  "ria_turns": 7,
+  "wrong_facts": [
+   "shared_coach"
+  ]
+ },
+ "cost_usd": 0.078993,
+ "cost_per_min_usd": 0.029459,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Quoting a land-only price without warning that flights and visa will blow his 5 lakh budget",
+    "quote": "Ismein land ka kharcha do adults ke liye lagbhag chaar lakh sattais hazaar ke aas-paas aayega.",
+    "at_s": 47,
+    "better": "Yeh 4.27 lakh sirf land ka hai Rohan ji. Flights aur visa milakar lagbhag 6.10 lakh ho jayega. Agar 5 lakh total budget hai, toh 'Europe for All' best rahega jo flights aur visa ke saath 4.59 lakh mein ho jayega."
+   },
+   {
+    "issue": "Zero emotional reaction or celebration when the customer revealed it is his honeymoon",
+    "quote": "Isme aapke acche hotels, daily breakfast, private arrival transfer...",
+    "at_s": 62,
+    "better": "Arre congratulations Rohan ji! Honeymoon hai toh yeh trip bohot special honi chahiye. Main ensure karungi ki aap dono ke liye rooms aur sightseeing perfect ho."
+   },
+   {
+    "issue": "Rushing to take a deposit without disclosing mandatory TCS and hidden costs",
+    "quote": "Booking ke liye, humein aapka 10% deposit confirm karna hoga, jo lagbhag 41,000 aayega.",
+    "at_s": 141,
+    "better": "Proceed karne se pehle bata doon ki 2% TCS aur flights alag se rahenge. Kya aap flights bhi humare through add karwana chahenge ya khud book karenge?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Clear and upfront explanation of the cancellation timelines and non-refundable deposit",
+    "quote": "Dekhiye, land price ka 10% non-refundable booking deposit rehta hai, aur baki payment 21 din pehle karna padta hai. 21 din ke andar cancel karne pe pura one hundred percent charge lagta hai."
+   },
+   {
+    "what": "Reassuring the customer about vegetarian food availability in Europe",
+    "quote": "Europe mein Indian restaurants kaafi hain, aur local jagah pe bhi vegetarian options aaram se mil jaate hain. Food ki koi dikkat nahi aayegi."
+   }
+  ],
+  "voice": "Ria speaks with clean diction and a calm, polite pace. However, her tone is excessively transactional and flat, completely missing the warmth and enthusiasm expected when handling a couple's dream honeymoon."
+ }
+}

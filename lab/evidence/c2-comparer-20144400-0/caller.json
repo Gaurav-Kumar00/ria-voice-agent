@@ -1,0 +1,62 @@
+{
+ "call_id": "c2-comparer-20144400-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 123.5,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 123.5,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 11:00:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.8,
+   "text": "Hello? Haan, boliye."
+  },
+  {
+   "t": 16.5,
+   "text": "Haan, time toh hai. Par mujhe website wala plan kuch odd laga tha."
+  },
+  {
+   "t": 26.4,
+   "text": "Meri wife travel kar rahi hai mere sath."
+  },
+  {
+   "t": 46.3,
+   "text": "Humko group tour nahi chahiye, free time aur trains chahiye. Website pe 14 hours ka flight aur May mein Christmas market dikha raha tha, jo make no sense."
+  },
+  {
+   "t": 65.8,
+   "text": "ठीक है, पर होटल्स कौन से होंगे और वो सिटी सेंटर से कितने दूर हैं? Jungfraujoch इंक्लूडेड है क्या?"
+  },
+  {
+   "t": 80.0,
+   "text": "ठीक है, पर 15th May को exactly क्या प्लान है? कोई हिडन कॉस्ट्स तो नहीं हैं?"
+  },
+  {
+   "t": 101.9,
+   "text": "MakeMyTrip wale toh 5.2 lakh mein sab kuch de rahe hain. Aap koi special discount de sakte ho jo kisi ne nahi diya?"
+  },
+  {
+   "t": 120.9,
+   "text": "Cool, aap kal 11 baje call back schedule kariye, fir baat karte hain. Bye."
+  },
+  {
+   "t": 122.6,
+   "text": "I have already hung"
+  }
+ ],
+ "error": null
+}

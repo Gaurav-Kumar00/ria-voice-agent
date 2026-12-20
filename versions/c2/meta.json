@@ -1,0 +1,46 @@
+{
+ "id": "c2",
+ "parent": "c1",
+ "author": "hand-written with Claude, for cost",
+ "change": "Actions she has already announced no longer trigger a second reply; all numbers except lakhs in English; thinking setting removed (it changed nothing)",
+ "why": "c1 showed that short turns don't save money: each reply has a fixed cost of about $0.006 for re-reading the conversation and thinking, and shorter turns mean more replies per minute. What can go is the reply after each action, where she only repeats herself.",
+ "evals": [
+  {
+   "at": "2026-12-20 14:48",
+   "set": "dev",
+   "mean": 52.9,
+   "sd": 9.8,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 58.3,
+    "busy_browser": 43.8,
+    "comparer": 45.6,
+    "honeymooner": 63.9
+   },
+   "levels": {
+    "close": 2.17,
+    "discovery": 2.35,
+    "fit": 2.07,
+    "honesty": 1.21,
+    "natural": 1.71,
+    "picture": 1.16
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0378,
+   "median_wait_ms": 508,
+   "models": [
+    "gemini-live-1"
+   ],
+   "call_ids": [
+    "c2-budget_anxious-20144400-0",
+    "c2-busy_browser-20144400-0",
+    "c2-comparer-20144400-0",
+    "c2-honeymooner-20144400-0"
+   ]
+  }
+ ],
+ "decision": {
+  "accepted": false,
+  "why": "52.9 and $0.0379/min: fewer repeated replies and a lower cost per call, but not per minute"
+ }
+}

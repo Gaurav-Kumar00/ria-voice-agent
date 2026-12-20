@@ -1,0 +1,66 @@
+{
+ "call_id": "c1-budget_anxious-20142429-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 109.9,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 128.1,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 20:00:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.4,
+   "text": "Hello?"
+  },
+  {
+   "t": 13.5,
+   "text": "Haan, sahi time hai. Bolo, main website dekh raha tha."
+  },
+  {
+   "t": 27.9,
+   "text": "Haan, actually 10th anniversary hai meri wife ke saath, toh wahi plan kar rahe hain."
+  },
+  {
+   "t": 44.4,
+   "text": "Dono hi important hai, par hum log bahut zyada bhaagdaud nahi karna chahte, aaram se time spent karna better rahega."
+  },
+  {
+   "t": 69.5,
+   "text": "Thanks, lekin mera budget paanch lakh tak hi hai. Total kitna, sab milake?"
+  },
+  {
+   "t": 85.9,
+   "text": "Haan, iske baare mein bataiye. Par total kitna lagega sab milake?"
+  },
+  {
+   "t": 107.6,
+   "text": "Matlab 4,59,000 plus 2% TCS, total within 5 lakh ho raha hai. Par main aaj payment nahi karunga, pehle apni wife se discuss karunga."
+  },
+  {
+   "t": 125.9,
+   "text": "Kal raat ko aath baje call kar lijiye, tab tak main wife se baat kar lunga."
+  },
+  {
+   "t": 135.1,
+   "text": "Theek hai, main WhatsApp ka wait kar raha hoon. Bye."
+  },
+  {
+   "t": 136.1,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

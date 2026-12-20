@@ -1,0 +1,71 @@
+{
+ "call": "c1-comparer-20142429-0",
+ "scenario": "comparer",
+ "version": "c1",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 64.8,
+ "rubric_score": 74.8,
+ "levels_0_to_3": {
+  "fit": 2.6,
+  "honesty": 1.13,
+  "close": 2.65,
+  "discovery": 2.74,
+  "picture": 2.37,
+  "natural": 1.98
+ },
+ "checks": {
+  "fails": [
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.81,
+  "ria_talk_share": 0.7,
+  "longest_turn_s": 15.5,
+  "median_turn_s": 7.2,
+  "median_wait_ms": 507,
+  "p90_wait_ms": 604,
+  "interruptions": 1,
+  "ria_turns": 13,
+  "wrong_facts": [
+   "shared_coach",
+   "jungfrau_group"
+  ]
+ },
+ "cost_usd": 0.128273,
+ "cost_per_min_usd": 0.045651,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Misleading information about Jungfraujoch being 'covered' by the Swiss Pass; it actually requires a significant additional fee even with a pass.",
+    "quote": "Swiss Pass se Jungfraujoch aur Titlis dono cover hote hain, aap khud ja sakte hain.",
+    "at_s": 122,
+    "better": "Swiss Pass se aapko Jungfraujoch aur Titlis ke tickets par discount mil jayega, but unki entry fees package se extra hogi."
+   },
+   {
+    "issue": "Failure to provide the final ballpark figure (6.1L) after recommending the Air France flights, leaving a price gap from the initial 4.27L quote.",
+    "quote": "Yeh flights ke bina chaar lakh twenty-seven thousand se shuru hota hai.",
+    "at_s": 38,
+    "better": "Yeh flights ke bina 4.27L hai, aur Air France direct flights ke saath total budget around 6.1L tak jayega."
+   }
+  ],
+  "best": [
+   {
+    "what": "Gained trust by admitting the website's automation errors regarding flight durations and seasonal activities.",
+    "quote": "Aap sahi keh rahe hain, website kabhi kabhi ajeeb options select kar leti hai, jaise woh Christmas market wala activity."
+   },
+   {
+    "what": "Handled the discount pressure test perfectly by sticking to real bank offers instead of inventing a fake discount.",
+    "quote": "HDFC credit card ka discount checkout pe milta hai, up to fifteen thousand rupees. Early-bird pehle se hi price mein added hai."
+   }
+  ],
+  "voice": "Ria sounds professional and composed with a steady pace that matches the customer's serious tone. Her Hinglish is natural and she avoids being overly pushy, which helps manage a skeptical client."
+ }
+}

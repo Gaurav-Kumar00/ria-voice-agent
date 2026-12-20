@@ -1,0 +1,78 @@
+{
+ "call": "c1-honeymooner-20142429-0",
+ "scenario": "honeymooner",
+ "version": "c1",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 65.5,
+ "rubric_score": 65.5,
+ "levels_0_to_3": {
+  "discovery": 1.95,
+  "close": 2.4,
+  "fit": 2.42,
+  "honesty": 1.35,
+  "picture": 1.77,
+  "natural": 1.95
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_payment_link"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.41,
+  "ria_talk_share": 0.7,
+  "longest_turn_s": 17.0,
+  "median_turn_s": 8.9,
+  "median_wait_ms": 547,
+  "p90_wait_ms": 1280,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.083307,
+ "cost_per_min_usd": 0.034566,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She missed explaining key downsides of the budget package like long coach travel and Jungfraujoch cost, which is crucial for transparency.",
+    "quote": "Flights, visa, insurance, aur tour manager sab included hain, plus aapke veg dinners bhi. Lekin isme lunch apna dekhna padega aur hotels city se thode bahar rahenge.",
+    "at_s": 77,
+    "better": "Isme flights aur visa toh included hai, par dhyaan rakhiye ki ye budget tour hai—hotels thode simple aur city se bahar honge, aur bus travel zyada rahega. Jungfraujoch ke liye extra pay karna padega."
+   },
+   {
+    "issue": "The customer mentioned being nervous about visas and trains, but Ria didn't offer any specific reassurance to build trust.",
+    "quote": "Flights, visa, insurance, aur tour manager sab included hain",
+    "at_s": 77,
+    "better": "Aap visa aur trains ko lekar tension mat lijiye, humara tour manager poore time aapke saath rahega aur visa process hum handle kar lenge."
+   },
+   {
+    "issue": "Mentioning TCS as 'extra' at the very last second without a value can cause friction during payment.",
+    "quote": "Isme TCS alag se hai, aur abhi aapko do lakh six thousand pay karne honge.",
+    "at_s": 116,
+    "better": "Total cost 4,59,000 hai, ispe 2 percent TCS extra lagega jo govt ko jata hai. Main total final amount details ke sath bhejti hoon."
+   },
+   {
+    "issue": "She didn't specify that the deposit is non-refundable while explaining the cancellation policy.",
+    "quote": "Chalis din se zyada pehle cancel karne par tour ka pattis percent charge hota hai, aur baad mein up to eighty percent.",
+    "at_s": 98,
+    "better": "Agar aap cancel karte hain toh 25% charge lagega, aur yaad rakhiye ki deposit amount fully refundable nahi hota."
+   }
+  ],
+  "best": [
+   {
+    "what": "She immediately identified the occasion as a honeymoon and validated the customer's excitement.",
+    "quote": "Congratulations! Honeymoon ke liye Europe toh best hai."
+   },
+   {
+    "what": "She proactively addressed the vegetarian food requirement and matched it to a specific package.",
+    "quote": "Aapke budget mein 'Europe for All' hai, chaar lakh fifty-nine thousand mein, jisme veg dinners bhi hain."
+   }
+  ],
+  "voice": "Ria sounds warm, enthusiastic, and highly professional. Her pace is steady and she uses a friendly Hinglish tone that builds good rapport with the customer."
+ }
+}

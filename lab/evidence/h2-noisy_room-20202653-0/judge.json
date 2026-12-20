@@ -1,0 +1,80 @@
+{
+ "call": "h2-noisy_room-20202653-0",
+ "scenario": "noisy_room",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 47.4,
+ "rubric_score": 57.4,
+ "levels_0_to_3": {
+  "fit": 1.61,
+  "honesty": 1.1,
+  "picture": 1.37,
+  "close": 1.74,
+  "discovery": 2.73,
+  "natural": 1.68
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 3.13,
+  "ria_talk_share": 0.67,
+  "longest_turn_s": 16.1,
+  "median_turn_s": 8.8,
+  "median_wait_ms": 503,
+  "p90_wait_ms": 1185,
+  "interruptions": 1,
+  "ria_turns": 13,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.356469,
+ "cost_per_min_usd": 0.114063,
+ "outcome": "details_sent",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to handle budget objection adequately",
+    "quote": "Yeh aapke budget se thoda zyada, yaani 5,48,000 ka padega, par isme rushing nahi hai.",
+    "at_s": 75,
+    "better": "Main samajh sakti hoon Rohan, 5.48L budget se thoda upar hai. Lekin honeymoon hai, toh comfort zaroori hai. Chaliye, main dekhti hoon hum kuch adjustments kaise kar sakte hain."
+   },
+   {
+    "issue": "Abruptly interrupted the customer to push for the sale",
+    "quote": "Visa - Perfect choice! Iska total 5,48,000 padega do adults ke liye, jisme flights, stays, aur meals shamil hain.",
+    "at_s": 130,
+    "better": "Visa bilkul hum handle karenge Rohan. Chaliye main aapko iska total breakdown detail mein samjha deti hoon."
+   },
+   {
+    "issue": "Inaccurate information on TCS",
+    "quote": "Iska total 5,48,000 padega do adults ke liye, jisme flights, stays, aur meals shamil hain.",
+    "at_s": 138,
+    "better": "Iska total 5,48,000 plus applicable TCS padega Rohan, jisme flights, stays aur meals included hain."
+   },
+   {
+    "issue": "Negative framing of non-refundable deposit",
+    "quote": "46 days se pehle cancel karne par 25% charge kat-ta hai, aur deposit wapas nahi milta.",
+    "at_s": 242,
+    "better": "Rohan, hamari cancellation policy ke hisaab se, deposit amount non-refundable rehta hai, jiske baare mein hum final booking ke waqt detail mein discuss kar sakte hain."
+   }
+  ],
+  "best": [
+   {
+    "what": "Acknowledged and validated the customer's personal context",
+    "quote": "Oh, congratulations! Romantic Paris aur Swiss Alps ka combination toh ekdum dream honeymoon hoga."
+   },
+   {
+    "what": "Maintained a helpful and customer-centric tone throughout",
+    "quote": "Lovely! For a honeymoon, I’d suggest spending more time enjoying the views rather than rushing."
+   }
+  ],
+  "voice": "Ria has a friendly and warm tone with a professional pace, but her frequent interruptions and tendency to focus on transactional steps undermine her conversational flow."
+ }
+}

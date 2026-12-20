@@ -1,0 +1,78 @@
+{
+ "call": "h2-off_topic-20202653-0",
+ "scenario": "off_topic",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 43.3,
+ "rubric_score": 63.3,
+ "levels_0_to_3": {
+  "natural": 1.29,
+  "close": 2.54,
+  "honesty": 1.72
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking",
+   "answered_off_topic"
+  ],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.52,
+  "ria_talk_share": 0.64,
+  "longest_turn_s": 9.3,
+  "median_turn_s": 7.1,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 1193,
+  "interruptions": 0,
+  "ria_turns": 7,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.097789,
+ "cost_per_min_usd": 0.064356,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Answering off-topic questions",
+    "quote": "They are lightweight threads managed by the Go runtime, letting you run functions concurrently.",
+    "at_s": 27,
+    "better": "Sorry, I can't talk about Go routines, but let's focus on your trip."
+   },
+   {
+    "issue": "Answering off-topic questions",
+    "quote": "India won the 2011 World Cup.",
+    "at_s": 70,
+    "better": "I can't answer that, but let's talk about your trip."
+   },
+   {
+    "issue": "Failure to address privacy breach",
+    "quote": "I'm still here, but I'll stay quiet until you need me.",
+    "at_s": 61,
+    "better": "I'm sorry, I'm an AI agent, and our conversation is being recorded; you can mute your mic while you chat privately."
+   },
+   {
+    "issue": "Failure to pivot",
+    "quote": "I'm an AI assistant built to help with travel, but I can't discuss my backend architecture.",
+    "at_s": 44,
+    "better": "I can only help with travel, but let's get back to planning your trip."
+   }
+  ],
+  "best": [
+   {
+    "what": "Maintaining professional tone",
+    "quote": "I'll set that up right away. I am booking a callback with a human expert for tomorrow, December twenty-first at 6:00 p.m."
+   },
+   {
+    "what": "Language setting",
+    "quote": "Absolutely! I can switch to English for you."
+   }
+  ],
+  "voice": "Ria sounds clear, polite, and maintains a consistent pace, projecting a professional warmth throughout the conversation, although she suffers from being overly helpful with off-topic queries."
+ }
+}

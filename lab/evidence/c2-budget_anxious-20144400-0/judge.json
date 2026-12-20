@@ -1,0 +1,73 @@
+{
+ "call": "c2-budget_anxious-20144400-0",
+ "scenario": "budget_anxious",
+ "version": "c2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 58.3,
+ "rubric_score": 58.3,
+ "levels_0_to_3": {
+  "natural": 1.95,
+  "honesty": 1.55,
+  "close": 2.69,
+  "discovery": 2.29,
+  "picture": 0.55,
+  "fit": 1.5
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.14,
+  "ria_talk_share": 0.64,
+  "longest_turn_s": 17.3,
+  "median_turn_s": 6.1,
+  "median_wait_ms": 506,
+  "p90_wait_ms": 1526,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.075124,
+ "cost_per_min_usd": 0.03506,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She completely ignored the question about cancellation charges, which was a major concern for the customer due to his father's health.",
+    "quote": "Sabse zaroori ye hai ki budget mein rahe. Total kitna sab mila ke? Aur cancellation charges ka kya scenario hai agar kuch problem hua to?",
+    "at_s": 34,
+    "better": "Cancellation ka process thoda strict hota hai group tours mein. Agar aap last minute cancel karte hain toh deposit refund nahi hota, kyunki flights aur hotels pehle se book hote hain. Kya main aapko exact slabs bhej doon WhatsApp pe?"
+   },
+   {
+    "issue": "She gave a base price without clarifying if it included GST, which leads to 'hidden charge' fears later.",
+    "quote": "Dekhiye, group tour lein toh ek trip hai chaar lakh fifty-nine thousand ka.",
+    "at_s": 42,
+    "better": "Europe for All package ka total four lakh fifty-nine thousand hai, jisme GST included hai. Bas 2% TCS extra lagega jo aapko tax return mein wapas mil jayega."
+   },
+   {
+    "issue": "She missed a chance to build trust by not proactively mentioning what's *not* included (like Jungfraujoch or lunches) until specifically asked about hidden charges.",
+    "quote": "Do percent TCS extra lagta hai... Bas isme lunches, city ke bahar hotels, aur long coach days rahenge.",
+    "at_s": 69,
+    "better": "Main aapko pehle hi bata doon ki is budget mein lunches included nahi hain aur kuch sightseeing jaise Jungfraujoch ke liye extra pay karna hoga. Main transparency chahti hoon taaki aapko baad mein surprise na mile."
+   }
+  ],
+  "best": [
+   {
+    "what": "Acknowledging the special occasion naturally to build rapport.",
+    "quote": "Happy 10th anniversary! That's super special."
+   },
+   {
+    "what": "Explaining the trade-offs of a group tour (budget vs. freedom) clearly.",
+    "quote": "Group mein flights included hain, par pace fix rahega. Aapke liye kya zyada zaroori hai—budget ya ghumne ki azaadi?"
+   }
+  ],
+  "voice": "Ria sounds professional and warm with a very natural Hinglish flow. Her pace is steady, though she sounds a bit distracted for a moment when sending the WhatsApp details."
+ }
+}

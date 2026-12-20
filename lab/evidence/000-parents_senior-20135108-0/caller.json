@@ -1,0 +1,47 @@
+{
+ "call_id": "000-parents_senior-20135108-0",
+ "scenario": "parents_senior",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 105.7,
+   "name": "request_callback",
+   "args": {
+    "when": "now",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.2,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 15.1,
+   "text": "Haan, maine check kiya tha trip builder."
+  },
+  {
+   "t": 33.3,
+   "text": "Haan, but suniye, main apne husband aur in-laws ke saath ja rahi hoon."
+  },
+  {
+   "t": 56.3,
+   "text": "In-laws bhi hain toh kaafi dhyan rakhna padega. Unki age 67 aur 71 hai, aur unki ghutno mein problem hai."
+  },
+  {
+   "t": 77.0,
+   "text": "Haan, aur unhe sirf Jain food milna chahiye, purevegetarian."
+  },
+  {
+   "t": 103.4,
+   "text": "Price toh theek hai, but main chahti hoon ki aap ek expert se baat karayein jo parents ke comfort ko samajh kar itinerary plan kar sakein."
+  },
+  {
+   "t": 124.1,
+   "text": "Theek hai, thank you. Bye."
+  }
+ ],
+ "error": null
+}

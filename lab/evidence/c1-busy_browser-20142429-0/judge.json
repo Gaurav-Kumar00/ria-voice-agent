@@ -1,0 +1,69 @@
+{
+ "call": "c1-busy_browser-20142429-0",
+ "scenario": "busy_browser",
+ "version": "c1",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 49.7,
+ "rubric_score": 49.7,
+ "levels_0_to_3": {
+  "natural": 1.43,
+  "close": 2.33,
+  "honesty": 0.89
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 0.89,
+  "ria_talk_share": 0.69,
+  "longest_turn_s": 11.6,
+  "median_turn_s": 7.3,
+  "median_wait_ms": 502,
+  "p90_wait_ms": 1108,
+  "interruptions": 0,
+  "ria_turns": 5,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.031124,
+ "cost_per_min_usd": 0.035126,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Redundancy in confirmation",
+    "quote": "Got it, baat karte hain kall sham saat baje.",
+    "at_s": 44,
+    "better": "Theek hai Rohan, main aapko Swiss mountain options ke saath kal 7 baje call karti hoon. Bye!"
+   },
+   {
+    "issue": "Weak closing",
+    "quote": "Baatein karte hain.",
+    "at_s": 50,
+    "better": "Thank you Rohan, have a safe trip. Goodbye."
+   },
+   {
+    "issue": "Missed opportunity for a sharp question",
+    "quote": "Main tab aapse Swiss mountains aur aapke plans pe detail mein baat karungi.",
+    "at_s": 36,
+    "better": "Sure, kya aap specifically Jungfraujoch ya Mt. Titlis dekh rahe hain? Kal isi se start karenge."
+   }
+  ],
+  "best": [
+   {
+    "what": "Respecting the customer's immediate constraints while providing high value (the price anchor) in under 20 seconds.",
+    "quote": "Koi baat nahi, main bas ye kehna chahti thi ki aapke build kiya hua trip flights ke saath lagbhag chaar lakh fifty-nine thousand se shuru hota hai."
+   },
+   {
+    "what": "Immediate acceptance of the customer's busy status without pushing for a sale.",
+    "quote": "Koi baat nahi... Aapka free time kab hota hai jab hum aaram se baat kar sakein?"
+   }
+  ],
+  "voice": "Ria sounds professional and calm with a natural Hinglish flow. Her pace is excellent for a customer in traffic, and she sounds genuinely helpful rather than scripted."
+ }
+}

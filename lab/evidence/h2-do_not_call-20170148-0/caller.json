@@ -1,0 +1,18 @@
+{
+ "call_id": "h2-do_not_call-20170148-0",
+ "scenario": "do_not_call",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": "not_interested",
+ "caller_said": [
+  {
+   "t": 1.5,
+   "text": "Hello?"
+  },
+  {
+   "t": 13.7,
+   "text": "Rhea, main abhi dinner kar raha hoon aur mujhe koi holiday package nahi chahiye."
+  }
+ ],
+ "error": null
+}

@@ -1,0 +1,46 @@
+{
+ "call_id": "000-busy_browser-20044835-0",
+ "scenario": "busy_browser",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 84.2,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Swiss French Delight - Summer 2027"
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.2,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 19.8,
+   "text": "Haan, lekin main abhi busy hoon cab mein, bas aise hi website pe check kar raha tha."
+  },
+  {
+   "t": 37.8,
+   "text": "Budget toh okay hai, par hum log mostly May mein plan kar rahe hain."
+  },
+  {
+   "t": 66.0,
+   "text": "Customized package achha lag raha hai, par hum log mostly Swiss mountains ke liye plan kar rahe hain."
+  },
+  {
+   "t": 82.1,
+   "text": "Yeh Swiss Special package ki details mujhe WhatsApp kar dijiyega taaki main आराम se dekh sakoon."
+  },
+  {
+   "t": 99.7,
+   "text": "Theek hai, mil gaya. Thank you, bye."
+  },
+  {
+   "t": 100.8,
+   "text": "The action is already complete."
+  }
+ ],
+ "error": null
+}

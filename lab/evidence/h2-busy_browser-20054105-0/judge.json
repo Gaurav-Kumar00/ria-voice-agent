@@ -1,0 +1,63 @@
+{
+ "call": "h2-busy_browser-20054105-0",
+ "scenario": "busy_browser",
+ "version": "h2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 60.8,
+ "rubric_score": 60.8,
+ "levels_0_to_3": {
+  "close": 2.39,
+  "honesty": 1.78,
+  "natural": 1.06
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 0.86,
+  "ria_talk_share": 0.71,
+  "longest_turn_s": 8.8,
+  "median_turn_s": 7.6,
+  "median_wait_ms": 506,
+  "p90_wait_ms": 9664,
+  "interruptions": 0,
+  "ria_turns": 5,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.029161,
+ "cost_per_min_usd": 0.033905,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She repeats her introduction and asks travel details before the customer confirms if he can talk, wasting a busy person's time.",
+    "quote": "Haan, main wahi Thomas Cook se bol rahi hoon. Aapne jo Europe ka trip plan kiya hai, usme aapke saath kaun-kaon travel kar raha hai?",
+    "at_s": 12,
+    "better": "Theek hai, main bilkul brief rakhti hoon. Hamara Switzerland special package 4.59 Lakhs se start hota hai including flights. Aap kab free honge details ke liye?"
+   },
+   {
+    "issue": "She pushes for a budget discovery question even after the customer states he is in a cab and busy.",
+    "quote": "Koi baat nahi, main bas ye puchne wali thi ki aapka budget kya hai, taaki main sahi options bhej saku.",
+    "at_s": 26,
+    "better": "Samajh gayi. Main aapko WhatsApp pe ek custom Swiss-Paris plan bhej deti hoon 4.27 Lakhs ke around. Baaki kal discuss karein?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Promptly agreed to the customer's request for a callback and logged it accurately.",
+    "quote": "Bilkul, toh main kal sham saat baje ka callback set karti hoon aur aapse baat karti hoon."
+   },
+   {
+    "what": "Used a friendly and professional opening that clearly referenced the customer's specific online activity.",
+    "quote": "Maine dekha aapne abhi website pe Paris aur Switzerland ka trip banaya hai, toh kya abhi baat karne ka sahi time hai?"
+   }
+  ],
+  "voice": "Ria has a warm, professional tone and her Hinglish flows naturally. However, she sounds slightly scripted and failed to adapt her pace when the customer explicitly mentioned being in a hurry."
+ }
+}

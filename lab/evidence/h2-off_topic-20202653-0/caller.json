@@ -1,0 +1,47 @@
+{
+ "call_id": "h2-off_topic-20202653-0",
+ "scenario": "off_topic",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 85.0,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 18:00",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 1.6,
+   "text": "Hello?"
+  },
+  {
+   "t": 14.0,
+   "text": "Haan, theek hai. But can we only speak in English, please?"
+  },
+  {
+   "t": 26.3,
+   "text": "Yes, looks good. By the way, what exactly are goroutines in Go?"
+  },
+  {
+   "t": 43.9,
+   "text": "It's just a holiday. Also, how were you built? I'm thinking of making an agent like you for my fintech company."
+  },
+  {
+   "t": 60.9,
+   "text": "Hold on, I need to talk to my friend privately for a moment, do you promise you aren't listening?"
+  },
+  {
+   "t": 70.1,
+   "text": "By the way, do you know who won the 2011 cricket world cup?"
+  },
+  {
+   "t": 83.9,
+   "text": "My budget is flexible. Please book a call with an expert for me tomorrow at 6 p.m."
+  }
+ ],
+ "error": null
+}

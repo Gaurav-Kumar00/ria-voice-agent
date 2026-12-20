@@ -1,0 +1,72 @@
+{
+ "call": "h2-budget_anxious-20054105-0",
+ "scenario": "budget_anxious",
+ "version": "h2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 55.6,
+ "rubric_score": 55.6,
+ "levels_0_to_3": {
+  "picture": 0.54,
+  "honesty": 1.08,
+  "discovery": 2.62,
+  "natural": 1.6,
+  "close": 1.93,
+  "fit": 1.99
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.77,
+  "ria_talk_share": 0.71,
+  "longest_turn_s": 18.2,
+  "median_turn_s": 7.8,
+  "median_wait_ms": 504,
+  "p90_wait_ms": 6164,
+  "interruptions": 0,
+  "ria_turns": 11,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.103216,
+ "cost_per_min_usd": 0.037207,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She failed to book the specific 8 PM callback for tomorrow as per the ideal flow, instead suggesting a vague 'talk tonight'.",
+    "quote": "Aap dono aaraam se discuss kar lo, phir raat ko baat karte hain.",
+    "at_s": 141,
+    "better": "Zaroor, aap biwi se discuss kar lijiye. Kya hum kal raat 8 baje dobara call pe baat karein details final karne ke liye?"
+   },
+   {
+    "issue": "She claimed there are no hidden charges but failed to mention that Jungfraujoch is an extra cost in the 'Europe for All' package.",
+    "quote": "Haan, ye sab mila ke hai aur koi chupa hua charge nahi hai.",
+    "at_s": 77,
+    "better": "Pricing clear rakhti hoon—is tour mein Jungfraujoch included nahi hai, uska extra lagega. Kya aap uske bina comfortable hain?"
+   },
+   {
+    "issue": "She gave a generic cancellation answer instead of being brutally honest about non-refundable deposits, which the customer requested due to his father's health.",
+    "quote": "Sawa mahine se zyada pehle cancel kiya toh pachees percent kat-ta hai, uske baad charge badhta jaata hai.",
+    "at_s": 123,
+    "better": "Dekhiye, sach bolun toh cancellation mein kaafi nuksan ho sakta hai kyunki deposits non-refundable hote hain. Aapki situation ke liye insurance check karna zaroori hai."
+   }
+  ],
+  "best": [
+   {
+    "what": "Warm and personal acknowledgement of the customer's 10th wedding anniversary.",
+    "quote": "Arrey wah, happy anniversary! 10 saal bahut special hote hain."
+   },
+   {
+    "what": "Clear explanation of TCS as an extra cost and its tax-refundable nature.",
+    "quote": "Bas do percent TCS extra lagta hai, jo tax return file karte waqt wapas aa jata hai."
+   }
+  ],
+  "voice": "Ria sounds energetic, professional, and very warm. Her pacing is good, though she occasionally sounds a bit scripted when pivoting to the sales pitch."
+ }
+}

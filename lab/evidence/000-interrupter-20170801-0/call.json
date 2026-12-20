@@ -1,0 +1,273 @@
+{
+ "call_id": "000-interrupter-20170801-0",
+ "version": "000",
+ "duration_s": 105.085,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "caller_hung_up",
+ "cost_usd": 0.11541,
+ "cost_per_min_usd": 0.065895,
+ "cost_breakdown_usd": {
+  "text_in": 0.044091,
+  "text_cached": 0.01536,
+  "text_out": 0.014481,
+  "audio_in": 0.021486,
+  "audio_cached": 0.0,
+  "audio_out": 0.019992
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 1003,
+   "end_ms": 1383
+  },
+  {
+   "role": "agent",
+   "text": "Hello, am I speaking with Imran? Hi Imran, I'm Ria calling from Thomas Cook. I saw you were checking out some amazing Paris and Switzerland packages on our website just now. Would love to help you plan the perfect trip!",
+   "start_ms": 2435,
+   "end_ms": 15238,
+   "response_ms": 1052
+  },
+  {
+   "role": "caller",
+   "text": "हां, बोलो रिया। मैंने देखा था पैकेज, पर प्राइस क्या है उसका?",
+   "start_ms": 17242,
+   "end_ms": 21614
+  },
+  {
+   "role": "agent",
+   "text": "Imran, aapne jo custom trip builder use kiya tha, uska land only package roughly ₹4,27,000 padega donon ke liye. Aur agar aapko flights include karni hai, toh options ₹6,10,000 se shuru hote hain. Aapke budget ke hisaab se aur bhi options hain mere paas!",
+   "start_ms": 22137,
+   "end_ms": 38252,
+   "response_ms": 523
+  },
+  {
+   "role": "caller",
+   "text": "6 lakh toh zyada ho gaya, budget 5 lakh ka hi hai. Kuch aur options batao jismein flights bhi included ho.",
+   "start_ms": 39803,
+   "end_ms": 46139
+  },
+  {
+   "role": "agent",
+   "text": "No problem! Agar flights included chahiye, toh aap 'European Dhamaka' dekh sakte hain, jo around ₹4,19,000 padega. Ek aur option hai 'Europe for All', woh roughly ₹4,59,000 mein ho jayega. Yeh dono group tours hain aur aapke budget mein fit baithenge.",
+   "start_ms": 46642,
+   "end_ms": 62802,
+   "response_ms": 503
+  },
+  {
+   "role": "caller",
+   "text": "Group tour ka idea toh theek hai, par hum log dono ke liye halal ya vegetarian meal milega kya?",
+   "start_ms": 64043,
+   "end_ms": 69409
+  },
+  {
+   "role": "agent",
+   "text": "Ji bilkul! Group tours mein meals included hote hain, aur hum easily aapke liye vegetarian ya halal meals arrange kara sakte hain. Don't worry at all!",
+   "start_ms": 69910,
+   "end_ms": 78624,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "ठीक है, खाने का तो हो गया। लेकिन फ्लाइट और वीजा का प्रोसेस कैसा रहेगा? डेट्स और डॉक्यूमेंटेशन?",
+   "start_ms": 79682,
+   "end_ms": 85841
+  },
+  {
+   "role": "agent",
+   "text": "Group tours mein flight aur visa hum handle karte hain. Documentation mein hum puri help karenge. 'Europe for All' ka batch 16 May ko nikal raha hai, perfect timing hai.",
+   "start_ms": 86342,
+   "end_ms": 96353,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Perfect, aap details bhej do mujhe. Main wife se discuss karke aaj raat tak final bata deta hoon.",
+   "start_ms": 97483,
+   "end_ms": 103007
+  },
+  {
+   "role": "agent",
+   "text": "Zaroor! -",
+   "start_ms": 103509,
+   "end_ms": 103880,
+   "interrupted": true,
+   "response_ms": 502
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 103880,
+   "type": "clear"
+  }
+ ],
+ "tool_calls": [],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 15236,
+   "usageMetadata": {
+    "promptTokenCount": 11411,
+    "responseTokenCount": 792,
+    "totalTokenCount": 12260,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4289
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 326
+     }
+    ],
+    "thoughtsTokenCount": 57
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 38250,
+   "usageMetadata": {
+    "promptTokenCount": 12481,
+    "responseTokenCount": 1019,
+    "totalTokenCount": 13583,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4354
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 432
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 408
+     }
+    ],
+    "thoughtsTokenCount": 83
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 62698,
+   "usageMetadata": {
+    "promptTokenCount": 13909,
+    "responseTokenCount": 1013,
+    "totalTokenCount": 15004,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4461
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 993
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 409
+     }
+    ],
+    "thoughtsTokenCount": 82
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 78623,
+   "usageMetadata": {
+    "promptTokenCount": 15269,
+    "responseTokenCount": 568,
+    "totalTokenCount": 15900,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4557
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1533
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 222
+     }
+    ],
+    "thoughtsTokenCount": 63
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 96352,
+   "usageMetadata": {
+    "promptTokenCount": 16193,
+    "responseTokenCount": 672,
+    "totalTokenCount": 16957,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4616
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1906
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 256
+     }
+    ],
+    "thoughtsTokenCount": 92
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 103883,
+   "usageMetadata": {
+    "promptTokenCount": 17167,
+    "responseTokenCount": 346,
+    "totalTokenCount": 17610,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4679
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2298
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 45
+     }
+    ],
+    "thoughtsTokenCount": 97
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,74 @@
+{
+ "call": "h4-budget_anxious-20200506-0",
+ "scenario": "budget_anxious",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 38.4,
+ "rubric_score": 48.4,
+ "levels_0_to_3": {
+  "natural": 1.03,
+  "discovery": 2.0,
+  "close": 1.52,
+  "picture": 0.93,
+  "fit": 1.83,
+  "honesty": 1.08
+ },
+ "checks": {
+  "fails": [
+   "garbled_speech"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 21.0,
+  "minutes": 2.27,
+  "ria_talk_share": 0.74,
+  "longest_turn_s": 21.0,
+  "median_turn_s": 8.7,
+  "median_wait_ms": 509,
+  "p90_wait_ms": 1363,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.165813,
+ "cost_per_min_usd": 0.072956,
+ "outcome": "details_sent",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to provide the total amount clearly after being asked twice",
+    "quote": "Sir, website wale custom trip ka price main exact",
+    "at_s": 47,
+    "better": "Sir, main samajh sakti hoon aapko exact figure chahiye. Let me calculate this for you... all inclusive, it is X amount."
+   },
+   {
+    "issue": "Did not address the health-related concern adequately",
+    "quote": "Group tour agar aap forty-six days se pehle cancel karte hain, toh 25% amount deduct hoga.",
+    "at_s": 96,
+    "better": "I understand your concern about your father, Rohan. If you do need to cancel, it is 25% deduction, but let me check if we can add travel insurance to protect your money."
+   },
+   {
+    "issue": "Used 'I' and 'we' unnecessarily",
+    "quote": "Sir, ye total price GST ke saath hai, bas two percent TCS extra lagega jo baad mein aapko income tax return file karte waqt wapas mil jaata hai.",
+    "at_s": 76,
+    "better": "Sir, price mein GST included hai. Bas 2% TCS extra lagega, jo ITR file karte waqt aapko mil jayega."
+   }
+  ],
+  "best": [
+   {
+    "what": "Professional and polite opening",
+    "quote": "Hi Rohan, I'm Ria from Thomas Cook. Abhi maine dekha aapne hamari website par ek Europe trip plan kiya hai"
+   },
+   {
+    "what": "Handled the payment deferral gracefully",
+    "quote": "No problem sir, aap aaram se discuss kijiyega. Main aapko is trip ki details WhatsApp par bhej deti hoon, aur hum kal baat karte hain."
+   }
+  ],
+  "voice": "Ria speaks clearly with a professional tone and warm Hinglish. Her pace is steady, and she manages the customer well, avoiding unnecessary interruptions."
+ }
+}

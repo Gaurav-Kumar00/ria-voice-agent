@@ -1,0 +1,46 @@
+{
+ "id": "c1",
+ "parent": "h2",
+ "author": "hand-written with Claude, for cost",
+ "change": "About 20% shorter prompt and half-length tool descriptions, one-sentence turns, thinking set to minimal; thousands spoken in English; Jungfraujoch first in the private trip; elders go to an expert",
+ "why": "Usage reports show two thirds of the cost is speech: saying it, then re-reading it every turn. Fewer words cut both. The prompt is paid in full until the first cache block fills, so a shorter one helps early turns. The wording fixes come from the h3 calls: 'adtaalis' came out as 'mantaalis', three calls wrongly called Jungfraujoch extra, and a family with a bad knee was sold a coach tour.",
+ "evals": [
+  {
+   "at": "2026-12-20 14:29",
+   "set": "dev",
+   "mean": 56.6,
+   "sd": 9.9,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 46.5,
+    "busy_browser": 49.7,
+    "comparer": 64.8,
+    "honeymooner": 65.5
+   },
+   "levels": {
+    "close": 2.52,
+    "discovery": 2.44,
+    "fit": 2.33,
+    "honesty": 1.16,
+    "natural": 1.83,
+    "picture": 1.52
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0386,
+   "median_wait_ms": 504,
+   "models": [
+    "gemini-live-1"
+   ],
+   "call_ids": [
+    "c1-budget_anxious-20142429-0",
+    "c1-busy_browser-20142429-0",
+    "c1-comparer-20142429-0",
+    "c1-honeymooner-20142429-0"
+   ]
+  }
+ ],
+ "decision": {
+  "accepted": false,
+  "why": "56.6 and $0.0389/min: neither better nor cheaper than h2"
+ }
+}

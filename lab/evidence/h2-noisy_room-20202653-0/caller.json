@@ -1,0 +1,58 @@
+{
+ "call_id": "h2-noisy_room-20202653-0",
+ "scenario": "noisy_room",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 182.6,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Swiss French Delight - Summer 2027"
+   }
+  }
+ ],
+ "outcome": "details_sent",
+ "caller_said": [
+  {
+   "t": 2.3,
+   "text": "Hello, Rohan bol raha hoon."
+  },
+  {
+   "t": 17.4,
+   "text": "Haan Riya, bilkul sahi waqt hai. Main Europe trip ke baare mein hi jaanna chahta tha."
+  },
+  {
+   "t": 32.2,
+   "text": "Actually, humara honeymoon trip hai. Wedding February mein hai, toh usi ke liye plan kar rahe hain."
+  },
+  {
+   "t": 47.6,
+   "text": "Sirf hum dono hain, main aur meri hone wali wife, Sneha."
+  },
+  {
+   "t": 65.5,
+   "text": "Sneha ka dream hai Eiffel Tower dekhna aur snow mein khelna. Haan, hum dono pure veg hain, toh uska dhyan rakhna padega."
+  },
+  {
+   "t": 91.3,
+   "text": "Budget toh 5 lakh ka tha, par thoda stretch kar sakte hain. Yeh 5,48,000 kuch zyada ho raha hai. Kya isme kuch kam ho sakta hai ya koi aur option hai?"
+  },
+  {
+   "t": 118.3,
+   "text": "Budget wise toh yeh option better hai, par hotels thode center ke paas hote toh zyada achha rehta. Visa aur train ka kya scene hai, woh sab aap log manage karenge?"
+  },
+  {
+   "t": 131.2,
+   "text": "Swiss French Delight mein humein veg meals"
+  },
+  {
+   "t": 158.2,
+   "text": "Cancellation policy kya hai? Matlab, agar travel plans change hue toh refund kitna milega?"
+  },
+  {
+   "t": 181.7,
+   "text": "Deposit toh thoda zyada hai, par theek hai. Pehle aap details WhatsApp par bhej dijiye, main check kar leta hoon phir confirm karta hoon."
+  }
+ ],
+ "error": null
+}

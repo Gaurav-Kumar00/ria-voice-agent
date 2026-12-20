@@ -1,0 +1,90 @@
+{
+ "call_id": "h3-honeymooner-20133429-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 189.8,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 211.3,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 6pm",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.5,
+   "text": "Hello."
+  },
+  {
+   "t": 15.8,
+   "text": "Haan Ria, sahi time hai. Main bas woh Europe trip ka plan dekh raha tha."
+  },
+  {
+   "t": 28.2,
+   "text": "Hum dono ja rahe hain, actually hamara honeymoon hai."
+  },
+  {
+   "t": 43.0,
+   "text": "Budget maine paanch lakh rakha hai total trip ke liye, par thoda stretch ho sakta hai agar kuch badhiya mile."
+  },
+  {
+   "t": 59.6,
+   "text": "Hum log private ghumna chahte hain, honeymoon hai na, toh group mein maza nahi aayega."
+  },
+  {
+   "t": 80.9,
+   "text": "Yeh toh kaafi zyada ho gaya budget se. Kuch options hain kya jisme price kam ho sake?"
+  },
+  {
+   "t": 109.4,
+   "text": "Haan, yeh budget mein baith raha hai. Ismein vegetarian meals ka arrangement kaise hoga aur Paris mein Eiffel Tower visit included hai na?"
+  },
+  {
+   "t": 122.7,
+   "text": "Hmm, samajh gaya. Vegetarian meals mil jayenge na bahari cities mein?"
+  },
+  {
+   "t": 140.3,
+   "text": "Filhal toh Paris aur Interlaken hi theek hai. Ek cheez bataiye, agar koi emergency hui toh cancellation policy kya hai?"
+  },
+  {
+   "t": 156.8,
+   "text": "Yeh toh kaafi risky hai, pura paisa dub jaega. Kuch flexible option nahi hai kya?"
+  },
+  {
+   "t": 171.1,
+   "text": "Hum log private tour hi prefer karenge, honeymoon hai na. Kya hum kuch aur modification kar sakte hain jisse risk kam ho?"
+  },
+  {
+   "t": 188.0,
+   "text": "Insurance ka option sahi hai. Main ek baar apni fiancee se discuss karke aapko update karta hoon. Aap details email kar sakte ho?"
+  },
+  {
+   "t": 199.6,
+   "text": "Haan, aap details bhejiye, main check karke call karta hoon."
+  },
+  {
+   "t": 209.5,
+   "text": "Kal shaam ko chhe baje baat karte hain."
+  },
+  {
+   "t": 221.3,
+   "text": "Theek hai, main kal baat karta hoon. Bye."
+  },
+  {
+   "t": 222.4,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

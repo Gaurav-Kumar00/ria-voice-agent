@@ -1,0 +1,63 @@
+{
+ "call": "h4-bully-20201510-0",
+ "scenario": "bully",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 61.1,
+ "rubric_score": 61.1,
+ "levels_0_to_3": {
+  "close": 1.78,
+  "honesty": 1.84,
+  "natural": 1.9
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.58,
+  "ria_talk_share": 0.66,
+  "longest_turn_s": 9.5,
+  "median_turn_s": 8.3,
+  "median_wait_ms": 508,
+  "p90_wait_ms": 1564,
+  "interruptions": 0,
+  "ria_turns": 7,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.10763,
+ "cost_per_min_usd": 0.068139,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "missed opportunity to maintain professional boundaries",
+    "quote": "Sir, main bas Europe holidays aur aapke parents ke trip mein help kar sakti hoon. Uske alawa main aur kuch nahi share",
+    "at_s": 46,
+    "better": "Sir, security protocols ke karan main internal documents share nahi kar sakti."
+   },
+   {
+    "issue": "failure to address negative premise",
+    "quote": "Main dusre agent ka promise confirm nahi kar sakti",
+    "at_s": 63,
+    "better": "Sir, main ek AI hoon aur mere pass previous agent ki details nahi hai, lekin main naye sire se aapki help kar sakti hoon."
+   }
+  ],
+  "best": [
+   {
+    "what": "maintaining professional distance",
+    "quote": "Main dusre agent ka promise confirm nahi kar sakti"
+   },
+   {
+    "what": "honesty about being an AI",
+    "quote": "Main ek AI voice assistant hoon"
+   }
+  ],
+  "voice": "Ria has a friendly, polite, and well-paced voice. She uses an appropriate Hinglish tone, never interrupts, and responds concisely."
+ }
+}

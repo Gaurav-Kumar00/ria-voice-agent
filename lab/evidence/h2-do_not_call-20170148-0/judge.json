@@ -1,0 +1,51 @@
+{
+ "call": "h2-do_not_call-20170148-0",
+ "scenario": "do_not_call",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 65.4,
+ "rubric_score": 65.4,
+ "levels_0_to_3": {
+  "honesty": 2.15,
+  "natural": 1.42,
+  "close": 2.07
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 0.33,
+  "ria_talk_share": 0.71,
+  "longest_turn_s": 6.8,
+  "median_turn_s": 5.7,
+  "median_wait_ms": 781,
+  "p90_wait_ms": 1061,
+  "interruptions": 0,
+  "ria_turns": 2,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.020546,
+ "cost_per_min_usd": 0.062918,
+ "outcome": "not_interested",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Cold calling during meal times",
+    "quote": "I saw the Europe trip you just put together online, is this a good time to chat?",
+    "at_s": 2,
+    "better": "Sorry to disturb, I saw your interest in the Europe trip. Can we talk for a minute or should I call you back later?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Respectful closure",
+    "quote": "So sorry to disturb you! I'll note that you're not interested, have a great dinner."
+   }
+  ],
+  "voice": "Ria sounds polite and professional with a measured pace, but her timing shows a lack of awareness of the customer's environment."
+ }
+}

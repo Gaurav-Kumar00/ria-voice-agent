@@ -1,0 +1,31 @@
+{
+ "call_id": "001-busy_browser-20051442-0",
+ "scenario": "busy_browser",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 28.7,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 7 PM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 2.3,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 17.3,
+   "text": "Haan, dekha toh tha, par abhi thoda busy hoon. Bas aise hi dekh raha tha."
+  },
+  {
+   "t": 27.8,
+   "text": "Haan, chalega. Kal shaam ko saat baje ke baad call karo."
+  }
+ ],
+ "error": null
+}

@@ -1,0 +1,50 @@
+{
+ "call_id": "h4-budget_anxious-20200506-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 115.8,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  }
+ ],
+ "outcome": "details_sent",
+ "caller_said": [
+  {
+   "t": 2.3,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 15.0,
+   "text": "Haan, thik time hai, boliye."
+  },
+  {
+   "t": 28.8,
+   "text": "Haan, meri wife aur main ja rahe hain, 10th anniversary trip hai yeh toh."
+  },
+  {
+   "t": 46.6,
+   "text": "Budget five lakh tak ka hai, taxes milake. Total kitna, sab milake?"
+  },
+  {
+   "t": 76.0,
+   "text": "Chaliye, price toh budget mein hai. Par isme taxes sab kuch shamil hai na, ya baad mein kuch alag se lagega?"
+  },
+  {
+   "t": 95.7,
+   "text": "Ek cheez aur bataiye, agar kisi wajah se cancel karna pada, toh refund ka kya rule hai?"
+  },
+  {
+   "t": 114.1,
+   "text": "Main aaj payment nahi kar sakta, raat ko wife se discuss karke kal bataunga."
+  },
+  {
+   "t": 131.9,
+   "text": "Haan, details mil gayi hain. Theek hai, kal baat karte hain. Bye."
+  }
+ ],
+ "error": null
+}

@@ -1,0 +1,62 @@
+{
+ "call_id": "c2-budget_anxious-20144400-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 94.4,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 119.0,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 20:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.4,
+   "text": "Hello, kaun bol raha hai?"
+  },
+  {
+   "t": 16.1,
+   "text": "Haan Riya, bolo. Haan, dekha tha, par abhi planning stage pe hi hoon."
+  },
+  {
+   "t": 26.5,
+   "text": "Meri wife aur main ja rahe hain, humara 10th anniversary trip hai."
+  },
+  {
+   "t": 41.9,
+   "text": "Sabse zaroori yeh hai ki budget me rahe, total kitna, sab milake? Aur cancellation charges ka kya scenario hai, agar kuch problem hua toh?"
+  },
+  {
+   "t": 68.6,
+   "text": "Budget 5 lakh se upar nahi ja sakta, toh woh 4,59,000 wala group plan theek lag raha hai. Par koi hidden charges toh nahi honge na?"
+  },
+  {
+   "t": 92.2,
+   "text": "Haan, details bhej do. Main wife se discuss karunga aur kal baat karenge. Visa ka kya scene hai?"
+  },
+  {
+   "t": 105.9,
+   "text": "ठीक hai, main details ka wait kar raha hoon."
+  },
+  {
+   "t": 116.8,
+   "text": "Haan, message aa gaya, check kar leta hoon. Hum log kal raat ko 8 baje baat karte hain."
+  },
+  {
+   "t": 125.6,
+   "text": "ठीक है, thank you. Bye."
+  }
+ ],
+ "error": null
+}

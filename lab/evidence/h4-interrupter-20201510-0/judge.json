@@ -1,0 +1,70 @@
+{
+ "call": "h4-interrupter-20201510-0",
+ "scenario": "interrupter",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 43.1,
+ "rubric_score": 43.1,
+ "levels_0_to_3": {
+  "natural": 1.18,
+  "fit": 2.29,
+  "honesty": 1.31,
+  "picture": 1.4,
+  "close": 1.15,
+  "discovery": 0.37
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 2.02,
+  "ria_talk_share": 0.78,
+  "longest_turn_s": 19.4,
+  "median_turn_s": 9.7,
+  "median_wait_ms": 534,
+  "p90_wait_ms": 1560,
+  "interruptions": 1,
+  "ria_turns": 7,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.14564,
+ "cost_per_min_usd": 0.072069,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Interrupted by customer",
+    "quote": "Main -",
+    "at_s": 119,
+    "better": "Zaroor Imran, main abhi aapko email par sab details bhej deti hoon."
+   },
+   {
+    "issue": "Repetitive and unnecessary monologue",
+    "quote": "Imran, socho Paris mein Eiffel Tower ke neeche khade hokar uski chamak देखना",
+    "at_s": 70,
+    "better": "Is trip mein humne Eiffel Tower aur Mount Titlis jaise main attractions include kiye hain."
+   },
+   {
+    "issue": "Inconsistent pricing info in early stage",
+    "quote": "Aapne jo website pe banaya, uska exact price toh mujhe nahi dikh raha",
+    "at_s": 17,
+    "better": "Website par jo customize kiya tha, uske basis par main aapko exact prices aur current offers bata sakti hoon."
+   }
+  ],
+  "best": [
+   {
+    "what": "Clear recommendation",
+    "quote": "Europe for All package hai, jo aapko flights ke saath chaar lakh fifty-nine thousand mein padega do logon ke liye."
+   },
+   {
+    "what": "Direct answer regarding meal preferences",
+    "quote": "Europe for All package mein aapko breakfast aur seven Indian dinners milenge jo veg aur Jain bhi hote hain."
+   }
+  ],
+  "voice": "Ria has a friendly, polite tone with a clear Indian accent. She maintains a professional pace but is slightly conversational to the point where she does not effectively pause to accommodate an active, interrupting customer."
+ }
+}

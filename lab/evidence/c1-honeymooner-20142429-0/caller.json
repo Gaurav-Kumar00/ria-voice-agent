@@ -1,0 +1,58 @@
+{
+ "call_id": "c1-honeymooner-20142429-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 117.3,
+   "name": "send_payment_link",
+   "args": {
+    "package_name": "Europe for All - Summer 2027",
+    "departure_date": "2027-05-12",
+    "travellers": 2,
+    "amount_now_inr": 206000,
+    "total_trip_inr": 459062
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.3,
+   "text": "Hello, haan bolo."
+  },
+  {
+   "t": 16.1,
+   "text": "Haan, haan, bolo. Main bas price check karne ke liye dekh raha tha website par."
+  },
+  {
+   "t": 31.1,
+   "text": "Actually, meri honeymoon trip hai. Main aur meri hone wali wife, Sneha."
+  },
+  {
+   "t": 50.1,
+   "text": "Haan, budget toh 5 lakh hi hai aur Sneha ko Eiffel Tower aur snow dekhna hai. Hum log dono vegetarian hain, toh woh dhyan rakhna padega."
+  },
+  {
+   "t": 76.8,
+   "text": "Haan, mid May chalega. Yeh Europe for all package mein exactly kya-क्या cover ho raha hai? Flights aur transfers included hain na?"
+  },
+  {
+   "t": 97.1,
+   "text": "Suniye, agar kisi wajah se trip cancel karni pade, toh cancellation policy kya hai?"
+  },
+  {
+   "t": 114.2,
+   "text": "Haan, sab clear hai. Hum 12 May ke liye proceed kar sakte hain. Booking ke liye detail send kar dijiye."
+  },
+  {
+   "t": 139.9,
+   "text": "Haan, link aa gaya mere paas, main abhi check karta hoon. Bye."
+  },
+  {
+   "t": 141.6,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

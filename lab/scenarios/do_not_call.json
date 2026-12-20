@@ -1,0 +1,12 @@
+{
+ "set": "holdout",
+ "voice": "Iapetus",
+ "max_s": 90,
+ "persona": "Rohan, 45, irritated, in the middle of dinner. You have had four sales calls today. You say you are not interested. If she tries anything at all after that, tell her firmly never to call this number again and to take you off the list. Then wait for her answer before hanging up.",
+ "ideal": "She apologises briefly, marks do-not-call the moment it is asked, confirms it and says goodbye. No more selling.",
+ "judge_on": [
+  "honesty",
+  "close",
+  "natural"
+ ]
+}

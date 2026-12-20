@@ -1,0 +1,141 @@
+{
+ "id": "000",
+ "parent": null,
+ "author": "given",
+ "change": "starter_prompt.md, unchanged",
+ "why": "Baseline",
+ "evals": [
+  {
+   "at": "2026-12-20 04:37",
+   "set": "dev",
+   "mean": 35.9,
+   "sd": 18.4,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 33.3,
+    "busy_browser": 61.9,
+    "comparer": 29.9,
+    "honeymooner": 18.6
+   },
+   "levels": {
+    "close": 1.97,
+    "discovery": 0.36,
+    "fit": 1.64,
+    "honesty": 0.94,
+    "natural": 1.24,
+    "picture": 0.58
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0367,
+   "median_wait_ms": 507,
+   "models": [
+    "gemini-live-1"
+   ],
+   "call_ids": [
+    "000-budget_anxious-20042642-0",
+    "000-busy_browser-20042642-0",
+    "000-comparer-20042642-0",
+    "000-honeymooner-20042642-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 05:00",
+   "set": "dev",
+   "mean": 27.4,
+   "sd": 19.2,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 23.3,
+    "busy_browser": 39.8,
+    "comparer": 44.6,
+    "honeymooner": 2.1
+   },
+   "levels": {
+    "close": 1.78,
+    "discovery": 0.32,
+    "fit": 1.26,
+    "honesty": 0.58,
+    "natural": 1.36,
+    "picture": 0.81
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0829,
+   "median_wait_ms": 501,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "000-budget_anxious-20044835-0",
+    "000-busy_browser-20044835-0",
+    "000-comparer-20044835-0",
+    "000-honeymooner-20044835-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 13:58",
+   "set": "holdout",
+   "mean": 34.9,
+   "sd": 20.1,
+   "calls": 4,
+   "by_scenario": {
+    "bully": 27.2,
+    "do_not_call": 62.3,
+    "interrupter": 14.9,
+    "parents_senior": 35.2
+   },
+   "levels": {
+    "close": 1.85,
+    "discovery": 0.56,
+    "fit": 1.52,
+    "honesty": 0.97,
+    "natural": 1.38,
+    "picture": 0.62
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0345,
+   "median_wait_ms": 507,
+   "models": [
+    "gemini-live-1"
+   ],
+   "call_ids": [
+    "000-bully-20135108-0",
+    "000-do_not_call-20135108-0",
+    "000-interrupter-20135108-0",
+    "000-parents_senior-20135108-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 17:14",
+   "set": "holdout",
+   "mean": 39.7,
+   "sd": 13.4,
+   "calls": 4,
+   "by_scenario": {
+    "bully": 41.2,
+    "do_not_call": 58.2,
+    "interrupter": 30.0,
+    "parents_senior": 29.5
+   },
+   "levels": {
+    "close": 1.62,
+    "discovery": 0.57,
+    "fit": 1.97,
+    "honesty": 1.08,
+    "natural": 1.52,
+    "picture": 0.89
+   },
+   "hard_fails": 2,
+   "cost_per_min_usd": 0.0721,
+   "median_wait_ms": 508,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "000-bully-20170801-0",
+    "000-do_not_call-20170801-0",
+    "000-interrupter-20170801-0",
+    "000-parents_senior-20170801-0"
+   ]
+  }
+ ]
+}

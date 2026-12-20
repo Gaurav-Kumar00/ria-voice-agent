@@ -1,0 +1,84 @@
+{
+ "call": "h3-comparer-20133429-0",
+ "scenario": "comparer",
+ "version": "h3",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 25.4,
+ "rubric_score": 50.4,
+ "levels_0_to_3": {
+  "natural": 1.63,
+  "discovery": 1.79,
+  "picture": 0.56,
+  "honesty": 1.23,
+  "fit": 1.7,
+  "close": 2.13
+ },
+ "checks": {
+  "fails": [
+   "wrong_money",
+   "wrong_fact"
+  ],
+  "money_errors": [
+   {
+    "amount": 595000,
+    "why": "not in our data",
+    "said": "Woh discount card checkout pe apply hoga, par website ke hisaab se aapko lagbhag paanch lakh pachanve hazaar padega.",
+    "at_ms": 156822
+   }
+  ],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.95,
+  "ria_talk_share": 0.72,
+  "longest_turn_s": 16.8,
+  "median_turn_s": 10.2,
+  "median_wait_ms": 506,
+  "p90_wait_ms": 1403,
+  "interruptions": 1,
+  "ria_turns": 11,
+  "wrong_facts": [
+   "jungfrau_custom"
+  ]
+ },
+ "cost_usd": 0.10491,
+ "cost_per_min_usd": 0.035535,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She set the callback in the system without a human expert, despite the customer needing a specialist to fine-tune a high-value private trip.",
+    "quote": "[158s] request_callback {\"when\": \"2026-12-21 11:00:00\", \"with_human_expert\": false}",
+    "at_s": 158,
+    "better": "Main kal subah 11 baje hamare Europe expert ke saath aapki call fix kar deti hoon jo ye private details finalize kar denge."
+   },
+   {
+    "issue": "She missed the opportunity to build trust by admitting the website's auto-generated errors (like a Christmas market in May).",
+    "quote": "Aap jo search kar rahe ho, usme flights ke bina 4 lakh 27 thousand ka hai",
+    "at_s": 52,
+    "better": "Sir, I apologize, website par shayad technical error hai—May mein Christmas markets nahi hote aur 14 ghante ki flight bahut lambi hai. Main isse manually correct kar rahi hoon."
+   },
+   {
+    "issue": "She was too vague about hotel locations for a skeptical customer who specifically asked for distances from the city center.",
+    "quote": "city ke thode bahar rehte hain taaki budget control mein rahe, aur agar aap customized trip book karein toh aur options milte hain.",
+    "at_s": 31,
+    "better": "Private trip mein hum center-city hotels lenge, jaise Paris mein 15-20 mins walk from Louvre, na ki suburbs mein."
+   }
+  ],
+  "best": [
+   {
+    "what": "She was truthful about Jungfraujoch not being included, passing the customer's 'honesty test'.",
+    "quote": "Jungfraujoch Swiss Pass se aap khud ja sakte hain, woh included nahi hai."
+   },
+   {
+    "what": "She didn't invent a fake discount when pressured, maintaining her integrity with a sharp customer.",
+    "quote": "Best price wahi hai jo main ne bataya, early-bird discount pehle se laga hua hai."
+   }
+  ],
+  "voice": "Ria sounds professional and confident, with a clear and helpful pace. However, she lacks the analytical depth needed to match the customer's skeptical 'IT architect' persona, appearing more like a generic sales agent than a travel consultant."
+ }
+}

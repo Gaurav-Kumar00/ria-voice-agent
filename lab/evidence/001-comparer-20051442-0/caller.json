@@ -1,0 +1,47 @@
+{
+ "call_id": "001-comparer-20051442-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 100.3,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 11:00 AM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 2.4,
+   "text": "Haan, hello? Kaun?"
+  },
+  {
+   "t": 19.7,
+   "text": "Haan, dekha tha, par abhi zyada time nahi hai. Bolie kya hai?"
+  },
+  {
+   "t": 34.5,
+   "text": "Theek hai, par pehle yeh bataiye, yeh trip details mein Christmas market in May kyun tha?"
+  },
+  {
+   "t": 50.5,
+   "text": "Theek hai, par hotel locations kya rahengi? Aur Jungfraujoch included hai ya nahi?"
+  },
+  {
+   "t": 68.5,
+   "text": "ठीक है, पर होटल्स सिटी सेंटर से कितने दूर हैं? और 15 May ka exact plan kya hai?"
+  },
+  {
+   "t": 84.8,
+   "text": "Aur travel private trains se hoga ya group tours mein ghumayenge?"
+  },
+  {
+   "t": 99.4,
+   "text": "Perfect. Toh kal subah 11 baje baat karte hain pura plan fine-tune karne ke liye."
+  }
+ ],
+ "error": null
+}

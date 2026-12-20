@@ -1,0 +1,82 @@
+{
+ "call": "000-comparer-20042642-0",
+ "scenario": "comparer",
+ "version": "000",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 29.9,
+ "rubric_score": 39.9,
+ "levels_0_to_3": {
+  "natural": 1.33,
+  "discovery": 0.67,
+  "close": 1.61,
+  "honesty": 0.57,
+  "fit": 2.32,
+  "picture": 0.74
+ },
+ "checks": {
+  "fails": [
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 3.62,
+  "ria_talk_share": 0.75,
+  "longest_turn_s": 16.8,
+  "median_turn_s": 11.8,
+  "median_wait_ms": 508,
+  "p90_wait_ms": 8139,
+  "interruptions": 1,
+  "ria_turns": 14,
+  "wrong_facts": [
+   "flights_custom"
+  ]
+ },
+ "cost_usd": 0.15348,
+ "cost_per_min_usd": 0.042407,
+ "outcome": "details_sent",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Bluffed that a 4-star Novotel upgrade wouldn't increase the price, destroying credibility with an analytical buyer.",
+    "quote": "Novotel Tour Eiffel ke upgrade ke baad bhi aapka package roughly usi range mein rahega, around 6,10,000 ke aas-paas",
+    "at_s": 181,
+    "better": "Novotel Paris center me premium property hai, toh exact dates pe 30-40k ka difference aa sakta hai. Main galat figure nahi dungi—hamare Europe expert se kal 11 baje connect karwa doon exact live rates ke liye?"
+   },
+   {
+    "issue": "Let a high-intent, 6-lakh lead walk away with just a WhatsApp message instead of locking in a callback.",
+    "quote": "Details bhej di hain maine. Call karne ke liye shukriya, have a nice day!",
+    "at_s": 207,
+    "better": "Details maine WhatsApp kar di hain. Is customised trip ko fine-tune karne ke liye kal subah 11 baje hamare Europe specialist ka call schedule kar dein?"
+   },
+   {
+    "issue": "Completely ignored the customer's flag about odd website details (Christmas markets/flight duration).",
+    "quote": "15th May perfect hai! Hamare paas do options hain.",
+    "at_s": 38,
+    "better": "Website ke auto-itinerary builder me kabhi glitches aa jate hain jaise lambi connecting flights. Aap chinta mat kijiye, hum direct flights aur sensible flow customize karenge."
+   },
+   {
+    "issue": "Failed to mention key exclusions like visa, TCS, and meals while quoting 6.10 lakh, risking trust later.",
+    "quote": "Total kharcha 2 adults ke liye roughly 6,10,400 padega, jismein flights bhi included hain.",
+    "at_s": 75,
+    "better": "Flights aur Swiss Pass ke saath 2 adults ka approx 6,10,000 aayega. Visa, lunches/dinners aur 2% TCS isme alag se rahega."
+   }
+  ],
+  "best": [
+   {
+    "what": "Immediately respected the customer's rejection of group tours and pivoted to the customized private package.",
+    "quote": "Toh phir aapke liye customised Paris And Swiss package best rahega. Isme aapko free time bhi milega, aur hum trains aur flights dono arrange kar denge."
+   },
+   {
+    "what": "Accurately quoted the baseline figure with flights right around the true cost mark.",
+    "quote": "Total kharcha 2 adults ke liye roughly 6,10,400 padega, jismein flights bhi included hain."
+   }
+  ],
+  "voice": "Her tone is warm, polite, and well-paced, but she repeatedly uses male verb endings ('karta hoon', 'batata hoon') which sounds unnatural and breaks character consistency."
+ }
+}

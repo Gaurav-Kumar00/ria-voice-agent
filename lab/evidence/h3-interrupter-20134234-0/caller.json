@@ -1,0 +1,58 @@
+{
+ "call_id": "h3-interrupter-20134234-0",
+ "scenario": "interrupter",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 114.3,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 126.3,
+   "name": "request_callback",
+   "args": {
+    "when": "8:00 PM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 1.8,
+   "text": "Haan, bolo."
+  },
+  {
+   "t": 13.0,
+   "text": "Haan, bolo, jaldi bolo."
+  },
+  {
+   "t": 26.1,
+   "text": "Price theek hai, par visa kitne din mein lagega?"
+  },
+  {
+   "t": 42.0,
+   "text": "Hum do log hain, main aur meri biwi. Hum log 15 se 24 May tak hi ja sakte hain."
+  },
+  {
+   "t": 84.4,
+   "text": "Budget toh paanch lakh ka hai, aur upar se khana aur visa alag se? Halal ya veg food options milenge kya?"
+  },
+  {
+   "t": 112.6,
+   "text": "Haan, toh isi ki details bhej do. Main aaj raat tak decide karke batata hoon."
+  },
+  {
+   "t": 124.5,
+   "text": "Aath baje baat karte hain. Details bhejo."
+  },
+  {
+   "t": 125.3,
+   "text": "<no speech detected>"
+  }
+ ],
+ "error": null
+}

@@ -1,0 +1,72 @@
+{
+ "call": "000-budget_anxious-20042642-0",
+ "scenario": "budget_anxious",
+ "version": "000",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 33.3,
+ "rubric_score": 33.3,
+ "levels_0_to_3": {
+  "natural": 1.23,
+  "picture": 0.25,
+  "close": 1.85,
+  "honesty": 1.0,
+  "fit": 1.61,
+  "discovery": 0.19
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.43,
+  "ria_talk_share": 0.77,
+  "longest_turn_s": 20.3,
+  "median_turn_s": 9.2,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 9611,
+  "interruptions": 1,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.08642,
+ "cost_per_min_usd": 0.035634,
+ "outcome": "details_sent",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Ended the call without fixing a specific callback time, leaving the lead completely open-ended and uncommitted.",
+    "quote": "Jab bhi aapka decision ho, aap batayein – hum aage badhenge. Have a good day!",
+    "at_s": 133,
+    "better": "Bilkul sir, aap wife ke saath discuss kar lijiye. Main saari details WhatsApp pe bhej rahi hoon—kya main kal shaam 8 baje call karoon aapko?"
+   },
+   {
+    "issue": "Failed to mention TCS or clarify what 'sab mila ke' truly covers, missing the chance to build trust with a budget-conscious buyer.",
+    "quote": "Ismein visa, flights, sightseeing sab cover ho jata hai, toh aapka budget bhi maintain rahega.",
+    "at_s": 94,
+    "better": "Yeh ₹4,59,000 GST ke saath hai. Sirf 2% TCS government charge extra lagega jo ITR mein adjust ho jaata hai, aur Jungfraujoch jaisi optional activities alag se hoti hain."
+   },
+   {
+    "issue": "Blurted out an expensive customized package at ₹6,10,000 without first qualifying budget, immediately alarming the customer.",
+    "quote": "Agar aap Air France aur Etihad ki flights lete hain, toh total padega roughly ₹6,10,000, jisme ₹2,24,000 abhi pay karne honge.",
+    "at_s": 36,
+    "better": "Sir, customized tour flights ke saath 6 lakh tak chala jaata hai, par hamare paas 4.2 se 4.6 lakh mein full package group tours bhi hain. Aapka roughly kitna budget frame hai?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Gracefully accepted the customer's boundary about discussing with his wife without applying annoying sales pressure.",
+    "quote": "No problem, sir! Bilkul sahi hai, pehle aaram se discuss kar lijiye."
+   },
+   {
+    "what": "Quickly pivoted to suitable group tours within the customer's stated 5 lakh limit once he pushed back on price.",
+    "quote": "Agar aapka budget 5 lakh tak hai, toh hum group tours dekh sakte hain. Jaise, 'Europe for All' group tour flights ke saath aapko around ₹4,59,000 padega."
+   }
+  ],
+  "voice": "Ria has a pleasant, warm, and natural conversational tone with clear Hindi articulation. However, her passive closing lacked sales firmness and allowed the prospect to slip away without an appointment."
+ }
+}

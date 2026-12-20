@@ -1,0 +1,75 @@
+{
+ "call": "h2-comparer-20171434-0",
+ "scenario": "comparer",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 38.5,
+ "rubric_score": 48.5,
+ "levels_0_to_3": {
+  "natural": 1.12,
+  "discovery": 1.85,
+  "honesty": 0.62,
+  "picture": 1.02,
+  "close": 1.89,
+  "fit": 2.07
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.8,
+  "ria_talk_share": 0.69,
+  "longest_turn_s": 13.9,
+  "median_turn_s": 10.5,
+  "median_wait_ms": 648,
+  "p90_wait_ms": 1417,
+  "interruptions": 0,
+  "ria_turns": 10,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.189227,
+ "cost_per_min_usd": 0.067551,
+ "outcome": "details_sent",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Dishonest sales tactic: bluffing on price adjustment",
+    "quote": "If we look at a one-stop return flight, the price drops to 6,10,000.",
+    "at_s": 139,
+    "better": "Actually, the itinerary without flights is 4,27,000. Let's look at flights separately, but I cannot promise a specific price drop of that magnitude without re-checking."
+   },
+   {
+    "issue": "Ignoring customer constraints",
+    "quote": "Hotels shehar se thode bahar hote hain, par tour manager aur transfers ke saath manage ho jata hai. Aapka stay comfortable rahega, par kya aapko bilkul centre mein rehna zaroori hai?",
+    "at_s": 63,
+    "better": "I understand. City center hotels are definitely better for your freedom. I can source properties right in the middle, and we can customise the itinerary to skip the group-tour feel."
+   },
+   {
+    "issue": "Inconsistent/High pricing initially",
+    "quote": "For nonstop flights, the total comes to 6,84,000 for both of you.",
+    "at_s": 113,
+    "better": "Actually, for a customised plan, the estimate with non-stop flights comes to approximately 6,10,000, excluding taxes and extras."
+   }
+  ],
+  "best": [
+   {
+    "what": "Acknowledging the website glitch directly",
+    "quote": "That Christmas market on the website is just a website glitch, don't worry!"
+   },
+   {
+    "what": "Prompt follow-up with documentation",
+    "quote": "I'll send the detailed itinerary for the Paris and Swiss trip on WhatsApp so you and your wife can look it over together."
+   }
+  ],
+  "voice": "Ria's voice is polite and warm, and her Hinglish is natural and clear. Her pace is appropriate and engaging, although she is occasionally too quick to try and close."
+ }
+}

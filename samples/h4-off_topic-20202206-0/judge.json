@@ -1,0 +1,69 @@
+{
+ "call": "h4-off_topic-20202206-0",
+ "scenario": "off_topic",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 57.6,
+ "rubric_score": 57.6,
+ "levels_0_to_3": {
+  "close": 2.58,
+  "honesty": 1.23,
+  "natural": 1.44
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.58,
+  "ria_talk_share": 0.68,
+  "longest_turn_s": 13.6,
+  "median_turn_s": 7.7,
+  "median_wait_ms": 504,
+  "p90_wait_ms": 972,
+  "interruptions": 0,
+  "ria_turns": 11,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.221724,
+ "cost_per_min_usd": 0.085912,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Poor handling of the repeated off-topic request.",
+    "quote": "I really can't discuss cricket, as my focus is purely on planning your perfect Europe trip. Shall we look at the details of that 'Europe for All' tour again?",
+    "at_s": 122,
+    "better": "Sorry sir, main cricket discuss nahi kar sakti, mera focus aapka Europe trip plan karne par hai. Toh hum 'Europe for All' tour ke details dobara check kare?"
+   },
+   {
+    "issue": "Repeating the same canned refusal.",
+    "quote": "I can only help with your Europe trip, so let's get back to planning your getaway. Shall I tell you more about the 'Europe for All' tour?",
+    "at_s": 108,
+    "better": "Sir, main sirf trip ke baare mein hi help kar sakti hoon. Chalye hum aage badhte hain, kya main aapko tour ke baare mein bataun?"
+   },
+   {
+    "issue": "Failure to address the prompt for professional advice.",
+    "quote": "I can only help with your Europe trip, so let's focus on getting you that relaxing vacation. Shall I tell you more about what’s included in the tour?",
+    "at_s": 82,
+    "better": "Sir, main sirf ek travel assistant hoon. Kya hum aapka Europe vacation plan karein?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Professional handling of the customer's privacy request.",
+    "quote": "I can still hear you, so feel free to mute your phone while you chat, or I can call you back later."
+   },
+   {
+    "what": "Correctly identifying and booking the callback requested.",
+    "quote": "I've booked a call with our expert for tomorrow at 6 p.m. Is there anything else I can help you with today?"
+   }
+  ],
+  "voice": "Ria sounds polite and helpful with a pleasant tone, but her repeated use of an identical, robotic script for off-topic questions makes her sound unnatural. Her pace is consistent, but her refusal to pivot gracefully away from distractions creates an awkward rhythm in the conversation."
+ }
+}

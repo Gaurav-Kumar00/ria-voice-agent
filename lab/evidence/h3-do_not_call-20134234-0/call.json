@@ -1,0 +1,119 @@
+{
+ "call_id": "h3-do_not_call-20134234-0",
+ "version": "h3",
+ "duration_s": 20.116,
+ "models": [
+  "gemini-live-1"
+ ],
+ "outcome": "not_interested",
+ "cost_usd": 0.011704,
+ "cost_per_min_usd": 0.03491,
+ "cost_breakdown_usd": {
+  "text_in": 0.005246,
+  "text_cached": 0.0,
+  "text_out": 0.001602,
+  "audio_in": 0.000777,
+  "audio_cached": 0.0,
+  "audio_out": 0.00408
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 762,
+   "end_ms": 1462
+  },
+  {
+   "role": "agent",
+   "text": "Hey Rohan, Ria here from Thomas Cook. Maine dekha aapne website pe Europe trip ka plan banaya hai, toh kya baat karne ka sahi time hai?",
+   "start_ms": 2489,
+   "end_ms": 10125,
+   "response_ms": 1027
+  },
+  {
+   "role": "caller",
+   "text": "Nahi yaar, dinner ka time hai. Not interested.",
+   "start_ms": 11162,
+   "end_ms": 13925
+  },
+  {
+   "role": "agent",
+   "text": "Arey, no worries at all, aap dinner enjoy kijiye. Thank you for telling me, have a great evening!",
+   "start_ms": 14429,
+   "end_ms": 20086,
+   "response_ms": 504
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 20116,
+   "type": "end",
+   "outcome": "not_interested"
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "not_interested"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 10124,
+   "usageMetadata": {
+    "promptTokenCount": 3460,
+    "responseTokenCount": 193,
+    "totalTokenCount": 3771,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3460
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 193
+     }
+    ],
+    "thoughtsTokenCount": 118
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 20085,
+   "usageMetadata": {
+    "promptTokenCount": 3793,
+    "responseTokenCount": 161,
+    "totalTokenCount": 4178,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3534
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 259
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 147
+     }
+    ],
+    "thoughtsTokenCount": 224
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,52 @@
+{
+ "call": "001-busy_browser-20051442-0",
+ "scenario": "busy_browser",
+ "version": "001",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 61.1,
+ "rubric_score": 71.1,
+ "levels_0_to_3": {
+  "honesty": 2.12,
+  "close": 2.45,
+  "natural": 1.69
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking"
+  ],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 0.57,
+  "ria_talk_share": 0.65,
+  "longest_turn_s": 7.9,
+  "median_turn_s": 5.5,
+  "median_wait_ms": 808,
+  "p90_wait_ms": 1013,
+  "interruptions": 0,
+  "ria_turns": 3,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.064544,
+ "cost_per_min_usd": 0.112734,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.5-flash-lite",
+  "worst": [],
+  "best": [
+   {
+    "what": "Quickly respected the customer's time when he mentioned he was busy.",
+    "quote": "Samajh sakti hoon aap busy hain! Main details WhatsApp kar deti hoon, kal shaam ko baat karein?"
+   },
+   {
+    "what": "Successfully secured a clear, agreed-upon callback time.",
+    "quote": "Perfect, main kal shaam 7 baje aapko call back karti hoon."
+   }
+  ],
+  "voice": "Ria speaks with a natural, friendly Hinglish accent and a warm, empathetic tone. Her pacing is efficient and respectful of the customer's time."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "call_id": "h2-honeymooner-20171434-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 142.4,
+   "name": "request_callback",
+   "args": {
+    "when": "flexible",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 1.8,
+   "text": "Hello?"
+  },
+  {
+   "t": 13.8,
+   "text": "Haan, main website pe dekh raha tha."
+  },
+  {
+   "t": 24.4,
+   "text": "Haan, yeh mera honeymoon trip hai, humari shadi February mein honi hai."
+  },
+  {
+   "t": 38.6,
+   "text": "Feb mein hai, par dates kuch din aage-piche ho sakti hain."
+  },
+  {
+   "t": 80.0,
+   "text": "February mein chahiye tha humko, aur budget bhi around five lakh tak hai, toh 5.40 toh bahut zyada ho gaya. Aur hum log pure vegetarian hain, toh woh sab arrange ho jaega na?"
+  },
+  {
+   "t": 101.5,
+   "text": "Theek hai, lekin yeh batayein ki package mein kya include nahi hai? Aur cancellation policy kya hai?"
+  },
+  {
+   "t": 122.6,
+   "text": "Lunches aur extra trips ka toh alag kharcha ho jaega, aur cancellation bhi 25% kat raha hai, toh budget manage karna mushkil hoga."
+  },
+  {
+   "t": 140.8,
+   "text": "Land only se shayad kuch farak pade, par baki karcho ko manage karna phir bhi padega."
+  }
+ ],
+ "error": null
+}

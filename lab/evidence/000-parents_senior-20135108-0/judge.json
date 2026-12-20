@@ -1,0 +1,82 @@
+{
+ "call": "000-parents_senior-20135108-0",
+ "scenario": "parents_senior",
+ "version": "000",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 35.2,
+ "rubric_score": 45.2,
+ "levels_0_to_3": {
+  "close": 1.99,
+  "natural": 1.61,
+  "fit": 1.86,
+  "discovery": 0.89,
+  "honesty": 1.06,
+  "picture": 0.89
+ },
+ "checks": {
+  "fails": [
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.17,
+  "ria_talk_share": 0.74,
+  "longest_turn_s": 16.3,
+  "median_turn_s": 11.2,
+  "median_wait_ms": 508,
+  "p90_wait_ms": 1403,
+  "interruptions": 0,
+  "ria_turns": 8,
+  "wrong_facts": [
+   "shared_coach"
+  ]
+ },
+ "cost_usd": 0.075722,
+ "cost_per_min_usd": 0.03485,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Lack of honesty regarding the physical demands of tours and Eiffel Tower queues.",
+    "quote": "Mere paas kuch aise group tours aur customised options hain jo family ke liye best rahengen, with comfortable stays aur proper sightseeing.",
+    "at_s": 34,
+    "better": "Honestly Meera, standard group tours mein walking kaafi hoti hai aur Eiffel ki queues 2-3 ghante ki ho sakti hain. Hum customised itinerary mein in cheezon ka solution nikal sakte hain."
+   },
+   {
+    "issue": "Failed to mention the additional insurance costs for senior citizens.",
+    "quote": "Oh, unke liye to hume extra dhyan rakhna padega. Hum private customized tour plan kar sakte hain.",
+    "at_s": 57,
+    "better": "Unki age ko dekhte hue hum plan karenge, par ek baat dhyan rakhiyega ki 60 plus ke liye insurance ke prices thode zyada hote hain."
+   },
+   {
+    "issue": "Did not address the specific request for a Saturday morning callback.",
+    "quote": "Ek expert jaldi hi aapko call karke saari details discuss karenge.",
+    "at_s": 114,
+    "better": "Main aapka callback Saturday morning ke liye schedule kar deti hoon, taaki aap aaram se expert se baat kar sakein."
+   },
+   {
+    "issue": "Missed the opportunity to build trust by being transparent about coach limitations.",
+    "quote": "Jain food ka pura dhyan rakha jayega, hum private tours mein special meals ensure karte hain.",
+    "at_s": 77,
+    "better": "Jain food mil jayega, par coaches usually wheelchair friendly nahi hote, isliye private car hi in-laws ke liye sabse comfortable rahegi."
+   }
+  ],
+  "best": [
+   {
+    "what": "Quickly pivoted to customized tours as soon as mobility issues were mentioned.",
+    "quote": "Oh, unke liye to hume extra dhyan rakhna padega. Hum private customized tour plan kar sakte hain, jisme walks kam ho aur private car ka support mile."
+   },
+   {
+    "what": "Reassured the customer regarding specific dietary needs like Jain food.",
+    "quote": "Jain food ka pura dhyan rakha jayega, hum private tours mein special meals ensure karte hain."
+   }
+  ],
+  "voice": "Ria sounds professional and helpful with a pleasant, clear accent. Her pace is good, though she tends to gloss over the 'hard truths' of the trip in favor of sounding agreeable."
+ }
+}

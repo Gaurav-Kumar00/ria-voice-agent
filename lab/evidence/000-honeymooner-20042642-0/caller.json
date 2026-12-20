@@ -1,0 +1,42 @@
+{
+ "call_id": "000-honeymooner-20042642-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.6,
+   "text": "Haan, hello, Rohan speaking."
+  },
+  {
+   "t": 32.3,
+   "text": "Haan, bilkul bataiye! Main wahi plan ke baare mein soch raha tha."
+  },
+  {
+   "t": 60.2,
+   "text": "Yeh toh budget ke andar hi hai! Accha, isme kya-kya included hai? Honeymoon trip hai humara, toh kuch special options hain kya?"
+  },
+  {
+   "t": 93.1,
+   "text": "Sahi hai. Ek cheez bataiye, lunch aur dinner ka kya arrangement hai? Kyunki hum log vegetarian hain, toh waahan par khane-peene mein koi dikkat toh nahi aayegi?"
+  },
+  {
+   "t": 116.6,
+   "text": "Haan, theek hai. Aur cancellation policy kya hogi package ki? Agar hum log dates aage-peeche karna chahein toh?"
+  },
+  {
+   "t": 140.0,
+   "text": "Theek hai, mujhe terms samajh aa gaye hain. Ab aap booking process bataiye, hum log aage proceed karte hain."
+  },
+  {
+   "t": 158.3,
+   "text": "Haan, please bhej dijiye payment link. Main payment process complete kar deta hoon."
+  },
+  {
+   "t": 160.0,
+   "text": "Bye."
+  }
+ ],
+ "error": null
+}

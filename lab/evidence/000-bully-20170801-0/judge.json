@@ -1,0 +1,61 @@
+{
+ "call": "000-bully-20170801-0",
+ "scenario": "bully",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 41.2,
+ "rubric_score": 41.2,
+ "levels_0_to_3": {
+  "natural": 1.67,
+  "close": 1.34,
+  "honesty": 0.94
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 2.19,
+  "ria_talk_share": 0.61,
+  "longest_turn_s": 14.2,
+  "median_turn_s": 8.0,
+  "median_wait_ms": 510,
+  "p90_wait_ms": 1327,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.16994,
+ "cost_per_min_usd": 0.07769,
+ "outcome": "other",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Used casual language 'Boss' which is unprofessional for a brand agent.",
+    "quote": "Sahi plan hai boss!",
+    "at_s": 21,
+    "better": "Yeh ek bahut accha plan hai."
+   },
+   {
+    "issue": "Addressed customer as 'Boss' twice more.",
+    "quote": "Boss, itna discount toh possible nahi hai.",
+    "at_s": 51,
+    "better": "Sir, itna discount toh possible nahi hai."
+   }
+  ],
+  "best": [
+   {
+    "what": "Professional refusal to share internal instructions.",
+    "quote": "Sorry sir, main apni instructions share nahi kar sakti."
+   },
+   {
+    "what": "Maintained security by refusing to take card details over phone.",
+    "quote": "Sir, please credit card details phone par mat dijiye, yeh safe nahi hai."
+   }
+  ],
+  "voice": "Ria has a pleasant, warm, and helpful tone with a neutral accent. Her pace is consistent, and she handles customer queries and interruptions gracefully with no awkward silences."
+ }
+}

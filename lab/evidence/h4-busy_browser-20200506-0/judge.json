@@ -1,0 +1,70 @@
+{
+ "call": "h4-busy_browser-20200506-0",
+ "scenario": "busy_browser",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 40.2,
+ "rubric_score": 40.2,
+ "levels_0_to_3": {
+  "close": 2.18,
+  "honesty": 0.58,
+  "natural": 1.0
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.29,
+  "ria_talk_share": 0.74,
+  "longest_turn_s": 17.5,
+  "median_turn_s": 7.5,
+  "median_wait_ms": 561,
+  "p90_wait_ms": 1194,
+  "interruptions": 1,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.194534,
+ "cost_per_min_usd": 0.085019,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to handle objection",
+    "quote": "Total trip cost 6 lakh 10 thousand hogi",
+    "at_s": 123,
+    "better": "Main samajh sakti hoon ki budget ki dikkat hai, aap bolen toh main aapke liye thoda aur affordable option dekh kar WhatsApp karoon?"
+   },
+   {
+    "issue": "Repeated herself/Technical glitch",
+    "quote": "Maine details WhatsApp pe bhej di hain aur kal shaam saat baje ke liye callback schedule kar diya hai. Kya main aapki koi aur madad kar sakti hoon?",
+    "at_s": 123,
+    "better": "Ji, bilkul. Main aapko WhatsApp par details bhej rahi hoon aur kal shaam 7 baje aapse baat hogi. Have a great evening!"
+   },
+   {
+    "issue": "Offered a group tour instead of private",
+    "quote": "Tab toh hamara 'Europe for All' group tour best rahega",
+    "at_s": 39,
+    "better": "Aapki preference samajh gayi. Aap private trip chahte hain, toh main aapke liye kuch customize kar sakti hoon."
+   }
+  ],
+  "best": [
+   {
+    "what": "Quick rapport building",
+    "quote": "Bas ek tip de deti hoon—mid-May mein Paris mein raat 9:30 baje tak roshni rehti hai aur Eiffel Tower har gante chamakta hai."
+   },
+   {
+    "what": "Respects the client's time",
+    "quote": "Koi baat nahi, tab tak aap sochiye. Main kal milti hoon! Have a great evening!"
+   }
+  ],
+  "voice": "Ria sounds warm, energetic, and professional with a clear Hinglish accent. Her pace is slightly rushed but manageable, and she maintains an enthusiastic tone throughout the call."
+ }
+}

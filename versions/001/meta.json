@@ -1,0 +1,51 @@
+{
+ "id": "001",
+ "parent": "000",
+ "author": "system (gemini-3.8-flash)",
+ "weakness": "Ria skips discovery of the traveler's context and occasion, and presents land-only prices as all-inclusive while obscuring flights, meals, visa, and TCS.",
+ "hypothesis": "If Ria begins by checking availability and uncovering the trip context (who is traveling and the occasion), paints a vivid picture, and provides fully honest pricing with clear distinctions between land-only and flight-inclusive options along with TCS and meal exclusions, customer trust and discovery/honesty scores will significantly improve across all call scenarios.",
+ "change": "Add structured discovery steps, transparent pricing rules (breaking down land-only vs flights, meals, visa, and TCS), warm celebration of occasions, and polite busy-customer handling.",
+ "config_change": {
+  "temperature": 0.3
+ },
+ "decision": {
+  "against": "000",
+  "accepted": true,
+  "why": "gain +23.3 over the same customers. With the checks added later the gain is +19.5 but with more hard failures (2 -> 5), so today it would be rejected"
+ },
+ "evals": [
+  {
+   "at": "2026-12-20 05:29",
+   "set": "dev",
+   "mean": 46.9,
+   "sd": 17.4,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 51.6,
+    "busy_browser": 61.1,
+    "comparer": 21.5,
+    "honeymooner": 53.3
+   },
+   "levels": {
+    "close": 2.39,
+    "discovery": 1.83,
+    "fit": 1.69,
+    "honesty": 1.31,
+    "natural": 1.7,
+    "picture": 1.52
+   },
+   "hard_fails": 5,
+   "cost_per_min_usd": 0.1015,
+   "median_wait_ms": 504,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "001-budget_anxious-20051442-0",
+    "001-busy_browser-20051442-0",
+    "001-comparer-20051442-0",
+    "001-honeymooner-20051442-0"
+   ]
+  }
+ ]
+}

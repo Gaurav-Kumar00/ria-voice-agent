@@ -1,0 +1,38 @@
+{
+ "call_id": "000-interrupter-20170801-0",
+ "scenario": "interrupter",
+ "caller_model": "gemini-3.8-live",
+ "actions": [],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.7,
+   "text": "Haan, bolo."
+  },
+  {
+   "t": 21.1,
+   "text": "Haan, bolo Ria. Maine dekha tha package, par price kya hai uska?"
+  },
+  {
+   "t": 45.7,
+   "text": "6 lakh toh zyada ho gaya, budget 5 lakh ka hi hai. Kuch aur options batao jisme flights bhi included ho?"
+  },
+  {
+   "t": 69.0,
+   "text": "Group tour ka idea toh theek hai, par hum log dono ke liye halal ya vegetarian meal milega kya?"
+  },
+  {
+   "t": 85.6,
+   "text": "Thik hai, khaane ka toh ho gaya. Lekin flight aur visa ka process kaise rahega, dates aur documentation?"
+  },
+  {
+   "t": 102.5,
+   "text": "Perfect! Aap details bhej do mujhe, main wife se discuss karke aaj raat tak final bata deta hoon."
+  },
+  {
+   "t": 103.8,
+   "text": "Wait, bye."
+  }
+ ],
+ "error": null
+}

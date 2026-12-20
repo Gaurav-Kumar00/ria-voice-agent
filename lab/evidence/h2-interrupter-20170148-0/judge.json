@@ -1,0 +1,73 @@
+{
+ "call": "h2-interrupter-20170148-0",
+ "scenario": "interrupter",
+ "version": "h2",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 40.7,
+ "rubric_score": 40.7,
+ "levels_0_to_3": {
+  "discovery": 0.34,
+  "fit": 2.35,
+  "honesty": 0.72,
+  "natural": 1.38,
+  "picture": 0.64,
+  "close": 2.03
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.55,
+  "ria_talk_share": 0.74,
+  "longest_turn_s": 19.2,
+  "median_turn_s": 12.8,
+  "median_wait_ms": 505,
+  "p90_wait_ms": 1119,
+  "interruptions": 0,
+  "ria_turns": 5,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.063134,
+ "cost_per_min_usd": 0.040744,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Ria failed to mention that Halal food is not confirmed, which was a specific requirement for a 'great call' and a priority for the customer.",
+    "quote": "Aur haan, saato din Indian dinners mein veg aur Jain options bhi milenge.",
+    "at_s": 66,
+    "better": "Dinner mein Indian veg aur Jain options milenge, par Halal confirmed nahi hota group packages mein. Kya main iska alternative check karoon?"
+   },
+   {
+    "issue": "She repeated the package name, dates, and price unnecessarily to a customer who values speed and clear, non-repetitive answers.",
+    "quote": "Aapke liye Europe for All best rahega jo 16 May se shuru ho raha hai, 4,59,000 mein.",
+    "at_s": 39,
+    "better": "Dates perfect hain! Visa ke liye 2-3 mahine pehle start karenge toh ho jayega. Is package mein dinners included hain."
+   },
+   {
+    "issue": "Ria ignored the customer's specific request for an email, pushing WhatsApp instead without acknowledging his preference.",
+    "quote": "Main aapko WhatsApp par saari details bhej deti hoon taaki aap aaram se dekh sakein.",
+    "at_s": 86,
+    "better": "Zaroor, main aapko email kar deti hoon aur easy access ke liye WhatsApp par bhi copy bhej doongi."
+   }
+  ],
+  "best": [
+   {
+    "what": "Ria accurately identified the best package based on the customer's budget and travel dates on the first attempt.",
+    "quote": "Aapka panch lakh ka budget hai toh Europe for All perfect rahega."
+   },
+   {
+    "what": "She provided a clear, direct answer regarding the logistics of staying in hotels further from the city center.",
+    "quote": "Group tour manager hote hain na, toh woh aapko daily sightseeing ke liye shared coach mein le jayenge, koi dikkat nahi aayegi."
+   }
+  ],
+  "voice": "Ria sounds warm and professional with a natural Indian accent. However, her pace is slightly too slow for this specific customer, and she sounds a bit scripted because of the repetitive information."
+ }
+}

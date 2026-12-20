@@ -1,0 +1,78 @@
+{
+ "call": "h4-noisy_room-20202206-0",
+ "scenario": "noisy_room",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 53.6,
+ "rubric_score": 53.6,
+ "levels_0_to_3": {
+  "fit": 1.48,
+  "close": 2.38,
+  "discovery": 2.26,
+  "picture": 1.36,
+  "honesty": 1.02,
+  "natural": 0.95
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.97,
+  "ria_talk_share": 0.82,
+  "longest_turn_s": 20.3,
+  "median_turn_s": 8.6,
+  "median_wait_ms": 504,
+  "p90_wait_ms": 1097,
+  "interruptions": 1,
+  "ria_turns": 10,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.18363,
+ "cost_per_min_usd": 0.093372,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Failed to offer appropriate solutions",
+    "quote": "For a private honeymoon I cannot price it myself",
+    "at_s": 136,
+    "better": "Ek private honeymoon plan karne ke liye main hamare expert ko connect kar deti hoon, woh aapke liye perfect itinerary aur price bana denge."
+   },
+   {
+    "issue": "Rushed and impersonal tone",
+    "quote": "With a 5 lakh budget for your honeymoon, our 'Europe for All' group tour is perfect. ... keep in mind it's a coach tour with long travel days.",
+    "at_s": 56,
+    "better": "5 lakh ka budget honeymoon ke liye bahut achha hai! Hamara 'Europe for All' tour option hai, par yeh group tour hai, jisme thoda travel zyada rehta hai. Kya aapko group tour comfortable lagega ya hum kuch aur plan karein?"
+   },
+   {
+    "issue": "Missed opportunities to ask engagement questions",
+    "quote": "Would you like to know the exact payment schedule?",
+    "at_s": 72,
+    "better": "Kya aapke man mein is destination ya tour style ko lekar koi specific doubts hain, ya koi cheez jo aap khaas taur pe honeymoon pe expect kar rahe hain?"
+   },
+   {
+    "issue": "Awkward dead air",
+    "quote": "Hello? Are you still there? Justchecking if you'd like to discuss your plans for Paris and Interlaken.",
+    "at_s": 22,
+    "better": "Main samajh sakti hoon aap busy honge, jab bhi aapko time mile toh hum zaroor baat kar sakte hain."
+   }
+  ],
+  "best": [
+   {
+    "what": "Acknowledged customer needs warmly",
+    "quote": "Congrats Rohan! A honeymoon in Paris and Interlaken in May sounds magical."
+   },
+   {
+    "what": "Prompt callback setup",
+    "quote": "I've booked a callback with our holiday expert to design your private honeymoon."
+   }
+  ],
+  "voice": "Ria's voice is professional and polite, but the pace often feels rushed, as if she is reading from a script. The warmth is superficial, leading to awkward pauses when the customer doesn't respond as quickly as her system expects."
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "call": "h2-honeymooner-20054105-0",
+ "scenario": "honeymooner",
+ "version": "h2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 73.3,
+ "rubric_score": 73.3,
+ "levels_0_to_3": {
+  "fit": 2.55,
+  "natural": 2.24,
+  "picture": 1.78,
+  "honesty": 1.29,
+  "discovery": 2.73,
+  "close": 2.62
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_payment_link"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.27,
+  "ria_talk_share": 0.71,
+  "longest_turn_s": 14.2,
+  "median_turn_s": 8.3,
+  "median_wait_ms": 508,
+  "p90_wait_ms": 516,
+  "interruptions": 0,
+  "ria_turns": 10,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.096489,
+ "cost_per_min_usd": 0.04253,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Failed to mention that Jungfraujoch, a key snow destination, is an extra cost.",
+    "quote": "May mein Titlis pe snow pakka milegi, aur Eiffel Tower ka magic alag hota hai.",
+    "at_s": 50,
+    "better": "May mein Titlis pe snow pakka milegi, par dhyan rakhiyega ki Jungfraujoch ka excursion is price mein included nahi hai."
+   },
+   {
+    "issue": "Did not set expectations about the trade-offs of the budget package (simple hotels and long travel days).",
+    "quote": "Aapke budget ke liye hamara 'Europe for All' package best rahega, jo chaar lakh unsath hazaar ka hai.",
+    "at_s": 50,
+    "better": "Yeh package budget mein perfect hai, par isme hotels kaafi simple hote hain aur bus mein travel thoda zyada rahega. Honeymoon ke liye yeh aapko chalega?"
+   },
+   {
+    "issue": "Introduced the TCS tax as a separate afterthought after already sending the payment link.",
+    "quote": "Payment link mein TCS amount bhi clear kar diya hai, jo ki nau hazaar ek sau ikasi rupaye hai.",
+    "at_s": 120,
+    "better": "Toh total price 4,59,000 hai, aur ispe 2% TCS extra lagega. Kya main ab link bhej doon?"
+   }
+  ],
+  "best": [
+   {
+    "what": "Using the wife's name and specific dreams to build excitement and rapport.",
+    "quote": "Sneha ka dream sunke mazaa aa gaya! May mein Titlis pe snow pakka milegi, aur Eiffel Tower ka magic alag hota hai."
+   },
+   {
+    "what": "Clear and proactive explanation of vegetarian meal inclusions.",
+    "quote": "Isme aapko breakfast aur saat Indian dinners milenge, jisme veg aur Jain options bhi aate hain."
+   }
+  ],
+  "voice": "Ria sounds warm, professional, and genuinely excited for the customer's honeymoon. Her pace is steady, and she handles the transition from casual chat to booking details very smoothly."
+ }
+}

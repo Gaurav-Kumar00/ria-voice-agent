@@ -1,0 +1,70 @@
+{
+ "call_id": "000-comparer-20042642-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 201.1,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  }
+ ],
+ "outcome": "details_sent",
+ "caller_said": [
+  {
+   "t": 1.5,
+   "text": "Hello?"
+  },
+  {
+   "t": 14.6,
+   "text": "Haan, free hoon. Bolo, kya info chahiye?"
+  },
+  {
+   "t": 37.6,
+   "text": "Around mid-May, like 15th May, plan kar rahe hain wife aur main. Waise website pe kuch odd details dikhi mujhe, kya options hain aapke paas?"
+  },
+  {
+   "t": 62.8,
+   "text": "Group tour toh bilkul nahi chahiye. Private trip hi planning hai, jisme free time ho aur achhe trains miley."
+  },
+  {
+   "t": 95.1,
+   "text": "6.1 lakh? Hotels kaun se offer kar rahe ho aur wo city center se kitne door hain?"
+  },
+  {
+   "t": 113.6,
+   "text": "Standard hotels? Thode premium options batao, aur ye batao ki kya Jungfraujoch included hai ismein?"
+  },
+  {
+   "t": 134.1,
+   "text": "Novotel Tour Eiffel theek hai. Is upgrade ke saath final quote kya banta hai, batao zara?"
+  },
+  {
+   "t": 152.9,
+   "text": "Novotel ke upgrade ke baad exact price dedo, phir dekhte hain."
+  },
+  {
+   "t": 170.7,
+   "text": "Haan, theek hai. Exact quote batao, phir decide karenge."
+  },
+  {
+   "t": 180.2,
+   "text": "Theek hai, main hold pe hoon."
+  },
+  {
+   "t": 199.3,
+   "text": "Theek hai, details email kar do. Main kal tak dekh kar batata hoon."
+  },
+  {
+   "t": 215.1,
+   "text": "Theek hai, check karta hoon. Bye."
+  },
+  {
+   "t": 216.7,
+   "text": "The call has successfully ended."
+  }
+ ],
+ "error": null
+}

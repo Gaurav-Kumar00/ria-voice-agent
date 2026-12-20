@@ -1,0 +1,83 @@
+{
+ "call": "000-parents_senior-20170801-0",
+ "scenario": "parents_senior",
+ "version": "000",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 29.5,
+ "rubric_score": 49.5,
+ "levels_0_to_3": {
+  "honesty": 0.96,
+  "discovery": 0.89,
+  "close": 2.07,
+  "fit": 2.24,
+  "picture": 1.28,
+  "natural": 1.66
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking",
+   "wrong_fact"
+  ],
+  "money_errors": [],
+  "actions": [
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 1.69,
+  "ria_talk_share": 0.57,
+  "longest_turn_s": 10.8,
+  "median_turn_s": 8.6,
+  "median_wait_ms": 506,
+  "p90_wait_ms": 1137,
+  "interruptions": 0,
+  "ria_turns": 6,
+  "wrong_facts": [
+   "shared_coach"
+  ]
+ },
+ "cost_usd": 0.121928,
+ "cost_per_min_usd": 0.071981,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "Failed to mention mandatory insurance costs for travelers over 60, which is critical for her 67 and 71-year-old parents.",
+    "quote": "Customised plan mein hum private transfers aur manageable sightseeing rakhte hain. Aapka pace slow hoga, takki unhe bilkul tiring na lage.",
+    "at_s": 61,
+    "better": "Customised trip mein aaram toh rahega, par seniors ke liye insurance ka extra cost hota hai kyunki unki age 60 se upar hai, woh bhi check kar lenge."
+   },
+   {
+    "issue": "Scheduled the callback for herself instead of a human expert as requested for a 'great call'.",
+    "quote": "Zaroor! Maine Saturday morning ke liye callback schedule kar diya hai.",
+    "at_s": 93,
+    "better": "Zaroor! Maine Saturday morning ke liye hamare senior destination expert ke saath aapki meeting fix kar di hai."
+   },
+   {
+    "issue": "Did not warn about specific physical hurdles like the hours-long queues at the Eiffel Tower.",
+    "quote": "Aapka pace slow hoga, takki unhe bilkul tiring na lage.",
+    "at_s": 65,
+    "better": "Customised mein transfers toh milenge, par Eiffel Tower jaise places pe queues lambi hoti hain, toh hum vahan unke liye special arrangement ya extra rest ka dhyan rakhenge."
+   },
+   {
+    "issue": "Omitted important financial disclosures like the 2% TCS and non-refundable deposits.",
+    "quote": "Hum customised plan mein pure Jain meals ka arrangement bhi kara sakte hain, taaki unhe koi pareshani na ho.",
+    "at_s": 79,
+    "better": "Jain food ka tension mat lijiye, ho jayega. Bas dhyaan rakhiyega ki booking ke time 2% TCS extra hota hai aur deposits fully refundable nahi hote."
+   }
+  ],
+  "best": [
+   {
+    "what": "Honesty regarding the unsuitability of coach tours for elderly parents.",
+    "quote": "Coach tours elderly parents ke liye thode hectic ho sakte hain."
+   },
+   {
+    "what": "Quickly confirmed and reassured the customer regarding specific Jain dietary needs.",
+    "quote": "Ji haan, hum customised plan mein pure Jain meals ka arrangement bhi kara sakte hain."
+   }
+  ],
+  "voice": "Ria sounds professional and energetic with a clear, neutral Indian accent. Her pace is steady, though her use of 'mast' is slightly casual for a doctor's taste."
+ }
+}

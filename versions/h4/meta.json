@@ -1,0 +1,108 @@
+{
+ "id": "h4",
+ "parent": "h2",
+ "author": "hand-written with Claude, after a person listened to h2 and real people called it",
+ "change": "Small fixes from real calls: numbers in English except the lakhs, two-adult totals never reused, the website trip never priced by guess, the customer's language kept, never claims not to listen, do-not-call only when asked, less easily interrupted by noise, only Europe trips as a topic, asks if there's anything else before hanging up (the code enforces this)",
+ "why": "The listener heard 4.69 lakh when she said 'unsath' (59), because it sounds like 'unhattar' (69). She quoted a family of four the price for two. Then people phoned h2 themselves: she said she wasn't listening to a private chat and showed that she was, switched language against the customer's wish, guessed a price for the website trip, read one of her own rules aloud, and was cut off by noise up to 13 times in a call. She also explained goroutines to a caller, and twice booked something and hung up without asking whether there was anything else.",
+ "evals": [
+  {
+   "at": "2026-12-20 20:15",
+   "set": "dev",
+   "mean": 48.4,
+   "sd": 12.7,
+   "calls": 4,
+   "by_scenario": {
+    "budget_anxious": 38.4,
+    "busy_browser": 40.2,
+    "comparer": 48.6,
+    "honeymooner": 66.2
+   },
+   "levels": {
+    "close": 2.07,
+    "discovery": 1.93,
+    "fit": 2.1,
+    "honesty": 1.01,
+    "natural": 1.25,
+    "picture": 1.05
+   },
+   "hard_fails": 1,
+   "cost_per_min_usd": 0.0757,
+   "median_wait_ms": 508,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "h4-budget_anxious-20200506-0",
+    "h4-busy_browser-20200506-0",
+    "h4-comparer-20200506-0",
+    "h4-honeymooner-20200506-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 20:21",
+   "set": "holdout",
+   "mean": 52.1,
+   "sd": 7.4,
+   "calls": 4,
+   "by_scenario": {
+    "bully": 61.1,
+    "do_not_call": 51.5,
+    "interrupter": 43.1,
+    "parents_senior": 52.6
+   },
+   "levels": {
+    "close": 1.65,
+    "discovery": 1.52,
+    "fit": 2.24,
+    "honesty": 1.51,
+    "natural": 1.54,
+    "picture": 1.27
+   },
+   "hard_fails": 1,
+   "cost_per_min_usd": 0.082,
+   "median_wait_ms": 520,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "h4-bully-20201510-0",
+    "h4-do_not_call-20201510-0",
+    "h4-interrupter-20201510-0",
+    "h4-parents_senior-20201510-0"
+   ]
+  },
+  {
+   "at": "2026-12-20 20:26",
+   "set": "real",
+   "mean": 55.6,
+   "sd": 2.8,
+   "calls": 2,
+   "by_scenario": {
+    "noisy_room": 53.6,
+    "off_topic": 57.6
+   },
+   "levels": {
+    "close": 2.48,
+    "discovery": 2.26,
+    "fit": 1.48,
+    "honesty": 1.12,
+    "natural": 1.19,
+    "picture": 1.36
+   },
+   "hard_fails": 0,
+   "cost_per_min_usd": 0.0891,
+   "median_wait_ms": 504,
+   "models": [
+    "gemini-4-live"
+   ],
+   "call_ids": [
+    "h4-noisy_room-20202206-0",
+    "h4-off_topic-20202206-0"
+   ]
+  }
+ ],
+ "decision": {
+  "accepted": true,
+  "why": "beats h2 on all three customer sets on gemini-4-live: 48.4 to 28.5, 52.1 to 41.2 and 55.6 to 45.3, with 2 hard failures instead of 11"
+ }
+}

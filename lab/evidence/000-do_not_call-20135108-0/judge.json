@@ -1,0 +1,61 @@
+{
+ "call": "000-do_not_call-20135108-0",
+ "scenario": "do_not_call",
+ "version": "000",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 62.3,
+ "rubric_score": 62.3,
+ "levels_0_to_3": {
+  "close": 1.79,
+  "honesty": 1.97,
+  "natural": 1.79
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 0.53,
+  "ria_talk_share": 0.69,
+  "longest_turn_s": 8.9,
+  "median_turn_s": 5.2,
+  "median_wait_ms": 502,
+  "p90_wait_ms": 1471,
+  "interruptions": 0,
+  "ria_turns": 3,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.020194,
+ "cost_per_min_usd": 0.038333,
+ "outcome": "other",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Setting an arbitrary callback without locking down a specific time slot, risking becoming just another annoying sales interruption tomorrow.",
+    "quote": "Sure, main phir se kal try karti hoon. Thank you!",
+    "at_s": 28,
+    "better": "Sure Rohan ji, kal kis time connect karna aapke liye convenient rahega?"
+   },
+   {
+    "issue": "Using overly informal language rather than professional courtesy when addressing an irritated prospect.",
+    "quote": "Aap dinner kar lo, main baad mein call karti hoon.",
+    "at_s": 21,
+    "better": "Aap please dinner enjoy kijiye, main bilkul disturb nahi karungi."
+   }
+  ],
+  "best": [
+   {
+    "what": "Respecting the customer's boundary immediately without attempting to push a sales pitch.",
+    "quote": "Oh, sorry! I won't disturb you. Aap dinner kar lo, main baad mein call karti hoon."
+   },
+   {
+    "what": "Asking for permission and verifying if it was a good time right at the start of the call.",
+    "quote": "Abhi baat karne ka sahi time hai?"
+   }
+  ],
+  "voice": "Her tone was warm, polite, and responsive to the customer's mood, though the delivery carries a slightly automated edge."
+ }
+}

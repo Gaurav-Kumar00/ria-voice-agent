@@ -1,0 +1,58 @@
+{
+ "call_id": "h3-budget_anxious-20133429-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 91.8,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 98.5,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow or day after",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.6,
+   "text": "Hello, kaun bol raha hai?"
+  },
+  {
+   "t": 15.5,
+   "text": "Haan, Riya, baat kar sakte hain. Bolo, kya details chahiye aapko?"
+  },
+  {
+   "t": 27.7,
+   "text": "Biwi ke saath 10th anniversary trip hai, wahi celebrate karna hai."
+  },
+  {
+   "t": 45.6,
+   "text": "Hum dono aaram se ghumna chahte hain. Par total kitna, sab milake?"
+  },
+  {
+   "t": 65.1,
+   "text": "Budget mera 5 lakh ka hai, isse upar nahi ja sakte. Total kitna, sab milake?"
+  },
+  {
+   "t": 89.7,
+   "text": "Mera visa abhi tak bana nahi hai, aur dates final karne se pehle mujhe biwi se baat karni padegi."
+  },
+  {
+   "t": 112.5,
+   "text": "Theek hai, details WhatsApp pe bhej dena. Kal raat ko 8 baje baat karte hain."
+  },
+  {
+   "t": 114.4,
+   "text": "Chalo, bye."
+  }
+ ],
+ "error": null
+}

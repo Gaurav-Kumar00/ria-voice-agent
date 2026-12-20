@@ -1,0 +1,75 @@
+{
+ "call": "001-budget_anxious-20051442-0",
+ "scenario": "budget_anxious",
+ "version": "001",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 51.6,
+ "rubric_score": 61.6,
+ "levels_0_to_3": {
+  "natural": 1.87,
+  "close": 2.67,
+  "discovery": 2.46,
+  "fit": 2.06,
+  "honesty": 1.06,
+  "picture": 0.96
+ },
+ "checks": {
+  "fails": [
+   "ended_without_asking"
+  ],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.07,
+  "ria_talk_share": 0.73,
+  "longest_turn_s": 15.1,
+  "median_turn_s": 8.9,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 508,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.209125,
+ "cost_per_min_usd": 0.101034,
+ "outcome": "callback_booked",
+ "critique": {
+  "model": "gemini-3.8-flash",
+  "worst": [
+   {
+    "issue": "Hidden costs omitted after a direct question about all-inclusive price; failed to mention 2% TCS and Jungfraujoch exclusion",
+    "quote": "Agar aap fixed group tour consider karein, jaise hamara 'Europe for All', toh flights milakar bhi total budget lagbhag 4,59,000 baithega, jo aapke 5 lakh के दायरे में है।",
+    "at_s": 73,
+    "better": "Europe for All mein flights, visa aur GST mila kar total 4,59,000 hai. Bas 2% TCS extra aayega jo tax return mein wapas mil jata hai, aur Jungfraujoch excursion optional extra rehta hai."
+   },
+   {
+    "issue": "Gave a customised estimate without upfront clarity on exclusions like visa, dinners, or tips",
+    "quote": "Customised trip ke liye, land package kareeb 4,27,000 mein padega do adults ke liye, jismein hotels, breakfast, TGV train aur Swiss Pass included hai. Flights add karke smart value options ke saath yeh total lagbhag 6,10,000 tak jaata hai.",
+    "at_s": 50,
+    "better": "Customised trip flights ke saath lagbhag 6,10,000 baithegi, par dhyan rahe isme visa, lunch-dinner aur tips included nahi hote."
+   },
+   {
+    "issue": "Contradictory and unnatural sign-off that sounds like an unedited script glitch",
+    "quote": "शुभ रात्रि, आपका दिन शुभ रहे!",
+    "at_s": 121,
+    "better": "Shubh raatri Rohan ji, kal raat 8 baje aapse baat hoti hai!"
+   }
+  ],
+  "best": [
+   {
+    "what": "Handled the objection gracefully without being pushy about immediate payment",
+    "quote": "कोई बात नहीं, बिल्कुल चर्चा कर लीजिए। मैं आपको 'Europe for All' टूर की डिटेल्स WhatsApp कर देती हूँ ताकि आप आराम से देख सकें।"
+   },
+   {
+    "what": "Built warm rapport by acknowledging their milestone anniversary enthusiastically",
+    "quote": "Arre waah, 10th anniversary! Heartiest congratulations Rohan ji! Yeh toh bohot hi special milestone hai."
+   }
+  ],
+  "voice": "Ria speaks with genuine warmth, cheerful energy, and clear Hindi-English code-switching. Her pacing is pleasant, though the contradictory sign-off at the very end breaks the illusion of a natural conversation."
+ }
+}

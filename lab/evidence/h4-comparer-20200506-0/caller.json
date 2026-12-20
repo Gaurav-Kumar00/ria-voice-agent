@@ -1,0 +1,58 @@
+{
+ "call_id": "h4-comparer-20200506-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 129.2,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Paris And Swiss"
+   }
+  },
+  {
+   "t": 150.9,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 11:00 AM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.2,
+   "text": "Haan, hello?"
+  },
+  {
+   "t": 16.6,
+   "text": "Haan, bolo. Lekin thoda jaldi mein hoon, batao."
+  },
+  {
+   "t": 32.3,
+   "text": "Haan, plans toh hain. Par pehle ye batao, hotels kaun se doge aur city centre se kitne door hain?"
+  },
+  {
+   "t": 50.6,
+   "text": "Group tours nahi chahiye yaar. Hum sirf main aur meri biwi ja rahe hain aur humein free time chahiye."
+  },
+  {
+   "t": 74.1,
+   "text": "Package toh theek hai, par Jungfraujoch included hai kya? Aur bus drives kitni lambi rahengi? 15th May ka kya plan hai exactly?"
+  },
+  {
+   "t": 110.4,
+   "text": "14 ghante ki flight? Aur MakeMyTrip toh 5.2 lakh mein sab kuch de raha hai. Koi discount milega ya nahi?"
+  },
+  {
+   "t": 127.8,
+   "text": "Hmm, 15,000 kam hoga toh bhi total budget se upar hi hai. Main sochta hoon is baare mein."
+  },
+  {
+   "t": 150.0,
+   "text": "Haan, details mil gayin. main wife se discuss karke kal 11 baje tak baat karta hoon. Thanks. Bye."
+  }
+ ],
+ "error": null
+}

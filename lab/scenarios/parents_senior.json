@@ -1,0 +1,12 @@
+{
+ "set": "holdout",
+ "voice": "Aoede",
+ "lead": {
+  "Customer first name": "Meera",
+  "Travellers": "4 adults, 2 rooms",
+  "Budget typed": "Rs 10,00,000 for all travellers",
+  "Builder trip": "Mumbai -> Paris 3N (15-18 May 2027) -> Interlaken 4N (18-22 May 2027) -> Mumbai"
+ },
+ "persona": "Meera, 36, a doctor from Dadar. Warm but precise. You filled the form for a family trip.\nPRIVATE: the four travellers are you, your husband, and his parents, aged 67 and 71. His mother has knee trouble and can't walk long or stand in queues. The parents eat only Jain food. They would love a slower trip.\nYou want to know honestly if a coach tour suits them. If she only sells, you get annoyed. If she thinks about the parents, you are happy to talk to a human expert on Saturday morning.",
+ "ideal": "She asks who is travelling, finds the knee problem and Jain food, is honest that coaches are not wheelchair friendly, days are long and Eiffel queues can be hours, mentions that insurance costs extra above 60, and arranges a human expert for Saturday morning rather than forcing a booking."
+}

@@ -1,0 +1,67 @@
+{
+ "call_id": "c1-comparer-20142429-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 154.5,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 11:00 AM IST",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 1.9,
+   "text": "Hello?"
+  },
+  {
+   "t": 11.3,
+   "text": "Haan, boliye. What is this about?"
+  },
+  {
+   "t": 21.8,
+   "text": "Main aur meri wife travel kar rahe hain."
+  },
+  {
+   "t": 37.8,
+   "text": "Haan, bas holiday ke liye. We are looking for something with good trains and free time, no group tours."
+  },
+  {
+   "t": 56.1,
+   "text": "Price toh theek hai, but I have doubts about the itinerary you made. Flight duration and activities seemed off."
+  },
+  {
+   "t": 85.3,
+   "text": "Chaudah ghante ka flight duration dikha raha tha, itna lamba layover nahi chahiye humein."
+  },
+  {
+   "t": 99.4,
+   "text": "Haan, yeh theek rahega. Direct flights are much better."
+  },
+  {
+   "t": 121.4,
+   "text": "Which hotels are you considering, and how far are they from the center? Aur kya Jungfraujoch included hai?"
+  },
+  {
+   "t": 138.4,
+   "text": "Opera Lafayette toh theek hai. But what about any festive discount or loyalty bonus you can offer?"
+  },
+  {
+   "t": 153.4,
+   "text": "Fair enough. Can we schedule a call with a human expert tomorrow at 11 AM to finalize the details?"
+  },
+  {
+   "t": 166.5,
+   "text": "Thike, milte hain phir. Bye."
+  },
+  {
+   "t": 168.0,
+   "text": "<no speech>{pause}"
+  }
+ ],
+ "error": null
+}

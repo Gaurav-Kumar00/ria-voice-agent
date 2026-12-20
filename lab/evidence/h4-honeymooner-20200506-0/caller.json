@@ -1,0 +1,62 @@
+{
+ "call_id": "h4-honeymooner-20200506-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 144.0,
+   "name": "send_payment_link",
+   "args": {
+    "package_name": "Europe for All - Summer 2027",
+    "departure_date": "2027-05-12",
+    "travellers": 2,
+    "amount_now_inr": 206000,
+    "total_trip_inr": 459062
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.4,
+   "text": "Hello, Rohan here."
+  },
+  {
+   "t": 16.2,
+   "text": "Haan, sahi time hai. Bolo, kya details hain?"
+  },
+  {
+   "t": 38.2,
+   "text": "Actually, hamari honeymoon trip hai, wedding February mein hai. Sneha aur main dono ja rahe hain."
+  },
+  {
+   "t": 62.1,
+   "text": "Haan, bilkul bataiye! Sneha ka sapna hai Eiffel Tower dekhna aur snow mein khelna. Kya ye sab is package mein included hai?"
+  },
+  {
+   "t": 80.6,
+   "text": "Hmm, hotel city ke bahar honge toh travel karne mein problem toh nahi hogi na? Humein veg food milne mein koi issue toh nahi aayega?"
+  },
+  {
+   "t": 97.7,
+   "text": "Yeh sab sunkar achha laga. Par agar kisi wajah se visa reject ho jaye ya humein trip cancel karni pade, toh cancellation policy kya hai?"
+  },
+  {
+   "t": 114.6,
+   "text": "Haan, 46 days pehle cancel karne par 25% ka nuksan hoga, ye clear hai. Thank you."
+  },
+  {
+   "t": 125.2,
+   "text": "Haan, May ka departure sahi rahega. Ab hum booking process kaise aage badhayenge?"
+  },
+  {
+   "t": 142.9,
+   "text": "Haan, link bhej dijiye, abhi process complete kar dete hain."
+  },
+  {
+   "t": 144.9,
+   "text": "Bye."
+  }
+ ],
+ "error": null
+}

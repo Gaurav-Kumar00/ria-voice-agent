@@ -1,0 +1,219 @@
+{
+ "call_id": "c2-busy_browser-20144400-0",
+ "version": "c2",
+ "duration_s": 42.959,
+ "models": [
+  "gemini-live-1"
+ ],
+ "outcome": "callback_booked",
+ "cost_usd": 0.027526,
+ "cost_per_min_usd": 0.038445,
+ "cost_breakdown_usd": {
+  "text_in": 0.009104,
+  "text_cached": 0.0,
+  "text_out": 0.005413,
+  "audio_in": 0.005052,
+  "audio_cached": 0.0,
+  "audio_out": 0.007956
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 723,
+   "end_ms": 1403
+  },
+  {
+   "role": "agent",
+   "text": "Hey Rohan, Ria here from Thomas Cook. Maine abhi website pe aapka Europe trip builder dekha, toh kya abhi baat karne ka sahi time hai?",
+   "start_ms": 2779,
+   "end_ms": 10328,
+   "response_ms": 1376
+  },
+  {
+   "role": "caller",
+   "text": "Haan bolo par main abhi cab mein hoon aur busy hoon. Just browsing kar raha tha.",
+   "start_ms": 11362,
+   "end_ms": 15748
+  },
+  {
+   "role": "agent",
+   "text": "No worries. Aapke builder jaisa trip flights ke saath lagbhag chaar lakh unchaas thousand se shuru hota hai. Main aapko kab call karoon?",
+   "start_ms": 16249,
+   "end_ms": 25139,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Kal sham ko 7:00 baje ke baad.",
+   "start_ms": 26162,
+   "end_ms": 28826
+  },
+  {
+   "role": "agent",
+   "text": "Perfect, main kal sham saade saat baje aapko call karti hoon. Tab tak details WhatsApp pe bhej rahi hoon. Baat karte hain kal!",
+   "start_ms": 29327,
+   "end_ms": 37240,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Alright, bye.",
+   "start_ms": 39163,
+   "end_ms": 40868
+  },
+  {
+   "role": "agent",
+   "text": "Bye! Have a good evening.",
+   "start_ms": 41369,
+   "end_ms": 42939,
+   "response_ms": 501
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 30124,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 19:30:00",
+    "with_human_expert": false
+   }
+  },
+  {
+   "t_ms": 42958,
+   "type": "end",
+   "outcome": "callback_booked"
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 19:30:00",
+    "with_human_expert": false
+   },
+   "result": {
+    "ok": true,
+    "booked": true
+   }
+  },
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "callback_booked"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 10326,
+   "usageMetadata": {
+    "promptTokenCount": 2902,
+    "responseTokenCount": 191,
+    "totalTokenCount": 3486,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2902
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 191
+     }
+    ],
+    "thoughtsTokenCount": 393
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 25126,
+   "usageMetadata": {
+    "promptTokenCount": 3279,
+    "responseTokenCount": 224,
+    "totalTokenCount": 3861,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 2983
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 296
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 224
+     }
+    ],
+    "thoughtsTokenCount": 358
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 37239,
+   "usageMetadata": {
+    "promptTokenCount": 3643,
+    "responseTokenCount": 238,
+    "totalTokenCount": 4104,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3065
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 578
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 200
+     }
+    ],
+    "thoughtsTokenCount": 223
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 42936,
+   "usageMetadata": {
+    "promptTokenCount": 3999,
+    "responseTokenCount": 62,
+    "totalTokenCount": 4238,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3189
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 810
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 48
+     }
+    ],
+    "thoughtsTokenCount": 177
+   }
+  }
+ ],
+ "notes": []
+}

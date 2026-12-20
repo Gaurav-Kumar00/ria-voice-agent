@@ -1,0 +1,54 @@
+{
+ "call_id": "001-budget_anxious-20051442-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 93.7,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  },
+  {
+   "t": 113.0,
+   "name": "request_callback",
+   "args": {
+    "when": "December 20, 2026 at 8:00 PM",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 2.3,
+   "text": "Hello, kaun bol raha hai?"
+  },
+  {
+   "t": 19.5,
+   "text": "Haan, bolo. Haan, dekha tha, par abhi full plan nahi kiya hai."
+  },
+  {
+   "t": 32.0,
+   "text": "Biwi ke saath ja raha hu, humara 10th anniversary hai."
+  },
+  {
+   "t": 49.3,
+   "text": "Haan, relaxed hi chahiye. Par total kitna, sab milake?"
+  },
+  {
+   "t": 72.4,
+   "text": "6,10,000 toh bahar ja raha hai humare budget se. Humara hard limit 5 lakh hai, saare taxes milake."
+  },
+  {
+   "t": 92.7,
+   "text": "Fix group tour? Samajh gaya. Par biwi se discuss karke hi bata paunga, aaj pay nahi karunga."
+  },
+  {
+   "t": 111.5,
+   "text": "Details WhatsApp pe bhej dijiye. Hum raat mein discuss karte hain. Aap mujhe kal raat 8 baje call kar lijiye."
+  }
+ ],
+ "error": null
+}

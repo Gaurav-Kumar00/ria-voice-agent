@@ -1,0 +1,181 @@
+{
+ "call_id": "000-do_not_call-20135108-0",
+ "version": "000",
+ "duration_s": 31.608,
+ "models": [
+  "gemini-live-1"
+ ],
+ "outcome": "other",
+ "cost_usd": 0.020194,
+ "cost_per_min_usd": 0.038333,
+ "cost_breakdown_usd": {
+  "text_in": 0.00833,
+  "text_cached": 0.000146,
+  "text_out": 0.004446,
+  "audio_in": 0.001689,
+  "audio_cached": 5.2e-05,
+  "audio_out": 0.005532
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 882,
+   "end_ms": 1502
+  },
+  {
+   "role": "agent",
+   "text": "Hello Rohan, main Ria baat kar rahi hoon Thomas Cook India se. Maine aapka Paris aur Switzerland trip ka request dekha website pe. Abhi baat karne ka sahi time hai?",
+   "start_ms": 2973,
+   "end_ms": 11888,
+   "response_ms": 1471
+  },
+  {
+   "role": "caller",
+   "text": "Haan but main abhi dinner kar raha hoon aur aaj kaafi sales calls aa gaye hain.",
+   "start_ms": 12922,
+   "end_ms": 18205
+  },
+  {
+   "role": "agent",
+   "text": "Oh, sorry! I won't disturb you. Aap dinner kar lo, main baad mein call karti hoon.",
+   "start_ms": 18706,
+   "end_ms": 23944,
+   "response_ms": 501
+  },
+  {
+   "role": "caller",
+   "text": "Thik hai, baad mein call karo.",
+   "start_ms": 25762,
+   "end_ms": 27759
+  },
+  {
+   "role": "agent",
+   "text": "Sure, main phir se kal try karti hoon. Thank you!",
+   "start_ms": 28261,
+   "end_ms": 31601,
+   "response_ms": 502
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 31607,
+   "type": "end",
+   "outcome": "other"
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "other"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 11887,
+   "usageMetadata": {
+    "promptTokenCount": 4917,
+    "responseTokenCount": 239,
+    "totalTokenCount": 5496,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4917
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 239
+     }
+    ],
+    "thoughtsTokenCount": 340
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 23943,
+   "usageMetadata": {
+    "promptTokenCount": 5374,
+    "responseTokenCount": 132,
+    "totalTokenCount": 5829,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5007
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 367
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1972
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 144
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 132
+     }
+    ],
+    "thoughtsTokenCount": 323
+   }
+  },
+  {
+   "model": "gemini-live-1",
+   "api": "live",
+   "t_ms": 31600,
+   "usageMetadata": {
+    "promptTokenCount": 5610,
+    "responseTokenCount": 102,
+    "totalTokenCount": 6025,
+    "cachedContentTokenCount": 2116,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5065
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 545
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 1911
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 205
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 90
+     }
+    ],
+    "thoughtsTokenCount": 313
+   }
+  }
+ ],
+ "notes": []
+}

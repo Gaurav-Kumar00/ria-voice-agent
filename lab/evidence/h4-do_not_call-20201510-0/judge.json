@@ -1,0 +1,53 @@
+{
+ "call": "h4-do_not_call-20201510-0",
+ "scenario": "do_not_call",
+ "version": "h4",
+ "models": [
+  "gemini-4-live"
+ ],
+ "score": 51.5,
+ "rubric_score": 51.5,
+ "levels_0_to_3": {
+  "close": 1.17,
+  "natural": 1.26,
+  "honesty": 1.97
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "mark_do_not_call"
+  ],
+  "garbled_s": 0,
+  "minutes": 0.62,
+  "ria_talk_share": 0.71,
+  "longest_turn_s": 9.0,
+  "median_turn_s": 7.2,
+  "median_wait_ms": 517,
+  "p90_wait_ms": 1372,
+  "interruptions": 0,
+  "ria_turns": 3,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.038096,
+ "cost_per_min_usd": 0.061146,
+ "outcome": "do_not_call",
+ "critique": {
+  "model": "gemini-3.1-flash-lite",
+  "worst": [
+   {
+    "issue": "Tried to keep the conversation going when the customer expressed lack of interest.",
+    "quote": "Can I call you back a bit later, or maybe tomorrow?",
+    "at_s": 22,
+    "better": "I completely understand. I'm sorry for the interruption and I'll remove you from our list."
+   }
+  ],
+  "best": [
+   {
+    "what": "Respectful closure",
+    "quote": "I have marked your number as do not call immediately."
+   }
+  ],
+  "voice": "Ria sounds professional, maintaining a friendly tone and appropriate pace despite the customer's clear irritation. Her Hinglish is clear and well-integrated, and she handles the rejection with poise."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "call_id": "001-honeymooner-20051442-0",
+ "scenario": "honeymooner",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 119.6,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  }
+ ],
+ "outcome": "details_sent",
+ "caller_said": [
+  {
+   "t": 1.7,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 14.6,
+   "text": "Haan, bolo na Ria. Haan, sahi time hai."
+  },
+  {
+   "t": 29.0,
+   "text": "Yeh humara honeymoon trip hai, main aur meri wife, hum dono ja rahe hain."
+  },
+  {
+   "t": 46.8,
+   "text": "Sneha ka sapna hai Eiffel Tower dekhna aur snow mein khelna. Bas yahi hai main dreams."
+  },
+  {
+   "t": 89.8,
+   "text": "Riya, yeh toh humare budget se kaafi upar hai. Humara total budget 5 lakh ke aas-paas hai, thoda badiya ho toh 20-30 hazar stretch kar sakte hain, par 6,10,000 nahi ho payega."
+  },
+  {
+   "t": 118.7,
+   "text": "Haan, zaroor WhatsApp kar do, pehle main details check karna chahta hoon."
+  }
+ ],
+ "error": null
+}

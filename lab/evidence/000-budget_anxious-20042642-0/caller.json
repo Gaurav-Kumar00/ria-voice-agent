@@ -1,0 +1,54 @@
+{
+ "call_id": "000-budget_anxious-20042642-0",
+ "scenario": "budget_anxious",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 126.1,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Europe for All - Summer 2027"
+   }
+  }
+ ],
+ "outcome": "details_sent",
+ "caller_said": [
+  {
+   "t": 1.7,
+   "text": "Hello?"
+  },
+  {
+   "t": 15.4,
+   "text": "Haan, hello Ria. Haan, dekha tha maine plan."
+  },
+  {
+   "t": 32.1,
+   "text": "Mujhe flights lekar total kitna padega, sab milake?"
+  },
+  {
+   "t": 51.3,
+   "text": "Ye toh mere budget se bahar ja raha hai yaar, mera budget toh sirf 5 lakh tak ka hai."
+  },
+  {
+   "t": 74.7,
+   "text": "Hmm."
+  },
+  {
+   "t": 93.7,
+   "text": "Group tour toh theek hai, par mera budget 5 lakh se upar nahi ja sakta, sab milake. Visa aur baaki sab chiizon ko adjust karke koi option hai kya?"
+  },
+  {
+   "t": 123.7,
+   "text": "Haan, ye budget mein lag raha hai, par main final decision apni wife se baat karne ke baad hi batunga. Aaj pay nahi kar paunga."
+  },
+  {
+   "t": 143.4,
+   "text": "Theek hai, thank you. Bye."
+  },
+  {
+   "t": 144.8,
+   "text": "The conversation has ended."
+  }
+ ],
+ "error": null
+}

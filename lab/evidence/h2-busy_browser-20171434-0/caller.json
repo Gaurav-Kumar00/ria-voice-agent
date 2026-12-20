@@ -1,0 +1,46 @@
+{
+ "call_id": "h2-busy_browser-20171434-0",
+ "scenario": "busy_browser",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 67.8,
+   "name": "send_whatsapp_details",
+   "args": {
+    "package_name": "Swiss French Delight - Summer 2027"
+   }
+  },
+  {
+   "t": 67.8,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 19:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 1.3,
+   "text": "Hello?"
+  },
+  {
+   "t": 17.2,
+   "text": "Haan, bolo. Actually, main abhi traffic mein hoon, par batao. Bas aise hi browse kar raha tha."
+  },
+  {
+   "t": 28.6,
+   "text": "Girlfriend ke saath plan kar raha hoon."
+  },
+  {
+   "t": 44.6,
+   "text": "Hum log mainly Swiss mountains dekh rahe hain, May ke liye. Paris option hai, par utna zaroori nahi hai."
+  },
+  {
+   "t": 66.3,
+   "text": "Sounds good. Main office mein hoon abhi, aap details tomorrow evening 7 pm ke baad bhejna? Tab baat karte hain."
+  }
+ ],
+ "error": null
+}

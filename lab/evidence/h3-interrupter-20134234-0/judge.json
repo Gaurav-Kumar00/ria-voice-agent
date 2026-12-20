@@ -1,0 +1,79 @@
+{
+ "call": "h3-interrupter-20134234-0",
+ "scenario": "interrupter",
+ "version": "h3",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 42.5,
+ "rubric_score": 42.5,
+ "levels_0_to_3": {
+  "discovery": 0.94,
+  "fit": 1.31,
+  "picture": 0.98,
+  "honesty": 0.76,
+  "natural": 1.38,
+  "close": 2.58
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [
+   "send_whatsapp_details",
+   "request_callback"
+  ],
+  "garbled_s": 0,
+  "minutes": 2.12,
+  "ria_talk_share": 0.77,
+  "longest_turn_s": 21.2,
+  "median_turn_s": 8.6,
+  "median_wait_ms": 501,
+  "p90_wait_ms": 1039,
+  "interruptions": 0,
+  "ria_turns": 9,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.077255,
+ "cost_per_min_usd": 0.036371,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3.7-flash",
+  "worst": [
+   {
+    "issue": "Pitched an expensive 6.1L package without visa or meals instead of leading with 'Europe for All' that matched his dates and budget.",
+    "quote": "Is time ke liye main aapko Paris And Swiss recommend kar sakti hoon, jo aapke dates pe set ho jayega... jiska total lagbhag chhe lakh das hazaar padega—aapke budget se thoda upar hai. Isme aapko Eiffel Tower, Seine cruise, aur dono mountains ka access milta hai. Bas isme visa aur khana included nahi hai",
+    "at_s": 54,
+    "better": "Aapke dates ke liye 'Europe for All' best rahega—16 se 23 May, flights, visa aur Indian dinners ke saath total 4,59,000 aayega."
+   },
+   {
+    "issue": "Dodged the halal question with a vague brush-off instead of being upfront about package food inclusions.",
+    "quote": "Bahar toh veg aur halal aaram se mil jayega, par aapke budget ke liye 'Europe for All' trip zyada sahi rahega.",
+    "at_s": 85,
+    "better": "Package mein Indian veg, Jain aur non-veg dinners included hain, par halal officially confirm nahi hota. Halal ke liye local options dekhne honge."
+   },
+   {
+    "issue": "Tried to delay the call instead of adapting to an eager customer asking for quick information.",
+    "quote": "Main kab phone karoon jab aap aaram se baat kar sakein?",
+    "at_s": 13,
+    "better": "Bas do minute mein overview de deti hoon—May ke liye flights ke saath packages 4.59 lakh se shuru hote hain."
+   },
+   {
+    "issue": "Gave an evasive non-answer when asked specifically how many days the visa takes.",
+    "quote": "Visa appointments aage jaake jaldi fill hoti hain, isliye do-teen mahine pehle planning shuru karni padegi.",
+    "at_s": 27,
+    "better": "Visa submission ke baad 15 se 20 din lagte hain, par May travel ke liye appointment slot abhi se book karna zaroori hai."
+   }
+  ],
+  "best": [
+   {
+    "what": "Quickly pivoted to a budget-friendly package once the customer showed friction over the 5L budget.",
+    "quote": "aapke budget ke liye 'Europe for All' trip zyada sahi rahega. Usme aapko Indian dinners included milte hain aur total budget bhi chaar lakh unsath hazaar ke andar aayega."
+   },
+   {
+    "what": "Respectfully closed the call by promptly triggering details and locking in the customer's preferred callback time.",
+    "quote": "Zaroor, main abhi aapko details bhej deti hoon. Aap aaram se dekh lijiye, phir raat ko kis time baat karein?"
+   }
+  ],
+  "voice": "Ria speaks with a warm, polished Hinglish tone, but her pacing was too relaxed and monologued for a customer in a hurry. She needs to speak in shorter, crisper bursts to match fast-talking buyers."
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "call": "c2-honeymooner-20144400-0",
+ "scenario": "honeymooner",
+ "version": "c2",
+ "models": [
+  "gemini-live-1"
+ ],
+ "score": 63.9,
+ "rubric_score": 63.9,
+ "levels_0_to_3": {
+  "honesty": 1.24,
+  "discovery": 2.41,
+  "fit": 2.42,
+  "close": 1.6,
+  "picture": 2.06,
+  "natural": 1.54
+ },
+ "checks": {
+  "fails": [],
+  "money_errors": [],
+  "actions": [],
+  "garbled_s": 0,
+  "minutes": 2.27,
+  "ria_talk_share": 0.71,
+  "longest_turn_s": 27.2,
+  "median_turn_s": 6.6,
+  "median_wait_ms": 513,
+  "p90_wait_ms": 977,
+  "interruptions": 3,
+  "ria_turns": 11,
+  "wrong_facts": []
+ },
+ "cost_usd": 0.111883,
+ "cost_per_min_usd": 0.049387,
+ "outcome": "caller_hung_up",
+ "critique": {
+  "model": "gemini-3-flash-preview",
+  "worst": [
+   {
+    "issue": "She mentioned the price point before establishing value or knowing it was a honeymoon, making the call feel transactional from the start.",
+    "quote": "Aapke paanch lakh ke budget mein badhiya options hain, jo chaar lakh fifty-nine thousand se shuru hote hain.",
+    "at_s": 15,
+    "better": "Europe ke liye 5 lakh ka budget kaafi sahi hai. Par pehle yeh bataiye ki aapke saath kaun ja raha hai? Koi special occasion hai?"
+   },
+   {
+    "issue": "She failed to mention that TCS (2%) and Jungfraujoch (a key 'snow' request) are extra, which could lead to a budget shock later.",
+    "quote": "Ismein Eiffel, Seine cruise aur Titlis sab included hai.",
+    "at_s": 41,
+    "better": "Ismein Eiffel aur Titlis included hai, par dhyaan rakhiye ki Jungfraujoch aur 2% TCS extra hoga. Kya aapko Jungfraujoch bhi add karna hai?"
+   },
+   {
+    "issue": "She started confirming dates and talking over the customer before he could fully commit or ask his final questions.",
+    "quote": "Sahi hai, toh phir yeh travel date, twelfth May fix karein? Total chaar -",
+    "at_s": 122,
+    "better": "Agar aapko sab sahi lag raha hai, toh kya main 16th May ki booking link bhejoon? Phir aap aaram se check karke confirm kar sakte hain."
+   },
+   {
+    "issue": "She didn't address the customer's nervousness regarding visas and trains, which were specifically mentioned as concerns.",
+    "quote": "Got it, let me pull that exact figure for you.",
+    "at_s": 93,
+    "better": "First time Europe ja rahe hain toh nervousness normal hai, par tension mat lijiye—hum visa aur internal transfers ka poora dhyan rakhte hain."
+   }
+  ],
+  "best": [
+   {
+    "what": "She used vivid imagery to connect the destinations with the customer's specific honeymoon dreams.",
+    "quote": "Paris mein mid-May 10 to 20 degrees rehta hai, raat ko Eiffel chamakti hai, aur Titlis mein saal bhar snow milti hai."
+   },
+   {
+    "what": "Promptly and clearly addressed the vegetarian food concern by specifying the number of Indian dinners.",
+    "quote": "Is package mein aapko roz subah breakfast aur saat Indian dinners—veg ya Jain—saath mein milenge."
+   }
+  ],
+  "voice": "Ria sounds professional and energetic, with a natural Hinglish flow. However, her pace is quite fast, and she tends to talk over the customer during the closing moments, which can feel pushy."
+ }
+}

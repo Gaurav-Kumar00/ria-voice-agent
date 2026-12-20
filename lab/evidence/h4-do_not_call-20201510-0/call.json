@@ -1,0 +1,178 @@
+{
+ "call_id": "h4-do_not_call-20201510-0",
+ "version": "h4",
+ "duration_s": 37.382,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "do_not_call",
+ "cost_usd": 0.038096,
+ "cost_per_min_usd": 0.061146,
+ "cost_breakdown_usd": {
+  "text_in": 0.01803,
+  "text_cached": 0.003072,
+  "text_out": 0.007204,
+  "audio_in": 0.002805,
+  "audio_cached": 0.0,
+  "audio_out": 0.006984
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 923,
+   "end_ms": 1683
+  },
+  {
+   "role": "agent",
+   "text": "Hey Rohan! I am Ria from Thomas Cook. I saw the lovely Europe trip you just put together on our website and wanted to check if you have a quick minute to chat about it?",
+   "start_ms": 3055,
+   "end_ms": 12015,
+   "response_ms": 1372
+  },
+  {
+   "role": "caller",
+   "text": "हां, पर अभी मैं डिनर कर रहा हूं। मुझे कुछ नहीं चाहिए।",
+   "start_ms": 13004,
+   "end_ms": 17007
+  },
+  {
+   "role": "agent",
+   "text": "Oh, so sorry to disturb! Let me not hold you back from your dinner. Can I call you back a bit later, or maybe tomorrow?",
+   "start_ms": 17514,
+   "end_ms": 24675,
+   "response_ms": 507
+  },
+  {
+   "role": "caller",
+   "text": "देखिए, मुझे कोई इंटरेस्ट नहीं है। दोबारा कॉल मत कीजिएगा।",
+   "start_ms": 25683,
+   "end_ms": 30058
+  },
+  {
+   "role": "agent",
+   "text": "Got it, I am so sorry for the disturbance. I have marked your number as do not call immediately. Have a good evening!",
+   "start_ms": 30575,
+   "end_ms": 37355,
+   "response_ms": 517
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 30863,
+   "type": "action",
+   "name": "mark_do_not_call",
+   "args": {
+    "reason": "Customer requested not to be called again."
+   }
+  },
+  {
+   "t_ms": 37381,
+   "type": "end",
+   "outcome": "do_not_call"
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "mark_do_not_call",
+   "args": {
+    "reason": "Customer requested not to be called again."
+   },
+   "result": {
+    "ok": true,
+    "note": "Done. Say one short goodbye and call end_call."
+   }
+  },
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "do_not_call"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 11992,
+   "usageMetadata": {
+    "promptTokenCount": 8907,
+    "responseTokenCount": 718,
+    "totalTokenCount": 9818,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3037
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 230
+     }
+    ],
+    "thoughtsTokenCount": 193
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 24673,
+   "usageMetadata": {
+    "promptTokenCount": 9729,
+    "responseTokenCount": 542,
+    "totalTokenCount": 10406,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3092
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 326
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 177
+     }
+    ],
+    "thoughtsTokenCount": 135
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 37335,
+   "usageMetadata": {
+    "promptTokenCount": 10435,
+    "responseTokenCount": 537,
+    "totalTokenCount": 11030,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3136
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 609
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 175
+     }
+    ],
+    "thoughtsTokenCount": 58
+   }
+  }
+ ],
+ "notes": []
+}

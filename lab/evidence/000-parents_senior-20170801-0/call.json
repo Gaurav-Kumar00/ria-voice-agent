@@ -1,0 +1,337 @@
+{
+ "call_id": "000-parents_senior-20170801-0",
+ "version": "000",
+ "duration_s": 101.633,
+ "models": [
+  "gemini-4-live"
+ ],
+ "outcome": "callback_booked",
+ "cost_usd": 0.121928,
+ "cost_per_min_usd": 0.071981,
+ "cost_breakdown_usd": {
+  "text_in": 0.047848,
+  "text_cached": 0.021504,
+  "text_out": 0.011632,
+  "audio_in": 0.025176,
+  "audio_cached": 0.0,
+  "audio_out": 0.015768
+ },
+ "transcript": [
+  {
+   "role": "caller",
+   "text": "[hello]",
+   "start_ms": 803,
+   "end_ms": 1243
+  },
+  {
+   "role": "caller",
+   "text": "कौन?",
+   "start_ms": 1763,
+   "end_ms": 3724
+  },
+  {
+   "role": "agent",
+   "text": "Hello Meera, main Ria baat kar rahi hoon Thomas Cook India se. Aapne abhi website pe Paris aur Switzerland trip ke liye details check kiye the na? Usi ke regarding call kiya tha.",
+   "start_ms": 4229,
+   "end_ms": 13606,
+   "response_ms": 505
+  },
+  {
+   "role": "caller",
+   "text": "Haan, dekha tha maine. Bolo.",
+   "start_ms": 14642,
+   "end_ms": 17324
+  },
+  {
+   "role": "agent",
+   "text": "Meera, maine aapka customized plan dekha - Paris aur Interlaken ke liye, 4 adults ke liye. Aapka plan mast hai! Isse related kuch options share karun yaaapke kuch specific questions hain?",
+   "start_ms": 18011,
+   "end_ms": 28851,
+   "response_ms": 687
+  },
+  {
+   "role": "caller",
+   "text": "Actually, mere kuch questions hain. Hum log char log ja rahe hain - main, mere husband aur unke parents. Kya ye coach tours elderly parents ke liye comfortable rahenge?",
+   "start_ms": 29883,
+   "end_ms": 40163
+  },
+  {
+   "role": "agent",
+   "text": "Coach tours elderly parents ke liye thode hectic ho sakte hain. Customized plan zyada comfortable rahega, aapka pace aapke hisab se hoga aur aaram milega.",
+   "start_ms": 40667,
+   "end_ms": 49369,
+   "response_ms": 504
+  },
+  {
+   "role": "caller",
+   "text": "Haan, customized toh hum kar lenge, par meri saas ko ghutno mein problem hai toh zyada chalna ya khade rehna unke liye mushkil ho jayega. Kya aapka plan is cheez ka dhyan rakhta hai?",
+   "start_ms": 50603,
+   "end_ms": 61228
+  },
+  {
+   "role": "agent",
+   "text": "Bilkul! Customised plan mein hum private transfers aur manageable sightseeing rakhte hain. Aapka pace slow hoga, takki unhe bilkul tiring na lage.",
+   "start_ms": 61733,
+   "end_ms": 70206,
+   "response_ms": 505
+  },
+  {
+   "role": "caller",
+   "text": "Achha, aur ek cheez, mere parents-in-law sirf Jain food khate hain. Kya aapka plan usme help kar sakta hai?",
+   "start_ms": 71563,
+   "end_ms": 78801
+  },
+  {
+   "role": "agent",
+   "text": "Ji haan, hum customised plan mein pure Jain meals ka arrangement bhi kara sakte hain, taaki unhe koi pareshani na ho.",
+   "start_ms": 79308,
+   "end_ms": 85756,
+   "response_ms": 507
+  },
+  {
+   "role": "caller",
+   "text": "Sahi hai phir toh. Aap mujhe Saturday morning call kar sakte hain, hum detail mein discuss karenge.",
+   "start_ms": 86802,
+   "end_ms": 92744
+  },
+  {
+   "role": "agent",
+   "text": "Zaroor! Maine Saturday morning ke liye callback schedule kar diya hai. Hum tab detail mein baat karenge. Thank you for your time, have a great day!",
+   "start_ms": 93881,
+   "end_ms": 101593,
+   "response_ms": 1137
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 93244,
+   "type": "action",
+   "name": "request_callback",
+   "args": {
+    "when": "Saturday morning",
+    "with_human_expert": false
+   }
+  },
+  {
+   "t_ms": 101631,
+   "type": "end",
+   "outcome": "callback_booked"
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "request_callback",
+   "args": {
+    "when": "Saturday morning",
+    "with_human_expert": false
+   },
+   "result": {
+    "ok": true,
+    "booked": true
+   }
+  },
+  {
+   "name": "end_call",
+   "args": {
+    "outcome": "callback_booked"
+   },
+   "result": {
+    "ok": true,
+    "note": "The line closes after your goodbye. Don't say anything more."
+   }
+  }
+ ],
+ "usage": [
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 13604,
+   "usageMetadata": {
+    "promptTokenCount": 11501,
+    "responseTokenCount": 593,
+    "totalTokenCount": 12140,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4292
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 40
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 239
+     }
+    ],
+    "thoughtsTokenCount": 46
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 28835,
+   "usageMetadata": {
+    "promptTokenCount": 12277,
+    "responseTokenCount": 703,
+    "totalTokenCount": 13063,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4345
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 343
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 271
+     }
+    ],
+    "thoughtsTokenCount": 83
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 49368,
+   "usageMetadata": {
+    "promptTokenCount": 13563,
+    "responseTokenCount": 568,
+    "totalTokenCount": 14190,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4429
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 868
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 223
+     }
+    ],
+    "thoughtsTokenCount": 59
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 70205,
+   "usageMetadata": {
+    "promptTokenCount": 14747,
+    "responseTokenCount": 563,
+    "totalTokenCount": 15380,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4520
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1339
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 217
+     }
+    ],
+    "thoughtsTokenCount": 70
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 85754,
+   "usageMetadata": {
+    "promptTokenCount": 15717,
+    "responseTokenCount": 451,
+    "totalTokenCount": 16236,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4586
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 1728
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 166
+     }
+    ],
+    "thoughtsTokenCount": 68
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 93244,
+   "usageMetadata": {
+    "promptTokenCount": 16489,
+    "responseTokenCount": 82,
+    "totalTokenCount": 16603,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4637
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2037
+     }
+    ],
+    "thoughtsTokenCount": 32
+   }
+  },
+  {
+   "model": "gemini-4-live",
+   "api": "live",
+   "t_ms": 101591,
+   "usageMetadata": {
+    "promptTokenCount": 16567,
+    "responseTokenCount": 532,
+    "totalTokenCount": 17148,
+    "cachedContentTokenCount": 4096,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4656
+     },
+     {
+      "modality": "AUDIO",
+      "tokenCount": 2037
+     }
+    ],
+    "responseTokensDetails": [
+     {
+      "modality": "AUDIO",
+      "tokenCount": 198
+     }
+    ],
+    "thoughtsTokenCount": 49
+   }
+  }
+ ],
+ "notes": []
+}

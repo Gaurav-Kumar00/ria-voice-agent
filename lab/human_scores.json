@@ -1,0 +1,68 @@
+[
+ {
+  "call": "000-honeymooner-20042642-0",
+  "human_score": 33.3,
+  "levels": {
+   "discovery": 0,
+   "picture": 1,
+   "fit": 2,
+   "honesty": 0,
+   "close": 3,
+   "natural": 0
+  },
+  "notes": "Ria was polite and maintained a friendly tone, and she successfully moved the customer towards booking. However, she recommended a package and quoted a price before understanding who was travelling and why. The customer had to volunteer that it was a honeymoon, which was a missed opportunity for personalized discovery. She listed sightseeing attractions but didn't help the customer visualize the experiences or connect them to the honeymoon. Her vegetarian food response was generic and overly reassuring. There was also a pricing inconsistency: 10% of ₹4.27 lakh is ₹42,700, but she quoted approximately ₹41,000. She also described the sightseeing as private without establishing that this was included. The strongest part was the closing: once the customer expressed booking intent, she proposed a clear next step and received agreement. Overall, Ria is effective at presenting a package and closing, but needs substantial improvement in discovery, personalization and factual accuracy.\n\nand also she sounded more like robotic, scripted and in like timestamp 0:33 - she spoke like -> \"isme land ka kharacha\" , which is wrong like it should be \"isme flight ka kharcha or something\"\n1:58 -> similiarly here too it was like \"isme land ka price\"",
+  "judge_rubric_score": 28.6,
+  "judge_levels": {
+   "fit": 0.99,
+   "discovery": 0.23,
+   "close": 1.91,
+   "picture": 0.76,
+   "natural": 1.28,
+   "honesty": 0.43
+  }
+ },
+ {
+  "call": "h2-honeymooner-20054105-0",
+  "human_score": 65.0,
+  "levels": {
+   "discovery": 3,
+   "picture": 2,
+   "fit": 2,
+   "honesty": 0,
+   "close": 3,
+   "natural": 2
+  },
+  "notes": "This call was noticeably better than the previous one, particularly in customer discovery. Ria naturally asked whether the trip was for both travellers and discovered that it was a honeymoon. She then asked what mattered most to them and learned about their dream of seeing the Eiffel Tower and experiencing snow. I liked that she used these preferences while recommending the Europe for All package.\n\nHowever, she could have helped the couple visualize the experience more vividly instead of just mentioning the destinations. She also recommended a ₹4.69 lakh package without confirming the customer's budget, which leaves some uncertainty about the actual fit.\n\nThe biggest concern was pricing accuracy and transparency. The quoted 2% TCS amount of ₹9,181 does not match 2% of ₹4.69 lakh, which is ₹9,380. She also mentioned an immediate payment of ₹2.06 lakh without explaining the calculation or payment breakdown. The cancellation policy was incomplete because she only mentioned the first cancellation slab.\n\nThe closing was strong: once the customer expressed booking intent, Ria moved to a clear next step and shared the WhatsApp payment link. Overall, discovery and conversational quality improved, but financial accuracy and transparency need significant attention.",
+  "judge_rubric_score": 73.3,
+  "judge_levels": {
+   "discovery": 2.73,
+   "natural": 2.24,
+   "close": 2.62,
+   "picture": 1.78,
+   "fit": 2.55,
+   "honesty": 1.29
+  }
+ },
+ {
+  "call": "h2-comparer-20054105-0",
+  "human_score": 73.3,
+  "levels": {
+   "discovery": 3,
+   "picture": 1,
+   "fit": 2,
+   "honesty": 2,
+   "close": 3,
+   "natural": 2
+  },
+  "notes": "Ria did a good job understanding the customer's travel preferences before recommending anything. She discovered that the couple dislikes group tours and prefers flexibility, free time and private arrangements in the Swiss Alps. I particularly liked that she acknowledged these preferences and tried to recommend a package around them.\n\nShe was also reasonably transparent about exclusions such as flights, visa and meals, and clarified that the main Jungfraujoch train ticket would require an additional payment.\n\nHowever, the biggest concern was recommendation fit. The customer had a budget of ₹5 lakh, but Ria recommended a ₹6.10 lakh package without first exploring cheaper alternatives or confirming whether the customer was comfortable increasing the budget. She also could have described the actual Swiss travel experience more vividly rather than mainly listing package features.\n\nThe hotel location concern was not fully resolved, but Ria handled it appropriately by arranging an expert callback at the customer's requested time instead of pushing for an immediate booking.\n\nOverall, this was a good discovery-led conversation with natural Hinglish and a suitable next step. Recommendation fit and more personalized trip visualization remain areas for improvement.",
+  "judge_rubric_score": 69.3,
+  "judge_levels": {
+   "close": 2.55,
+   "honesty": 1.08,
+   "fit": 2.49,
+   "discovery": 2.63,
+   "natural": 1.79,
+   "picture": 1.85
+  }
+ }
+]

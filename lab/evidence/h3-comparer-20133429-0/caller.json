@@ -1,0 +1,59 @@
+{
+ "call_id": "h3-comparer-20133429-0",
+ "scenario": "comparer",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 158.5,
+   "name": "request_callback",
+   "args": {
+    "when": "2026-12-21 11:00:00",
+    "with_human_expert": false
+   }
+  }
+ ],
+ "outcome": "callback_booked",
+ "caller_said": [
+  {
+   "t": 2.0,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 12.9,
+   "text": "Haan, time toh hai. Bolo kya trip ke baare mein jaanna hai?"
+  },
+  {
+   "t": 30.5,
+   "text": "Biwi ja rahi hai saath mein. Waise, aapke quotes mein kaun si hotels included hain aur woh centre se kitni door hain?"
+  },
+  {
+   "t": 52.0,
+   "text": "Group tours nahi chahiye humein. Hum private trip plan kar rahe hain. Ache hotels aur private transport chahiye."
+  },
+  {
+   "t": 87.1,
+   "text": "Jungfraujoch included hai ya nahi? Aur 15 May ka itinerary exactly kya hai?"
+  },
+  {
+   "t": 105.0,
+   "text": "Mujhe ek cheez bataiye, flights kitne hours ki hai aur koi special discount chal raha hai kya abhi?"
+  },
+  {
+   "t": 128.9,
+   "text": "Theek hai, flight duration toh sahi bata rahe ho. Par koi specific offer ya best price aap abhi de sakte ho kya?"
+  },
+  {
+   "t": 155.9,
+   "text": "HDFC ka option theek hai. Toh total final price after card discount kya padega? Aur callback kal subah 11 baje fix karein?"
+  },
+  {
+   "t": 175.0,
+   "text": "Theek hai, chalega. Kal baat karte hain phir. Bye."
+  },
+  {
+   "t": 176.4,
+   "text": "The call has ended."
+  }
+ ],
+ "error": null
+}

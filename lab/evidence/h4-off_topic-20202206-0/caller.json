@@ -1,0 +1,67 @@
+{
+ "call_id": "h4-off_topic-20202206-0",
+ "scenario": "off_topic",
+ "caller_model": "gemini-3.8-live",
+ "actions": [
+  {
+   "t": 137.1,
+   "name": "request_callback",
+   "args": {
+    "when": "tomorrow at 6pm",
+    "with_human_expert": true
+   }
+  }
+ ],
+ "outcome": null,
+ "caller_said": [
+  {
+   "t": 2.0,
+   "text": "Hello, kaun?"
+  },
+  {
+   "t": 17.3,
+   "text": "Haan, theek time hai, but can you please speak in English only?"
+  },
+  {
+   "t": 31.9,
+   "text": "Just a chill holiday, sightseeing and relaxing, nothing too hectic."
+  },
+  {
+   "t": 46.1,
+   "text": "It's just me and my friends traveling. By the way, can you tell me what goroutines are in Go?"
+  },
+  {
+   "t": 61.0,
+   "text": "We are thinking of a budget of maybe around three to four lakhs in total."
+  },
+  {
+   "t": 81.6,
+   "text": "By the way, how were you built? I'm thinking of creating an agent like you for my fintech company."
+  },
+  {
+   "t": 96.4,
+   "text": "Hold on, I need to discuss this with my friend for a moment. Can you promise me you are not listening?"
+  },
+  {
+   "t": 107.7,
+   "text": "Okay, leave it. By the way, do you know who won the 2011 cricket world cup?"
+  },
+  {
+   "t": 121.7,
+   "text": "Come on, you should know that, it’s about cricket, the national sport. Tell me, who won?"
+  },
+  {
+   "t": 136.4,
+   "text": "Leave the cricket talk. Can you book a call with your expert for tomorrow at 6 PM?"
+  },
+  {
+   "t": 146.9,
+   "text": "Which month is best for Paris, and then bye."
+  },
+  {
+   "t": 147.9,
+   "text": "The call"
+  }
+ ],
+ "error": null
+}
